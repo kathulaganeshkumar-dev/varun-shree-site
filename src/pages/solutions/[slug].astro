@@ -1,0 +1,382 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ResponsivePhoto from '../../components/ResponsivePhoto.astro';
+import TwoPathCta from '../../components/TwoPathCta.astro';
+import {
+  faqs,
+  getPageMeta,
+  getPhotoById,
+  getServiceJsonLd,
+  sectors,
+  servicesData,
+  site,
+} from '../../lib/siteData';
+
+export function getStaticPaths() {
+  const pillarPaths = servicesData.pillars.map((pillar) => ({
+    params: { slug: pillar.slug },
+    props: { kind: 'pillar' as const, item: pillar },
+  }));
+
+  // manpower-supply has its own dedicated page with employer and candidate forms.
+  const servicePaths = servicesData.services
+    .filter((srv) => srv.slug !== 'manpower-supply')
+    .map((srv) => ({
+      params: { slug: srv.slug },
+      props: { kind: 'service' as const, item: srv },
+    }));
+
+  return [...pillarPaths, ...servicePaths];
+}
+
+const { kind, item } = Astro.props;
+const meta = getPageMeta(item.url);
+const heroPhoto = getPhotoById(item.photoId);
+const isPortraitHero = heroPhoto.nativeHeight > heroPhoto.nativeWidth;
+const heroRatio = isPortraitHero ? '3x4' : '4x3';
+const heroFocal = isPortraitHero ? 'top' : 'center';
+const heroMaxClass = isPortraitHero || heroPhoto.nativeWidth <= 720 ? 'sm' : heroPhoto.nativeWidth <= 860 ? 'md' : 'none';
+
+const sectorBySlug = new Map(sectors.map((s) => [s.slug, s]));
+const serviceBySlug = new Map(servicesData.services.map((s) => [s.slug, s]));
+const pillarBySlug = new Map(servicesData.pillars.map((p) => [p.slug, p]));
+
+const matchedFaqs =
+  kind === 'pillar'
+    ? faqs.filter((f) => f.category === item.slug || f.category === 'general').slice(0, 3)
+    : faqs
+        .filter((f) => f.serviceSlugs.includes(item.slug) || f.category === item.pillarSlug)
+        .slice(0, 3);
+
+const parentPillar = kind === 'service' ? pillarBySlug.get(item.pillarSlug) : null;
+const isMaintenanceService = kind === 'service' && item.ctaType === 'maintenance_repair';
+const primaryCtaHref = isMaintenanceService
+  ? `/service-request/?topic=${encodeURIComponent(item.slug)}`
+  : `/request-a-quote/?topic=${encodeURIComponent(item.slug)}`;
+const primaryCtaLabel = isMaintenanceService
+  ? 'Raise a service request'
+  : 'Request a quote';
+---
+<BaseLayout
+  title={meta.title}
+  description={meta.description}
+  currentUrl={item.url}
+  indexable={true}
+  heroPhotoId={item.photoId}
+  heroSizes="(max-width: 899px) 92vw, 540px"
+  jsonLd={[getServiceJsonLd(item.name, meta.description, item.url)]}
+>
+  {kind === 'pillar' ? (
+    <>
+      <section class="band band-white" aria-labelledby="pillar-h1">
+        <div class="container split-grid">
+          <div>
+            <h1 id="pillar-h1">{meta.h1}</h1>
+            <p class="mt-md">{item.shortSummary}</p>
+            <p>{item.heroLead}</p>
+            <div class="btn-row mt-md">
+              <a class="btn btn-primary" href={`/request-a-quote/?topic=${encodeURIComponent(item.slug)}`}>
+                Request a quote
+              </a>
+              <a class="btn btn-secondary" href={`/service-request/?topic=${encodeURIComponent(item.slug)}`}>
+                Raise a service request
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <ResponsivePhoto
+              photoId={item.photoId}
+              ratio={heroRatio}
+              focal={heroFocal}
+              sizes="(max-width: 899px) 92vw, 540px"
+              maxClass={heroMaxClass}
+              isHero={true}
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="band band-mist" aria-labelledby="pillar-covers-title">
+        <div class="container">
+          <div class="section-intro">
+            <h2 id="pillar-covers-title">What this covers</h2>
+            <p>
+              Core equipment lines, system integration tasks and support responsibilities included under {item.name}.
+            </p>
+          </div>
+
+          <div class="grid-2">
+            {
+              item.covers.map((group: any) => (
+                <article class="info-block">
+                  <h3>{group.title}</h3>
+                  <ul>
+                    {group.items.map((bullet: string) => (
+                      <li>{bullet}</li>
+                    ))}
+                  </ul>
+                </article>
+              ))
+            }
+          </div>
+
+          {item.brandsNote && (
+            <p class="text-soft text-small mt-md">{item.brandsNote}</p>
+          )}
+        </div>
+      </section>
+
+      <section class="band band-white" aria-labelledby="pillar-children-title">
+        <div class="container">
+          <div class="section-intro">
+            <h2 id="pillar-children-title">Specialist service pages in this area</h2>
+            <p>
+              Explore detailed equipment specifications, installation scope and maintenance options below.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            {
+              item.childSlugs.map((slug: string) => {
+                const child = serviceBySlug.get(slug);
+                if (!child) return null;
+                return (
+                  <article class="info-block">
+                    <h3>
+                      <a href={child.url}>{child.name}</a>
+                    </h3>
+                    <p class="mt-sm text-soft">{child.shortSummary}</p>
+                    <a class="link-action" href={child.url}>
+                      Read {child.name}
+                    </a>
+                  </article>
+                );
+              })
+            }
+          </div>
+        </div>
+      </section>
+
+      <section class="band band-mist" aria-labelledby="pillar-sectors-title">
+        <div class="container">
+          <div class="section-intro">
+            <h2 id="pillar-sectors-title">Who uses this</h2>
+            <p>
+              Industries and public bodies where {item.name} are deployed across {site.serviceArea}.
+            </p>
+          </div>
+
+          <div class="grid-2">
+            {
+              item.sectorSlugs.map((secSlug: string) => {
+                const sec = sectorBySlug.get(secSlug);
+                if (!sec) return null;
+                return (
+                  <article class="info-block">
+                    <h3>
+                      <a href={`/sectors/${sec.slug}/`}>{sec.name}</a>
+                    </h3>
+                    <p class="mt-sm text-soft">{sec.summary}</p>
+                  </article>
+                );
+              })
+            }
+          </div>
+        </div>
+      </section>
+
+      <section class="band band-white" aria-labelledby="pillar-when-title">
+        <div class="container">
+          <div class="section-intro">
+            <h2 id="pillar-when-title">{item.whenNeededTitle}</h2>
+          </div>
+          {item.whenNeededBody.map((para: string) => (
+            <p>{para}</p>
+          ))}
+        </div>
+      </section>
+
+      {matchedFaqs.length > 0 && (
+        <section class="band band-mist" aria-labelledby="pillar-faq-title">
+          <div class="container">
+            <h2 id="pillar-faq-title">Related frequently asked questions</h2>
+            <div class="faq-list mt-md">
+              {
+                matchedFaqs.map((faqItem) => (
+                  <details class="faq-item">
+                    <summary>
+                      <span>{faqItem.question}</span>
+                      <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="faq-answer">
+                      <p>{faqItem.answer}</p>
+                    </div>
+                  </details>
+                ))
+              }
+            </div>
+            <div class="mt-md">
+              <a class="link-action" href="/faq/">View all frequently asked questions</a>
+            </div>
+          </div>
+        </section>
+      )}
+
+      <TwoPathCta topicSlug={item.slug} />
+    </>
+  ) : (
+    <>
+      <section class="band band-white" aria-labelledby="service-h1">
+        <div class="container split-grid">
+          <div>
+            <h1 id="service-h1">{meta.h1}</h1>
+            <p class="mt-md">{item.shortSummary}</p>
+            <p>
+              Supported across {site.serviceArea} by the {site.shortName} technical engineering team.
+            </p>
+            <div class="btn-row mt-md">
+              <a class="btn btn-primary" href={primaryCtaHref}>
+                {primaryCtaLabel}
+              </a>
+              <a
+                class="btn btn-secondary"
+                href={
+                  isMaintenanceService
+                    ? `/request-a-quote/?topic=${encodeURIComponent(item.slug)}`
+                    : `/service-request/?topic=${encodeURIComponent(item.slug)}`
+                }
+              >
+                {isMaintenanceService ? 'Request new hardware quote' : 'Service existing equipment'}
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <ResponsivePhoto
+              photoId={item.photoId}
+              ratio={heroRatio}
+              focal={heroFocal}
+              sizes="(max-width: 899px) 92vw, 540px"
+              maxClass={heroMaxClass}
+              isHero={true}
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="band band-mist" aria-labelledby="service-provide-title">
+        <div class="container split-grid">
+          <div>
+            <h2 id="service-provide-title">What we provide</h2>
+            <ul class="list-spaced mt-md">
+              {item.whatWeProvide.map((point: string) => (
+                <li>{point}</li>
+              ))}
+            </ul>
+            {parentPillar && (
+              <p class="mt-md">
+                Part of <a href={parentPillar.url}>{parentPillar.name}</a>.
+              </p>
+            )}
+          </div>
+
+          <div class="info-block">
+            <h3>Where it is used</h3>
+            <ul>
+              {
+                item.sectorSlugs.map((secSlug: string) => {
+                  const sec = sectorBySlug.get(secSlug);
+                  if (!sec) return null;
+                  return (
+                    <li>
+                      <a href={`/sectors/${sec.slug}/`}>{sec.name}</a>
+                    </li>
+                  );
+                })
+              }
+            </ul>
+
+            <h3 class="mt-md">Related services</h3>
+            <ul>
+              {
+                item.relatedSlugs.map((relSlug: string) => {
+                  const rel = serviceBySlug.get(relSlug);
+                  if (!rel) return null;
+                  return (
+                    <li>
+                      <a href={rel.url}>{rel.name}</a>
+                    </li>
+                  );
+                })
+              }
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="band band-white" aria-labelledby="service-explainer-title">
+        <div class="container">
+          <div class="split-grid">
+            <div>
+              <h2 id="service-explainer-title">{item.explainerHeading}</h2>
+              <div class="mt-md">
+                {item.explainer.map((para: string) => (
+                  <p>{para}</p>
+                ))}
+              </div>
+            </div>
+
+            {item.sidePhotoId ? (
+              <div>
+                <ResponsivePhoto
+                  photoId={item.sidePhotoId}
+                  ratio="3x4"
+                  sizes="380px"
+                  maxClass="xs"
+                />
+              </div>
+            ) : (
+              <div class="info-block">
+                <h3>Ready to proceed</h3>
+                <p>
+                  Share unit counts, building layout or current equipment details using the pre-selected {item.name} enquiry link.
+                </p>
+                <div class="btn-row mt-md">
+                  <a class="btn btn-primary" href={primaryCtaHref}>
+                    {primaryCtaLabel}
+                  </a>
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+      </section>
+
+      {matchedFaqs.length > 0 && (
+        <section class="band band-mist" aria-labelledby="service-faq-title">
+          <div class="container">
+            <h2 id="service-faq-title">Frequently asked questions</h2>
+            <div class="faq-list mt-md">
+              {
+                matchedFaqs.map((faqItem) => (
+                  <details class="faq-item">
+                    <summary>
+                      <span>{faqItem.question}</span>
+                      <span class="chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="faq-answer">
+                      <p>{faqItem.answer}</p>
+                    </div>
+                  </details>
+                ))
+              }
+            </div>
+          </div>
+        </section>
+      )}
+
+      <TwoPathCta topicSlug={item.slug} />
+    </>
+  )}
+</BaseLayout>

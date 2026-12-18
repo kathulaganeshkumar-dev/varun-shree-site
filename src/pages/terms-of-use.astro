@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getPageMeta, site } from '../lib/siteData';
+
+const meta = getPageMeta('/terms-of-use/');
+---
+<BaseLayout
+  title={meta.title}
+  description={meta.description}
+  currentUrl="/terms-of-use/"
+  indexable={true}
+>
+  <section class="band band-white" aria-labelledby="terms-h1">
+    <div class="container">
+      <h1 id="terms-h1">{meta.h1}</h1>
+      <p class="text-soft mt-sm">
+        Published by {site.legalName}, {site.address.full}.
+      </p>
+
+      <h2 class="mt-lg">1. General information</h2>
+      <p class="mt-sm">
+        Pages on this website provide general corporate, product and service information for prospective and existing organisational clients across {site.serviceArea}. Content on this site does not constitute a binding offer, fixed price schedule, service-level guarantee or contract until issued in an official written quotation or signed Annual Maintenance Contract.
+      </p>
+
+      <h2 class="mt-md">2. Hardware brands and client listings</h2>
+      <p class="mt-sm">
+        Original equipment manufacturer names such as {site.brandsSupplied.join(', ')} are referenced solely to identify hardware lines supplied and serviced. All brand names remain trademarks of their respective owners. Organisation names and logos shown in our client directory represent organisations listed in our company profile and do not disclose confidential project details.
+      </p>
+
+      <h2 class="mt-md">3. Acceptable use of forms</h2>
+      <p class="mt-sm">
+        Enquiry, service request and manpower intake forms are provided for genuine procurement, maintenance and recruitment communication. Automated submissions, scraping and disruptive traffic are prohibited.
+      </p>
+
+      <h2 class="mt-md">4. Intellectual property</h2>
+      <p class="mt-sm">
+        The {site.shortName} logo mark, custom website layout and original copy published on this site belong to {site.legalName} or their respective licensors.
+      </p>
+
+      <h2 class="mt-md">5. Governing jurisdiction</h2>
+      <p class="mt-sm">
+        These terms are governed by the laws of India, with disputes subject to competent courts in Hyderabad, Telangana.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

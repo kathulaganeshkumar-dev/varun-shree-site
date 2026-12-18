@@ -1,0 +1,76 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ResponsivePhoto from '../components/ResponsivePhoto.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import EmailSlot from '../components/EmailSlot.astro';
+import { getLocalBusinessJsonLd, getPageMeta, isConfirmed, site } from '../lib/siteData';
+
+const meta = getPageMeta('/contact/');
+const hasHours = isConfirmed(site.businessHours);
+---
+<BaseLayout
+  title={meta.title}
+  description={meta.description}
+  currentUrl="/contact/"
+  indexable={true}
+  heroPhotoId="tower-building"
+  heroSizes="(max-width: 899px) 92vw, 540px"
+  jsonLd={[getLocalBusinessJsonLd()]}
+>
+  <section class="band band-white" aria-labelledby="contact-h1">
+    <div class="container split-grid">
+      <div>
+        <h1 id="contact-h1">{meta.h1}</h1>
+        <p class="mt-md">
+          Speak directly with {site.legalName} at our Moosapet, Hyderabad office regarding IT equipment quotations, network deployments, interactive classrooms, UPS systems or annual maintenance contracts.
+        </p>
+
+        <div class="info-block mt-md">
+          <h2>Office address and telephone</h2>
+          <p class="mt-sm">{site.address.full}</p>
+          <p>
+            Telephone: {site.phones.map((phone, idx) => (
+              <Fragment>{idx > 0 ? ', ' : ''}<a href={`tel:${phone.href}`}>{phone.display}</a></Fragment>
+            ))}
+          </p>
+          <p>
+            <EmailSlot />
+          </p>
+          {hasHours && <p>Office hours: {site.businessHours}</p>}
+          <div class="btn-row mt-md">
+            <a
+              class="btn btn-secondary"
+              href={site.address.mapUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Open address in map application
+            </a>
+            <a class="link-action" href="/service-request/">Need repair or AMC support?</a>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <ResponsivePhoto
+          photoId="tower-building"
+          ratio="4x3"
+          sizes="(max-width: 899px) 92vw, 540px"
+          isHero={true}
+        />
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-mist" aria-labelledby="contact-form-title">
+    <div class="container">
+      <div class="section-intro">
+        <h2 id="contact-form-title">Send a general enquiry</h2>
+        <p>
+          For multi-line project quotes, use the full <a href="/request-a-quote/">Request a quote</a> form. For repairs or maintenance contracts, use <a href="/service-request/">Service request and AMC enquiry</a>.
+        </p>
+      </div>
+      <QuoteForm compact={true} formId="contact-form" />
+    </div>
+  </section>
+</BaseLayout>

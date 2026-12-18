@@ -1,0 +1,61 @@
+{
+  "legalName": "Varun Shree Infotech Pvt. Ltd.",
+  "shortName": "Varun Shree Infotech",
+  "tagline": "We take care of your technology needs so you don't have to.",
+  "pillarTagline": "Powering businesses with end-to-end technology solutions",
+  "pillarSubline": "Delivering excellence across every layer of technology",
+  "qualityStatement": "Strongly believes that Quality Services will be the single differentiator and will be the most important part of buying behaviour of a customer.",
+  "foundedYear": 2014,
+  "leaderName": "Mr. Veerendra",
+  "leaderExperienceSummary": "more than 7 years of background in IT marketing and services",
+  "serviceArea": "Hyderabad, Telangana and Andhra Pradesh",
+  "address": {
+    "line1": "F-403, 4th floor, Dasaiah Plaza",
+    "line2": "12-5-37, Patel Nagar, Moosapet",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "postalCode": "500018",
+    "country": "India",
+    "full": "F-403, 4th floor, Dasaiah Plaza, 12-5-37, Patel Nagar, Moosapet, Hyderabad, Telangana 500018",
+    "mapUrl": "https://maps.google.com/?q=Dasaiah+Plaza,+Patel+Nagar,+Moosapet,+Hyderabad,+Telangana+500018"
+  },
+  "phones": [
+    {
+      "display": "+91 98489 52992",
+      "href": "+919848952992",
+      "label": "Primary contact number"
+    },
+    {
+      "display": "+91 92469 61768",
+      "href": "+919246961768",
+      "label": "Secondary contact number"
+    }
+  ],
+  "email": "TODO_CONFIRM",
+  "siteUrl": "TODO_CONFIRM",
+  "canonicalHostRule": "TODO_CONFIRM",
+  "formEndpoint": "TODO_CONFIRM",
+  "businessHours": "TODO_CONFIRM",
+  "googleSiteVerification": "TODO_CONFIRM",
+  "bingSiteVerification": "TODO_CONFIRM",
+  "socialLinks": {
+    "linkedin": "TODO_CONFIRM",
+    "x": "TODO_CONFIRM"
+  },
+  "showClientLogos": true,
+  "brandsSupplied": [
+    "HP",
+    "Compaq",
+    "IBM",
+    "Dell",
+    "Acer",
+    "HCL",
+    "Zenith",
+    "Samsung",
+    "Canon"
+  ],
+  "notes": {
+    "email": "Split across emailUser and emailDomain once confirmed so build output builds mailto links in JS.",
+    "testimonialsAndCaseStudies": "Stored in src/data/testimonials.json and src/data/case-studies.json."
+  }
+}

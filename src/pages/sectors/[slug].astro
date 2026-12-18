@@ -1,0 +1,128 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ResponsivePhoto from '../../components/ResponsivePhoto.astro';
+import ClientLogoWall from '../../components/ClientLogoWall.astro';
+import TwoPathCta from '../../components/TwoPathCta.astro';
+import { getPageMeta, getPhotoById, sectors, site } from '../../lib/siteData';
+
+export function getStaticPaths() {
+  return sectors.map((sector) => ({
+    params: { slug: sector.slug },
+    props: { sector },
+  }));
+}
+
+const { sector } = Astro.props;
+const url = `/sectors/${sector.slug}/`;
+const meta = getPageMeta(url);
+const heroPhoto = getPhotoById(sector.photoId);
+const isPortraitHero = heroPhoto.nativeHeight > heroPhoto.nativeWidth;
+const heroRatio = isPortraitHero && heroPhoto.nativeHeight / heroPhoto.nativeWidth > 1.2 ? '3x4' : '4x3';
+const heroFocal = isPortraitHero ? 'top' : 'center';
+const heroMaxClass = isPortraitHero || heroPhoto.nativeWidth <= 720 ? 'sm' : heroPhoto.nativeWidth <= 860 ? 'md' : 'none';
+---
+<BaseLayout
+  title={meta.title}
+  description={meta.description}
+  currentUrl={url}
+  indexable={true}
+  heroPhotoId={sector.photoId}
+  heroSizes="(max-width: 899px) 92vw, 540px"
+>
+  <section class="band band-white" aria-labelledby="sector-h1">
+    <div class="container split-grid">
+      <div>
+        <h1 id="sector-h1">{meta.h1}</h1>
+        <p class="mt-md">{sector.summary}</p>
+        <p>
+          Sub-sectors covered include {sector.subSectors.join(', ')}.
+        </p>
+        <div class="btn-row mt-md">
+          <a class="btn btn-primary" href={sector.ctaUrl}>{sector.ctaLabel}</a>
+          <a class="btn btn-secondary" href={`/service-request/?topic=${encodeURIComponent(sector.slug)}`}>
+            Raise a service request
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <ResponsivePhoto
+          photoId={sector.photoId}
+          ratio={heroRatio}
+          focal={heroFocal}
+          sizes="(max-width: 899px) 92vw, 540px"
+          maxClass={heroMaxClass}
+          isHero={true}
+        />
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-mist" aria-labelledby="sector-needs-title">
+    <div class="container split-grid">
+      <div>
+        <h2 id="sector-needs-title">Typical technology requirements</h2>
+        <div class="mt-md">
+          {sector.needsOverview.map((para) => (
+            <p>{para}</p>
+          ))}
+        </div>
+      </div>
+
+      <div class="info-block">
+        <h3>Categories included</h3>
+        <ul>
+          {sector.subSectors.map((sub) => (
+            <li>{sub}</li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-white" aria-labelledby="sector-solutions-title">
+    <div class="container">
+      <div class="section-intro">
+        <h2 id="sector-solutions-title">Relevant solutions for this sector</h2>
+        <p>Core hardware, networking, security and support systems matched to these premises.</p>
+      </div>
+
+      <div class="grid-2">
+        {
+          sector.relevantSolutions.map((sol) => (
+            <article class="info-block">
+              <h3>
+                <a href={sol.url}>{sol.title}</a>
+              </h3>
+              <p class="mt-sm text-soft">{sol.reason}</p>
+              <a class="link-action" href={sol.url}>
+                Explore {sol.title}
+              </a>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  {
+    site.showClientLogos && sector.clientSlugs.length > 0 && (
+      <section class="band band-mist" aria-labelledby="sector-clients-title">
+        <div class="container">
+          <div class="section-intro">
+            <h2 id="sector-clients-title">Organisations we serve include</h2>
+            <p>
+              Organisations from this sector represented in the company profile client directory. Listing an organisation logo reflects client status in the source profile and does not specify individual project scope.
+            </p>
+          </div>
+          <ClientLogoWall sectorSlug={sector.slug} showCaption={true} />
+          <div class="mt-md">
+            <a class="link-action" href="/clients/">View complete directory of 27 client organisations</a>
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  <TwoPathCta topicSlug={sector.slug} />
+</BaseLayout>

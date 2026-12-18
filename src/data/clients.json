@@ -1,0 +1,272 @@
+[
+  {
+    "slug": "esic",
+    "name": "ESIC (Employees' State Insurance Corporation)",
+    "alt": "ESIC Employees' State Insurance Corporation logo",
+    "sector": "government",
+    "src": "/images/clients/esic.webp",
+    "width": 180,
+    "height": 180,
+    "confirmName": false
+  },
+  {
+    "slug": "krishna-university",
+    "name": "Krishna University",
+    "alt": "Krishna University logo",
+    "sector": "government",
+    "src": "/images/clients/krishna-university.webp",
+    "width": 174,
+    "height": 180,
+    "confirmName": false
+  },
+  {
+    "slug": "ap-state-police-housing-corporation",
+    "name": "A.P. State Police Housing Corporation Limited",
+    "alt": "A.P. State Police Housing Corporation Limited logo",
+    "sector": "government",
+    "src": "/images/clients/ap-state-police-housing-corporation.webp",
+    "width": 183,
+    "height": 180,
+    "confirmName": false
+  },
+  {
+    "slug": "college-of-agriculture",
+    "name": "College of Agriculture",
+    "alt": "College of Agriculture logo",
+    "sector": "government",
+    "src": "/images/clients/college-of-agriculture.webp",
+    "width": 132,
+    "height": 180,
+    "confirmName": false
+  },
+  {
+    "slug": "educational-institution-seal",
+    "name": "Educational institution (name to confirm)",
+    "alt": "Educational institution seal logo, name to confirm",
+    "sector": "government",
+    "src": "/images/clients/educational-institution-seal.webp",
+    "width": 160,
+    "height": 160,
+    "confirmName": true
+  },
+  {
+    "slug": "apsche",
+    "name": "Andhra Pradesh State Council of Higher Education (APSCHE)",
+    "alt": "Andhra Pradesh State Council of Higher Education APSCHE logo",
+    "sector": "government",
+    "src": "/images/clients/apsche.webp",
+    "width": 241,
+    "height": 180,
+    "confirmName": false
+  },
+  {
+    "slug": "the-work-spaces",
+    "name": "The Work Spaces",
+    "alt": "The Work Spaces logo",
+    "sector": "corporate-and-healthcare",
+    "src": "/images/clients/the-work-spaces.webp",
+    "width": 254,
+    "height": 201,
+    "confirmName": false
+  },
+  {
+    "slug": "sri-balasai-degree-college",
+    "name": "Sri Balasai Degree College, Machilipatnam",
+    "alt": "Sri Balasai Degree College Machilipatnam logo",
+    "sector": "government",
+    "src": "/images/clients/sri-balasai-degree-college.webp",
+    "width": 180,
+    "height": 180,
+    "confirmName": false
+  },
+  {
+    "slug": "vessella-group",
+    "name": "Vessella Group",
+    "alt": "Vessella Group logo",
+    "sector": "infrastructure-and-hospitality",
+    "src": "/images/clients/vessella-group.webp",
+    "width": 181,
+    "height": 147,
+    "confirmName": false
+  },
+  {
+    "slug": "future-trends",
+    "name": "Future Trends",
+    "alt": "Future Trends logo",
+    "sector": "corporate-and-healthcare",
+    "src": "/images/clients/future-trends.webp",
+    "width": 280,
+    "height": 45,
+    "confirmName": false
+  },
+  {
+    "slug": "raghava-constructions",
+    "name": "Raghava Constructions Engineers and Contractors",
+    "alt": "Raghava Constructions Engineers and Contractors logo",
+    "sector": "infrastructure-and-hospitality",
+    "src": "/images/clients/raghava-constructions.webp",
+    "width": 239,
+    "height": 180,
+    "confirmName": false
+  },
+  {
+    "slug": "plr-projects",
+    "name": "PLR Projects",
+    "alt": "PLR Projects logo",
+    "sector": "infrastructure-and-hospitality",
+    "src": "/images/clients/plr-projects.webp",
+    "width": 256,
+    "height": 141,
+    "confirmName": false
+  },
+  {
+    "slug": "nims-multispeciality-hospital",
+    "name": "NIMS Multispeciality Hospital",
+    "alt": "NIMS Multispeciality Hospital logo",
+    "sector": "corporate-and-healthcare",
+    "src": "/images/clients/nims-multispeciality-hospital.webp",
+    "width": 180,
+    "height": 180,
+    "confirmName": false
+  },
+  {
+    "slug": "iirm",
+    "name": "IIRM (a joint initiative of IRDAI and the Government of Telangana)",
+    "alt": "IIRM joint initiative of IRDAI and Government of Telangana logo",
+    "sector": "government",
+    "src": "/images/clients/iirm.webp",
+    "width": 180,
+    "height": 180,
+    "confirmName": false
+  },
+  {
+    "slug": "kyb",
+    "name": "KYB",
+    "alt": "KYB logo",
+    "sector": "manufacturing-and-industrial",
+    "src": "/images/clients/kyb.webp",
+    "width": 225,
+    "height": 75,
+    "confirmName": false
+  },
+  {
+    "slug": "hmwssb",
+    "name": "Hyderabad Metropolitan Water Supply and Sewerage Board (HMWSSB)",
+    "alt": "Hyderabad Metropolitan Water Supply and Sewerage Board HMWSSB logo",
+    "sector": "government",
+    "src": "/images/clients/hmwssb.webp",
+    "width": 180,
+    "height": 180,
+    "confirmName": false
+  },
+  {
+    "slug": "osmania-university",
+    "name": "Osmania University",
+    "alt": "Osmania University logo",
+    "sector": "government",
+    "src": "/images/clients/osmania-university.webp",
+    "width": 195,
+    "height": 163,
+    "confirmName": false
+  },
+  {
+    "slug": "praneeth-group",
+    "name": "Praneeth Group",
+    "alt": "Praneeth Group logo",
+    "sector": "infrastructure-and-hospitality",
+    "src": "/images/clients/praneeth-group.webp",
+    "width": 225,
+    "height": 118,
+    "confirmName": false
+  },
+  {
+    "slug": "cambridge-high-school",
+    "name": "Cambridge High School",
+    "alt": "Cambridge High School logo",
+    "sector": "government",
+    "src": "/images/clients/cambridge-high-school.webp",
+    "width": 163,
+    "height": 163,
+    "confirmName": false
+  },
+  {
+    "slug": "isprout",
+    "name": "iSprout Inspiring Workspaces",
+    "alt": "iSprout Inspiring Workspaces logo",
+    "sector": "corporate-and-healthcare",
+    "src": "/images/clients/isprout.webp",
+    "width": 180,
+    "height": 180,
+    "confirmName": false
+  },
+  {
+    "slug": "spca",
+    "name": "SPCA",
+    "alt": "SPCA logo",
+    "sector": "corporate-and-healthcare",
+    "src": "/images/clients/spca.webp",
+    "width": 219,
+    "height": 164,
+    "confirmName": false
+  },
+  {
+    "slug": "vaibhavi",
+    "name": "Vaibhavi",
+    "alt": "Vaibhavi logo",
+    "sector": null,
+    "src": "/images/clients/vaibhavi.webp",
+    "width": 280,
+    "height": 64,
+    "confirmName": false
+  },
+  {
+    "slug": "mazi-zen-clinical-research",
+    "name": "Mazi Zen Clinical Research",
+    "alt": "Mazi Zen Clinical Research logo",
+    "sector": "corporate-and-healthcare",
+    "src": "/images/clients/mazi-zen-clinical-research.webp",
+    "width": 238,
+    "height": 150,
+    "confirmName": false
+  },
+  {
+    "slug": "krishi-vigyan-kendra",
+    "name": "Krishi Vigyan Kendra",
+    "alt": "Krishi Vigyan Kendra logo",
+    "sector": "government",
+    "src": "/images/clients/krishi-vigyan-kendra.webp",
+    "width": 234,
+    "height": 138,
+    "confirmName": false
+  },
+  {
+    "slug": "digiflex",
+    "name": "DigiFlex",
+    "alt": "DigiFlex logo",
+    "sector": "corporate-and-healthcare",
+    "src": "/images/clients/digiflex.webp",
+    "width": 248,
+    "height": 137,
+    "confirmName": false
+  },
+  {
+    "slug": "vrk-infrastructure",
+    "name": "VRK Infrastructure and Constructions India Pvt. Ltd.",
+    "alt": "VRK Infrastructure and Constructions India Pvt. Ltd. logo",
+    "sector": "infrastructure-and-hospitality",
+    "src": "/images/clients/vrk-infrastructure.webp",
+    "width": 214,
+    "height": 109,
+    "confirmName": false
+  },
+  {
+    "slug": "avl-construction-group",
+    "name": "AVL Construction Group",
+    "alt": "AVL Construction Group logo",
+    "sector": "infrastructure-and-hospitality",
+    "src": "/images/clients/avl-construction-group.webp",
+    "width": 180,
+    "height": 180,
+    "confirmName": false
+  }
+]

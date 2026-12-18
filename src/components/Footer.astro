@@ -1,0 +1,107 @@
+---
+import { buildMode, getConfirmedSocialLinks, media, sectors, servicesData, site } from '../lib/siteData';
+import EmailSlot from './EmailSlot.astro';
+
+const logoDims = media.logo.dimensions['600'];
+const socialLinks = getConfirmedSocialLinks();
+const currentYear = buildMode.buildYear || new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-logo-tile" href="/" aria-label={`${site.legalName} home`}>
+          <img
+            src="/images/brand/logo-600.webp"
+            srcset="/images/brand/logo-600.webp 600w, /images/brand/logo-1200.webp 1200w"
+            sizes="220px"
+            width={logoDims.width}
+            height={logoDims.height}
+            alt={site.legalName}
+            loading="lazy"
+          />
+        </a>
+        <p>{site.tagline}</p>
+        <div class="footer-contact-block">
+          <p>{site.address.full}</p>
+          <p>
+            {site.phones.map((phone, idx) => (
+              <Fragment>{idx > 0 ? ', ' : ''}<a href={`tel:${phone.href}`}>{phone.display}</a></Fragment>
+            ))}
+          </p>
+          <p>
+            <EmailSlot />
+          </p>
+          {
+            socialLinks.length > 0 && (
+              <p>
+                {socialLinks.map((soc, idx) => (
+                  <>
+                    {idx > 0 && ', '}
+                    <a href={soc.url} rel="noopener noreferrer">
+                      {soc.label}
+                    </a>
+                  </>
+                ))}
+              </p>
+            )
+          }
+        </div>
+      </div>
+
+      <div>
+        <h2>Solutions</h2>
+        <ul class="footer-links">
+          <li><a href="/solutions/">All Solutions Overview</a></li>
+          {
+            servicesData.pillars.map((pillar) => (
+              <li>
+                <a href={pillar.url}>{pillar.name}</a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <div>
+        <h2>Sectors</h2>
+        <ul class="footer-links">
+          <li><a href="/sectors/">Sectors We Serve</a></li>
+          {
+            sectors.map((sec) => (
+              <li>
+                <a href={`/sectors/${sec.slug}/`}>{sec.name}</a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <div>
+        <h2>Company</h2>
+        <ul class="footer-links">
+          <li><a href="/about/">About</a></li>
+          <li><a href="/clients/">Clients</a></li>
+          <li><a href="/faq/">FAQ</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/request-a-quote/">Request a quote</a></li>
+          <li><a href="/service-request/">Service request</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Legal</h2>
+        <ul class="footer-links">
+          <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          <li><a href="/terms-of-use/">Terms of Use</a></li>
+          <li><a href="/sitemap/">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>Copyright {currentYear} {site.legalName} All rights reserved.</p>
+      <p>{site.serviceArea}</p>
+    </div>
+  </div>
+</footer>

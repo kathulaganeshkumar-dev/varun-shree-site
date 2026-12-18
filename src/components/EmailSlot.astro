@@ -1,0 +1,14 @@
+---
+import { getSplitEmail } from '../lib/siteData';
+
+const split = getSplitEmail();
+---
+{
+  split && (
+    <span class="email-slot" data-email-slot data-email-user={split.user} data-email-domain={split.domain}>
+      <noscript>
+        <span>{split.user} at {split.domain}</span>
+      </noscript>
+    </span>
+  )
+}

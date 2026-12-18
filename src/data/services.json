@@ -1,0 +1,777 @@
+{
+  "pillars": [
+    {
+      "slug": "it-infrastructure",
+      "name": "IT Infrastructure Solutions",
+      "url": "/solutions/it-infrastructure/",
+      "photoId": "it-infra-office",
+      "homeThumbPhotoId": "workspace-open",
+      "shortSummary": "Supply, assembly, configuration and chip-level support for enterprise desktops, laptops, tablet PCs, workstations, servers, storage, printers, copiers and software licensing.",
+      "heroLead": "Every institutional campus, office floor and department starts with reliable compute, print and server infrastructure.",
+      "covers": [
+        {
+          "title": "Desktops and Workstations",
+          "items": [
+            "Branded desktops and engineering workstations configured for office, academic and CAD/compute tasks",
+            "Computer assembling, software installation and operating system readiness",
+            "LCD monitors, hard disks, DVD writers, web cameras with speakers, keyboards and mice"
+          ]
+        },
+        {
+          "title": "Laptops and Tablet PCs",
+          "items": [
+            "Business laptops and tablet PCs supplied across leading hardware lines",
+            "Replacement laptop parts, storage upgrades and workstation docking accessories"
+          ]
+        },
+        {
+          "title": "Servers and Storage",
+          "items": [
+            "Customised server and storage hardware aligned to application fit and operational longevity",
+            "Storage consolidation, thin clients, VMware virtualisation, VPN and server management"
+          ]
+        },
+        {
+          "title": "Printers, Copiers and Peripherals",
+          "items": [
+            "Laser, inkjet, multifunction and network printers, scanners and office copiers",
+            "Chip-level servicing and parts supply alongside toner cartridges and consumables"
+          ]
+        },
+        {
+          "title": "Software Licensing",
+          "items": [
+            "Operating system and productivity software installation alongside workstation and file server software readiness",
+            "Procurement alignment for departmental and campus licensing schedules"
+          ]
+        }
+      ],
+      "brandsNote": "Brands we supply and service include HP, Compaq, IBM, Dell, Acer, HCL, Zenith, Samsung and Canon, among others. Brand names are trademarks of their respective owners.",
+      "sectorSlugs": ["government", "corporate-and-healthcare", "manufacturing-and-industrial", "infrastructure-and-hospitality"],
+      "whenNeededTitle": "When an organisation needs integrated IT infrastructure",
+      "whenNeededBody": [
+        "Organisations typically require structured IT infrastructure procurement when opening a new office floor, equipping an engineering or degree college computer laboratory, replacing end-of-life workstations across government departments, or consolidating disparate departmental file shares onto central servers.",
+        "Sourcing endpoints, servers, printing devices, peripherals and licensing through one accountable vendor prevents hardware incompatibilities, mismatched specifications and fragmented warranty handoffs. Hardware arrives assembled, imaged with required software, and aligned to the local network and power environment before staff begin daily operations.",
+        "Beyond initial delivery, infrastructure longevity depends on replacement part availability and skilled repair capability. Keeping laptop parts, printer components, hard disks and chip-level copier and printer diagnostics under the same service roof reduces downtime across single and multi-site institutions."
+      ],
+      "childSlugs": ["desktops-laptops-workstations", "servers-and-storage", "printers-copiers-peripherals"]
+    },
+    {
+      "slug": "networking-and-security",
+      "name": "Networking and Security Solutions",
+      "url": "/solutions/networking-and-security/",
+      "photoId": "network-engineer",
+      "homeThumbPhotoId": "patch-cables",
+      "shortSummary": "Structured CAT5e and CAT6 cabling, switching and routing, Wi-Fi access points, WAN design, firewall and proxy security, server setup and remote monitoring.",
+      "heroLead": "Predictable connectivity and perimeter discipline keep workstations, applications, servers and branches working as one environment.",
+      "covers": [
+        {
+          "title": "Structured Cabling",
+          "items": [
+            "Wired local area network cabling using CAT5e and CAT6 standards",
+            "Network module installation and clean termination inside patch panels and racks"
+          ]
+        },
+        {
+          "title": "Wireless Networking",
+          "items": [
+            "Wi-Fi access point planning, installation and coverage integration",
+            "Seamless handoff between wired desk drops and wireless office or classroom zones"
+          ]
+        },
+        {
+          "title": "Switching and Routing",
+          "items": [
+            "Configuration of LAN, MAN and WAN topologies",
+            "Debugging of network modules, managed switches and routers"
+          ]
+        },
+        {
+          "title": "Firewall Solutions and Network Security",
+          "items": [
+            "Network security architecture using firewall appliances and proxy servers",
+            "Installation and configuration of web servers, mail servers and file servers"
+          ]
+        },
+        {
+          "title": "Remote Management and Monitoring",
+          "items": [
+            "Installation and management of remote networks across branch locations",
+            "Proactive monitoring and remote management support for networks under service contract"
+          ]
+        }
+      ],
+      "brandsNote": "",
+      "sectorSlugs": ["government", "corporate-and-healthcare", "manufacturing-and-industrial", "infrastructure-and-hospitality"],
+      "whenNeededTitle": "When an organisation needs network and security engineering",
+      "whenNeededBody": [
+        "Growing offices, university buildings, hospitals and multi-branch firms frequently experience slow file transfers, intermittent wireless dead zones, unmanaged cabling tangles or unprotected internet gateways as user counts and cloud-connected tools expand.",
+        "A disciplined LAN upgrade replaces ad-hoc switches and loose cables with properly labelled CAT5e or CAT6 runs, reliable switching and routing, segmented Wi-Fi access points and configured firewalls. Multi-location organisations also depend on WAN links and VPN tunnels so regional branches can reach central file servers safely.",
+        "Because networking faults interrupt every connected desk at once, combining physical cabling and equipment installation with ongoing remote management and switch debugging keeps both new deployments and legacy networks stable across Hyderabad, Telangana and Andhra Pradesh."
+      ],
+      "childSlugs": ["structured-cabling-and-lan", "wireless-and-wan-networking", "network-security"]
+    },
+    {
+      "slug": "enterprise-av-and-collaboration",
+      "name": "Enterprise AV and Collaboration Solutions",
+      "url": "/solutions/enterprise-av-and-collaboration/",
+      "photoId": "about-team",
+      "homeThumbPhotoId": "av-meeting-duotone",
+      "shortSummary": "Interactive flat panel displays, video conferencing systems, professional audio, public address systems and integrated meeting room solutions.",
+      "heroLead": "Clear audio and responsive visual displays turn classrooms, training halls and boardrooms into practical collaborative spaces.",
+      "covers": [
+        {
+          "title": "Interactive Flat Panel Displays",
+          "items": [
+            "Touch-interactive display systems for classrooms, training rooms and meeting spaces",
+            "Hands-on presentations, collaborative lessons, workshops and interactive quizzes"
+          ]
+        },
+        {
+          "title": "Video Conferencing Systems",
+          "items": [
+            "Room-scale camera, display and audio integration for remote meetings and inter-campus briefings",
+            "Compatibility with standard desktop and laptop collaboration tools"
+          ]
+        },
+        {
+          "title": "Professional Audio Systems",
+          "items": [
+            "Amplification, microphones and room acoustics planning for seminar halls, auditoriums and conference centres",
+            "Balanced speech intelligibility across large indoor rooms"
+          ]
+        },
+        {
+          "title": "Public Address Systems",
+          "items": [
+            "Enterprise public address (PA) infrastructure for clear campus, factory and building announcements",
+            "Integration alongside fire alarm notification workflows where required"
+          ]
+        },
+        {
+          "title": "Meeting Room Solutions",
+          "items": [
+            "Coordinated cabling, display mounting, audio pickup and control interfaces for executive and departmental meeting rooms",
+            "Unified procurement and installation alongside office networking"
+          ]
+        }
+      ],
+      "brandsNote": "",
+      "sectorSlugs": ["government", "corporate-and-healthcare", "infrastructure-and-hospitality"],
+      "whenNeededTitle": "When an organisation needs enterprise AV and collaboration",
+      "whenNeededBody": [
+        "Educational institutions, government training academies, corporate offices and convention venues regularly find that standard projectors and consumer speakers create glare, calibration headaches and unclear speech during busy sessions.",
+        "Interactive flat panel displays bring touch annotation, direct document sharing and clear daylight visibility to lecture halls and conference tables without projector bulb replacements. Pairing displays with structured meeting room audio and video conferencing allows teams across campuses or remote cities to collaborate without echoing microphones or tangled adapter cables.",
+        "Across larger buildings, industrial floors, hospitals and hospitality properties, public address systems provide dependable zone-wide broadcasting for daily coordination and urgent announcements."
+      ],
+      "childSlugs": ["interactive-flat-panels", "public-address-systems"]
+    },
+    {
+      "slug": "surveillance-and-access-control",
+      "name": "Surveillance and Access Control Solutions",
+      "url": "/solutions/surveillance-and-access-control/",
+      "photoId": "security-lens",
+      "homeThumbPhotoId": "cctv-cameras",
+      "shortSummary": "HD and IP CCTV surveillance, DVR and NVR storage, biometric attendance, configurable access control, video door phones and enterprise fire alarm detection.",
+      "heroLead": "Protect premises, record verifiable activity, manage staff entry and deliver early fire alerts across commercial and institutional sites.",
+      "covers": [
+        {
+          "title": "CCTV Surveillance Systems",
+          "items": [
+            "HD CCTV cameras and IP CCTV cameras suited for indoor corridors and outdoor perimeters",
+            "DVR and NVR recording units sized for site retention needs"
+          ]
+        },
+        {
+          "title": "Biometric Attendance Systems",
+          "items": [
+            "Attendance and time logging terminals using biometric scanners, key cards or facial recognition",
+            "Shift and departmental attendance readiness for offices, campuses and plants"
+          ]
+        },
+        {
+          "title": "Access Control Systems and Video Door Phones",
+          "items": [
+            "Entry and exit permissions tailored by individual role and time schedule",
+            "Room or zone lock-down capability, live break-in video display, event data logging and video door phones"
+          ]
+        },
+        {
+          "title": "Enterprise Fire Alarm Detection",
+          "items": [
+            "Early fire detection sensors integrated with public address announcement workflows",
+            "Safety alerting to help protect staff, visitors and physical assets"
+          ]
+        }
+      ],
+      "brandsNote": "",
+      "sectorSlugs": ["government", "corporate-and-healthcare", "manufacturing-and-industrial", "infrastructure-and-hospitality"],
+      "whenNeededTitle": "When an organisation needs surveillance, access control and safety systems",
+      "whenNeededBody": [
+        "Schools, government campuses, banks, hospitals, warehouses and commercial offices manage continuous flows of employees, contractors and visitors across multiple gates and restricted interior rooms.",
+        "Modern security pairs visual recording (HD or IP CCTV connected to DVR or NVR recorders) with active entry governance. Biometric attendance systems eliminate manual register bottlenecks, while door access control protects server rooms, laboratories, cash vaults and records rooms by denying unauthorised entry and logging every access event.",
+        "Bringing fire alarm detection, public address alerts, video door phones and perimeter CCTV together under one installation team reduces blind spots and ensures network cabling and backup power are engineered cleanly from day one."
+      ],
+      "childSlugs": ["cctv-surveillance", "biometric-attendance", "access-control-systems", "fire-alarm-detection"]
+    },
+    {
+      "slug": "data-center-and-power",
+      "name": "Data Center and Power Solutions",
+      "url": "/solutions/data-center-and-power/",
+      "photoId": "server-aisle-tech",
+      "homeThumbPhotoId": "server-cabinets",
+      "shortSummary": "Server racks, power distribution units, single-phase and three-phase UPS systems from 1 kVA to 1000 kVA, data center infrastructure and cloud managed services.",
+      "heroLead": "Clean power, organised rack enclosures and hybrid cloud platforms keep mission-critical compute environments stable.",
+      "covers": [
+        {
+          "title": "Server Racks and Data Center Infrastructure",
+          "items": [
+            "Enclosed server racks, structured cabling pathways and physical room organisation",
+            "Storage consolidation, thin clients, VMware virtualisation, VPN and server management"
+          ]
+        },
+        {
+          "title": "UPS Systems",
+          "items": [
+            "Supply, installation, maintenance, troubleshooting and chip-level repair",
+            "Single-phase and three-phase UPS systems spanning 1 kVA to 1000 kVA",
+            "Dynamic service plans covering multi-site power protection estates"
+          ]
+        },
+        {
+          "title": "Power Distribution Units (PDUs)",
+          "items": [
+            "Rack-mounted power distribution units matched to server and network switch load profiles",
+            "Clean circuit separation inside data center cabinets"
+          ]
+        },
+        {
+          "title": "Cloud Managed Services",
+          "items": [
+            "Cloud assessment, roadmap planning, migration and ongoing operations management",
+            "Virtual, hybrid cloud and converged infrastructure enablement to control operational costs"
+          ]
+        }
+      ],
+      "brandsNote": "",
+      "sectorSlugs": ["government", "corporate-and-healthcare", "manufacturing-and-industrial"],
+      "whenNeededTitle": "When an organisation needs power protection and server room engineering",
+      "whenNeededBody": [
+        "Every server, network core switch, biomedical instrument and industrial controller relies on uninterrupted, conditioned power and thermally manageable enclosures. Unprotected voltage drops or haphazardly stacked servers cause silent hardware degradation and costly outages.",
+        "Scaling a server room or upgrading an older computer centre requires matching server racks, power distribution units (PDUs) and single-phase or three-phase UPS capacity (from small office 1 kVA units up to 1000 kVA facility systems) to real electrical load, plus chip-level servicing capability when components age.",
+        "Where workloads also span remote offices or elastic applications, combining physical server infrastructure with a deliberate cloud assessment and hybrid cloud roadmap gives leadership predictable performance without unnecessary operating expenditure."
+      ],
+      "childSlugs": ["ups-systems", "data-center-infrastructure", "cloud-managed-services"]
+    },
+    {
+      "slug": "amc-and-support",
+      "name": "AMC and Support Services",
+      "url": "/solutions/amc-and-support/",
+      "photoId": "amc-review",
+      "homeThumbPhotoId": "contract-signing",
+      "shortSummary": "Annual maintenance contracts, chip-level computer, printer and UPS repairs, remote monitoring, onsite engineering support, commercial facility management and technical manpower supply.",
+      "heroLead": "Keep existing computers, networks, printers, copiers and UPS infrastructure dependable with qualified engineers and structured contracts.",
+      "covers": [
+        {
+          "title": "Annual Maintenance Contracts (AMC)",
+          "items": [
+            "Comprehensive AMC coverage across computer maintenance, LAN maintenance, copier maintenance, printer maintenance and UPS maintenance",
+            "Proactive monitoring of networks and computers covered under a service contract",
+            "Flexible contract structures for government departments, educational campuses, hospitals and corporate offices"
+          ]
+        },
+        {
+          "title": "Computer, Printer and UPS Maintenance and Repair",
+          "items": [
+            "Desktop, laptop, server, monitor, scanner, printer and UPS repairs and upgrades",
+            "Hard drive data recovery, operating system debugging, memory paging fixes, virus removal and remote support"
+          ]
+        },
+        {
+          "title": "Onsite Support and Facility Management Services",
+          "items": [
+            "Dedicated engineering and non-engineering facility management across commercial and institutional sites",
+            "Minor repairs, housekeeping oversight, routine maintenance tasks and vendor coordination"
+          ]
+        },
+        {
+          "title": "Manpower Supply",
+          "items": [
+            "Structured screening, evaluation and placement of technical personnel matched to client roles",
+            "Direct submission portals for hiring organisations and registering candidates"
+          ]
+        }
+      ],
+      "brandsNote": "",
+      "sectorSlugs": ["government", "corporate-and-healthcare", "manufacturing-and-industrial", "infrastructure-and-hospitality"],
+      "whenNeededTitle": "When an organisation needs a unified AMC and support partner",
+      "whenNeededBody": [
+        "Once initial hardware warranties expire or multi-brand equipment accumulates across departments, internal teams often end up juggling separate vendors for desktops, printers, network switches and UPS batteries.",
+        "Consolidating day-to-day maintenance under an Annual Maintenance Contract provides one accountable team of experienced computer engineers trained across multi-vendor desktops, laptops, servers, copiers, printers and LAN equipment. Networks and computers under a service contract are proactively monitored rather than waiting for faults to escalate.",
+        "Organisations expanding campus facilities or staffing IT desks can also combine hardware maintenance with onsite support, commercial facility management and screened technical manpower placement across Hyderabad, Telangana and Andhra Pradesh."
+      ],
+      "childSlugs": ["annual-maintenance-contracts", "computer-and-laptop-repair", "facility-management", "manpower-supply"]
+    }
+  ],
+  "services": [
+    {
+      "slug": "desktops-laptops-workstations",
+      "pillarSlug": "it-infrastructure",
+      "name": "Desktops, Laptops and Workstations",
+      "url": "/solutions/desktops-laptops-workstations/",
+      "photoId": "workspace-open",
+      "ctaType": "supply_install",
+      "shortSummary": "Branded desktops, laptops, tablet PCs, workstations, LCD monitors, parts and peripherals configured for business, classroom and public sector deployments.",
+      "whatWeProvide": [
+        "Branded desktop computers, business laptops, tablet PCs and high-performance workstations",
+        "Hardware from leading manufacturers including HP, Compaq, IBM, Dell, Acer, HCL, Zenith and Samsung",
+        "Computer assembling and initial operating system and application software installation",
+        "Laptop and desktop replacement parts and internal storage accessories",
+        "Peripherals including LCD monitors, hard disks, DVD writers, mice and web cameras with speakers"
+      ],
+      "sectorSlugs": ["government", "corporate-and-healthcare", "manufacturing-and-industrial", "infrastructure-and-hospitality"],
+      "relatedSlugs": ["servers-and-storage", "printers-copiers-peripherals", "annual-maintenance-contracts"],
+      "explainerHeading": "Matching endpoint hardware to institutional and corporate roles",
+      "explainer": [
+        "Selecting workplace computing hardware works best when device profiles match actual daily workloads rather than buying uniform specifications across every department. Administrative desks and academic laboratories often favour serviceability and long-life desktop form factors paired with crisp LCD monitors, while travelling project managers, clinical coordinators and faculty rely on durable laptops and tablet PCs.",
+        "Engineering, design, GIS and research departments frequently demand dedicated workstations with stronger memory and compute headroom. Sourcing endpoints together with mice, web cameras with speakers, external hard disks and spare parts simplifies rollout and prevents delays caused by missing desk accessories.",
+        "Before delivery, Varun Shree Infotech handles computer assembling, basic software installation and configuration checks so machines enter service cleanly. Organisations can also fold newly supplied fleets directly into an annual maintenance contract for unified lifecycle support across Hyderabad, Telangana and Andhra Pradesh."
+      ]
+    },
+    {
+      "slug": "servers-and-storage",
+      "pillarSlug": "it-infrastructure",
+      "name": "Servers and Storage Solutions",
+      "url": "/solutions/servers-and-storage/",
+      "photoId": "server-cabinets",
+      "ctaType": "supply_install",
+      "shortSummary": "Customised server and storage hardware built for application fit and long-term efficiency, covering consolidation, VMware virtualisation, thin clients and VPN.",
+      "whatWeProvide": [
+        "Customised server and storage hardware aligned to application workload and longevity",
+        "Branded server lines including IBM, HP, Dell and enterprise compute platforms",
+        "Storage consolidation to replace fragmented departmental drives with managed central storage",
+        "VMware virtualisation environments consolidating multiple services onto physical hosts",
+        "Thin client architecture deployment for centralised desktop administration",
+        "Cloud networking integration, network security hardening and Virtual Private Network (VPN) setup",
+        "Ongoing server management, maintenance and repairs"
+      ],
+      "sectorSlugs": ["government", "corporate-and-healthcare", "manufacturing-and-industrial"],
+      "relatedSlugs": ["data-center-infrastructure", "cloud-managed-services", "network-security"],
+      "explainerHeading": "Why structured server sizing and storage consolidation matter",
+      "explainer": [
+        "As organisations add ERP software, campus student portals, hospital information systems or shared engineering repositories, scattered standalone PCs acting as file shares quickly become bottlenecks and data-loss risks. Customised server and storage hardware resolves this by sizing memory, disk redundancy and network throughput around actual application behaviour.",
+        "Consolidating storage and introducing VMware virtualisation allows IT teams to host multiple virtual servers cleanly on reliable physical hardware, improving utilisation and simplifying backup routines. Where desks run standardised web or terminal software, pairing central servers with thin clients cuts local endpoint complexity.",
+        "Our technical team supports server hardware selection, installation, VPN access configuration for branch offices, firewall alignment and ongoing server administration so institutional and corporate workloads stay predictable over their operational life."
+      ]
+    },
+    {
+      "slug": "printers-copiers-peripherals",
+      "pillarSlug": "it-infrastructure",
+      "name": "Printers, Copiers and Peripherals",
+      "url": "/solutions/printers-copiers-peripherals/",
+      "photoId": "copier-hand",
+      "ctaType": "supply_install",
+      "secondaryCtaType": "maintenance_repair",
+      "shortSummary": "Supply and chip-level service for laser, inkjet, multifunction and network printers, heavy-duty copiers, scanners, cartridges and office peripherals.",
+      "whatWeProvide": [
+        "Supply and chip-level service of office copiers of all types",
+        "Supply and chip-level service of laser, inkjet, multifunction and network printers",
+        "Branded printing and scanning lines including HP, Canon, Samsung and additional OEM options",
+        "Document scanners and multifunction imaging hardware",
+        "Genuine replacement parts, printer accessories, toner cartridges and peripherals"
+      ],
+      "sectorSlugs": ["government", "corporate-and-healthcare", "manufacturing-and-industrial", "infrastructure-and-hospitality"],
+      "relatedSlugs": ["desktops-laptops-workstations", "annual-maintenance-contracts", "computer-and-laptop-repair"],
+      "explainerHeading": "Chip-level print and copier servicing beyond routine cartridge swaps",
+      "explainer": [
+        "Administrative offices, hospital registration desks, examination cells and engineering project sites depend heavily on reliable printing, scanning and copying. When a departmental multifunction copier or high-duty network laser printer fails due to formatter board, power supply or fuser control faults, basic swap technicians often recommend costly full-unit replacement.",
+        "Chip-level servicing diagnoses and repairs circuit boards and control assemblies at component level, extending device life and controlling maintenance spending. Combining chip-level technical capability with dependable supply of new printers, scanners and cartridges keeps departmental document workflows moving.",
+        "Print and copier fleets can also be included inside comprehensive Annual Maintenance Contracts, uniting computer maintenance, network printing configuration and hardware repairs under one scheduled support structure."
+      ]
+    },
+    {
+      "slug": "structured-cabling-and-lan",
+      "pillarSlug": "networking-and-security",
+      "name": "Structured Cabling and LAN",
+      "url": "/solutions/structured-cabling-and-lan/",
+      "photoId": "patch-cables",
+      "ctaType": "supply_install",
+      "shortSummary": "Wired local area network architecture using CAT5e and CAT6 cabling, network module installation, switch debugging and LAN productivity support.",
+      "whatWeProvide": [
+        "Wired local area network (LAN) cabling using CAT5e and CAT6 twisted-pair infrastructure",
+        "Network module installation, wall outlets and patch panel organisation",
+        "LAN configuration linking computers, printers and servers inside an office, building or campus",
+        "Debugging of network modules, managed switches and routers",
+        "Productivity optimisation and transition support for new and existing LAN environments"
+      ],
+      "sectorSlugs": ["government", "corporate-and-healthcare", "manufacturing-and-industrial", "infrastructure-and-hospitality"],
+      "relatedSlugs": ["wireless-and-wan-networking", "network-security", "annual-maintenance-contracts"],
+      "explainerHeading": "Building a clean foundation for internal office and campus traffic",
+      "explainer": [
+        "Local area networks connect every workstation, network printer, IP camera, biometric terminal and server within a building or campus. When cabling is unlabelled, pinched behind furniture or patched through ad-hoc desktop switches, intermittent packet drops and slow file transfers waste staff hours and complicate every troubleshooting call.",
+        "Structured cabling using standard CAT5e or CAT6 runs terminates neatly into dedicated network modules and central patch panels inside server racks. Proper layout allows technicians to trace any desk port immediately, isolate faults in minutes and expand workstations without rewiring core corridors.",
+        "Whether commissioning a brand-new floor layout or stabilising an existing LAN environment across Hyderabad, Telangana and Andhra Pradesh, our engineers configure switches, debug network modules and keep wired infrastructure tidy and serviceable."
+      ]
+    },
+    {
+      "slug": "wireless-and-wan-networking",
+      "pillarSlug": "networking-and-security",
+      "name": "Wireless and WAN Networking",
+      "url": "/solutions/wireless-and-wan-networking/",
+      "photoId": "laptop-sunlit",
+      "ctaType": "supply_install",
+      "shortSummary": "Enterprise Wi-Fi access point installation, LAN, MAN and WAN configuration, remote network management and support for multi-site connectivity.",
+      "whatWeProvide": [
+        "Wireless network deployment using enterprise Wi-Fi access points",
+        "Design, installation and maintenance of Wide Area Network (WAN) and Metropolitan Area Network (MAN) systems",
+        "Installation and ongoing management of remote branch networks",
+        "Software support covering workstation networking and company file server connectivity",
+        "Remote management and monitoring support for distributed links"
+      ],
+      "sectorSlugs": ["government", "corporate-and-healthcare", "manufacturing-and-industrial", "infrastructure-and-hospitality"],
+      "relatedSlugs": ["structured-cabling-and-lan", "network-security", "servers-and-storage"],
+      "explainerHeading": "Connecting mobile workforces and geographically distributed sites",
+      "explainer": [
+        "Modern campuses, hospitals, warehouses and multi-floor offices rely on wireless networking alongside wired desk outlets so staff with laptops, tablet PCs and handheld terminals can move between rooms without losing sessions. Properly positioned Wi-Fi access points eliminate dead spots and manage dense user clusters cleanly.",
+        "When operations span multiple buildings across a city or distant districts, Wide Area Network (WAN) architecture bridges remote branches, project offices and regional warehouses with head-office servers using appropriate telecom circuits and secure routing.",
+        "Varun Shree Infotech designs, installs and maintains LAN, MAN and WAN infrastructure, supporting both the underlying routers and the workstation and file server software configuration needed for dependable cross-site access."
+      ]
+    },
+    {
+      "slug": "network-security",
+      "pillarSlug": "networking-and-security",
+      "name": "Network Security",
+      "url": "/solutions/network-security/",
+      "photoId": "server-aisle-tech",
+      "ctaType": "supply_install",
+      "shortSummary": "Firewall and proxy server security, web, mail and file server configuration, router debugging and ongoing remote monitoring support.",
+      "whatWeProvide": [
+        "Network perimeter protection using firewall appliances and proxy servers",
+        "Installation and configuration of web servers, mail servers and internal file servers",
+        "Debugging of routers, switches and network security modules",
+        "VPN setup for protected remote access across sites",
+        "Remote management and monitoring support with remote client installation"
+      ],
+      "sectorSlugs": ["government", "corporate-and-healthcare", "manufacturing-and-industrial"],
+      "relatedSlugs": ["structured-cabling-and-lan", "wireless-and-wan-networking", "servers-and-storage"],
+      "explainerHeading": "Controlled boundaries for internal servers and internet traffic",
+      "explainer": [
+        "Any network connected to external broadband circuits or remote branch offices needs clear traffic filtering between trusted internal workstations and public networks. Without properly configured firewalls and proxy servers, internal file servers, mail systems and endpoint PCs are left exposed to unwanted inbound connections and uncontrolled outbound usage.",
+        "Effective network security combines perimeter enforcement with disciplined internal server configuration. Setting up web servers, mail servers and file servers cleanly alongside segmented routing keeps administrative, clinical or financial traffic separated from guest or general traffic.",
+        "For contracted environments, Varun Shree Infotech combines firewall and server configuration with remote client installation and ongoing monitoring so network anomalies and security alerts are spotted promptly."
+      ]
+    },
+    {
+      "slug": "interactive-flat-panels",
+      "pillarSlug": "enterprise-av-and-collaboration",
+      "name": "Interactive Flat Panels",
+      "url": "/solutions/interactive-flat-panels/",
+      "photoId": "av-meeting-duotone",
+      "ctaType": "supply_install",
+      "shortSummary": "Interactive flat panel displays for classrooms, training centres and boardrooms enabling hands-on presentations, lessons, quizzes and group collaboration.",
+      "whatWeProvide": [
+        "Interactive flat panel display supply and room mounting",
+        "Setup for school and college classrooms, training halls and corporate meeting rooms",
+        "Hands-on digital whiteboard and presentation readiness for lectures, workshops, games and quizzes",
+        "Integration with classroom PCs, laptops, video conferencing and room audio systems"
+      ],
+      "sectorSlugs": ["government", "corporate-and-healthcare", "infrastructure-and-hospitality"],
+      "relatedSlugs": ["public-address-systems", "desktops-laptops-workstations", "structured-cabling-and-lan"],
+      "explainerHeading": "Replacing dim projectors with direct touch collaboration",
+      "explainer": [
+        "Interactive flat panels bring direct touch writing, clear bright screen visibility in lit rooms and seamless switching between laptops, local storage and educational tools. Unlike ceiling projectors that cast shadows when speakers stand near the board and lose brightness as lamps age, flat panels stay sharp during normal classroom lighting.",
+        "Educators use interactive displays to run lessons, annotate diagrams, host quizzes and keep students engaged in hands-on sessions. Corporate teams and training rooms use the same panels to review project drawings, run presentations and capture meeting notes directly on screen.",
+        "Varun Shree Infotech supplies and integrates interactive flat panels together with classroom desktops, structured cabling and meeting room audio so rooms work reliably from the first day of instruction."
+      ]
+    },
+    {
+      "slug": "public-address-systems",
+      "pillarSlug": "enterprise-av-and-collaboration",
+      "name": "Public Address Systems",
+      "url": "/solutions/public-address-systems/",
+      "photoId": "corporate-office",
+      "ctaType": "supply_install",
+      "shortSummary": "Enterprise public address and professional audio systems for campus announcements, auditoriums, commercial facilities, hospitals and industrial sites.",
+      "whatWeProvide": [
+        "Enterprise public address (PA) systems for scheduled and emergency announcements",
+        "Professional audio equipment for conference halls, classrooms, auditoriums and venues",
+        "Speaker, amplifier and microphone installation integrated with building wiring",
+        "Optional coordination with enterprise fire alarm detection notification workflows"
+      ],
+      "sectorSlugs": ["government", "corporate-and-healthcare", "manufacturing-and-industrial", "infrastructure-and-hospitality"],
+      "relatedSlugs": ["fire-alarm-detection", "interactive-flat-panels", "structured-cabling-and-lan"],
+      "explainerHeading": "Intelligible facility-wide audio for daily and urgent communication",
+      "explainer": [
+        "Large educational campuses, hospitals, assembly plants, convention centres and multi-storey commercial offices often need to reach staff, students or visitors simultaneously with clear voice announcements. Telephone paging or ad-hoc portable speakers break down quickly across noisy machinery zones or spread-out corridors.",
+        "A dedicated public address system routes amplified audio cleanly across zoned speaker runs so receptionists, campus coordinators or safety officers can broadcast announcements to single wings or entire buildings as needed.",
+        "When paired with professional audio setups in meeting halls and enterprise fire alarm detection on safety panels, one coordinated acoustic installation serves daily coordination and emergency guidance together."
+      ]
+    },
+    {
+      "slug": "cctv-surveillance",
+      "pillarSlug": "surveillance-and-access-control",
+      "name": "CCTV Surveillance Systems",
+      "url": "/solutions/cctv-surveillance/",
+      "photoId": "cctv-cameras",
+      "ctaType": "supply_install",
+      "shortSummary": "HD CCTV cameras, IP CCTV cameras, DVR and NVR systems installed and configured for commercial buildings, campuses, factories and residential estates.",
+      "whatWeProvide": [
+        "HD CCTV cameras for clear coaxial analogue-HD surveillance deployments",
+        "IP CCTV cameras integrated over structured CAT5e/CAT6 network cabling",
+        "Digital Video Recorder (DVR) and Network Video Recorder (NVR) systems",
+        "Camera placement planning, cabling, recording storage sizing and monitoring setup"
+      ],
+      "sectorSlugs": ["government", "corporate-and-healthcare", "manufacturing-and-industrial", "infrastructure-and-hospitality"],
+      "relatedSlugs": ["access-control-systems", "biometric-attendance", "structured-cabling-and-lan"],
+      "explainerHeading": "Choosing between HD and IP CCTV camera architectures",
+      "explainer": [
+        "Video surveillance protects entrances, loading bays, corridors, server rooms and perimeter gates while providing an objective visual log of site activity. Matching camera architecture to building layout prevents blind spots and storage shortfalls.",
+        "HD CCTV paired with DVR recorders suits straightforward premises or sites reusing coaxial cabling routes, whereas IP CCTV cameras connected to NVR appliances ride cleanly over structured Ethernet switches, carry power and data over a single network cable where supported, and scale smoothly across multi-building campuses.",
+        "Varun Shree Infotech handles camera supply, cabling, NVR or DVR setup and display monitoring integration, backed by ongoing hardware and UPS support so cameras stay online even during utility power dips."
+      ]
+    },
+    {
+      "slug": "biometric-attendance",
+      "pillarSlug": "surveillance-and-access-control",
+      "name": "Biometric Attendance Systems",
+      "url": "/solutions/biometric-attendance/",
+      "photoId": "cover-laptop",
+      "ctaType": "supply_install",
+      "shortSummary": "Biometric time and attendance terminals using fingerprint scanners, key card access and facial recognition for offices, colleges and manufacturing plants.",
+      "whatWeProvide": [
+        "Biometric time and attendance terminals installed at staff entrances and shift gates",
+        "Systems of this type often include biometric scanners, key card access and facial recognition",
+        "Integration onto local area networks for central attendance tracking and administrative reporting",
+        "Configuration support and ongoing terminal maintenance"
+      ],
+      "sectorSlugs": ["government", "corporate-and-healthcare", "manufacturing-and-industrial", "infrastructure-and-hospitality"],
+      "relatedSlugs": ["access-control-systems", "cctv-surveillance", "structured-cabling-and-lan"],
+      "explainerHeading": "Accurate staff timekeeping without manual paper registers",
+      "explainer": [
+        "Manual paper sign-in sheets and standalone card punches introduce transcription mistakes and payroll reconciliation delays across growing offices, universities, hospitals and multi-shift manufacturing plants.",
+        "Biometric time and attendance systems capture timestamped entry and exit logs directly at employee doorways. Depending on workplace hygiene and traffic speed requirements, systems of this type often include fingerprint biometric scanners, RFID key card access, or touchless facial recognition terminals linked directly to administrative software over the LAN.",
+        "Where an organisation needs both attendance logging and physical door restriction around high-value rooms, attendance terminals can be paired cleanly with dedicated Access Control Systems."
+      ]
+    },
+    {
+      "slug": "access-control-systems",
+      "pillarSlug": "surveillance-and-access-control",
+      "name": "Access Control Systems",
+      "url": "/solutions/access-control-systems/",
+      "photoId": "tower-building",
+      "ctaType": "supply_install",
+      "shortSummary": "Electronic access control systems and video door phones governing room entry, custom time schedules, zone lock-down and live break-in event visibility.",
+      "whatWeProvide": [
+        "Electronic entry and exit monitoring that permits authorised staff and denies unverified entry",
+        "Customisable access levels granting specific individuals permission during defined hours",
+        "Options combining biometric scanners, key card readers and facial recognition",
+        "Room or zone lock-down capability when a security threat is detected",
+        "Immediate live video display when a break-in is in progress and event data logging to recognise alarm conditions",
+        "Video door phones for controlled reception and entrance screening"
+      ],
+      "sectorSlugs": ["government", "corporate-and-healthcare", "manufacturing-and-industrial", "infrastructure-and-hospitality"],
+      "relatedSlugs": ["cctv-surveillance", "biometric-attendance", "fire-alarm-detection"],
+      "explainerHeading": "Protecting vaults, server rooms and restricted floors",
+      "explainer": [
+        "Establishments handling sensitive equipment, records or high-value assets such as banks, jewellery stores, hospital laboratories, pharmaceutical stores and corporate server rooms cannot rely solely on mechanical keys that can be copied or left unlocked.",
+        "Access control systems placed at room entrances and exits enforce per-person and time-of-day rules automatically. Operators can update permissions immediately when staff roles change, lock down a room or zone if a threat is detected, view live video during an alarm condition and collect structured audit trails of every entry attempt.",
+        "Alongside multi-door access control, video door phones let reception desks and security booths visually verify visitors before releasing entrance locks."
+      ]
+    },
+    {
+      "slug": "fire-alarm-detection",
+      "pillarSlug": "surveillance-and-access-control",
+      "name": "Enterprise Fire Alarm Detection",
+      "url": "/solutions/fire-alarm-detection/",
+      "photoId": "site-engineers",
+      "ctaType": "supply_install",
+      "shortSummary": "Enterprise fire alarm detection and integrated public address systems supporting early hazard warning and building-wide safety announcements.",
+      "whatWeProvide": [
+        "Enterprise fire alarm detection equipment for commercial buildings, campuses and industrial premises",
+        "Integration with Public Address (PA) systems for prompt evacuation and floor announcements",
+        "Coordinated low-voltage cabling installation and zone testing",
+        "Backup power alignment so safety systems remain functional during power interruptions"
+      ],
+      "sectorSlugs": ["government", "corporate-and-healthcare", "manufacturing-and-industrial", "infrastructure-and-hospitality"],
+      "relatedSlugs": ["public-address-systems", "cctv-surveillance", "access-control-systems"],
+      "explainerHeading": "Early detection paired with clear occupant guidance",
+      "explainer": [
+        "Workplaces, academic blocks, hospitals, warehouses and hospitality venues face serious operational and human risks if smoke or fire events go unnoticed inside utility rooms, server closets or storage areas.",
+        "Enterprise fire alarm detection provides early hazard warnings across zones, while pairing detection panels with Public Address (PA) speakers delivers clear, intelligible voice announcements guiding employees and visitors calmly.",
+        "Varun Shree Infotech installs enterprise fire alarm detection and PA infrastructure alongside structured cabling and access control, helping organisations establish a unified low-voltage safety layer."
+      ]
+    },
+    {
+      "slug": "ups-systems",
+      "pillarSlug": "data-center-and-power",
+      "name": "UPS Systems Supply and Service",
+      "url": "/solutions/ups-systems/",
+      "photoId": "factory-managers",
+      "ctaType": "supply_install",
+      "secondaryCtaType": "maintenance_repair",
+      "shortSummary": "Supply, installation, preventive maintenance, troubleshooting and chip-level repair of single-phase and three-phase UPS systems from 1 kVA to 1000 kVA.",
+      "whatWeProvide": [
+        "Supply and commissioning of single-phase and three-phase UPS systems from 1 kVA to 1000 kVA",
+        "Chip-level diagnostics, servicing and component repair by specialised engineers",
+        "Preventive maintenance, fault troubleshooting and battery infrastructure coordination",
+        "Dynamic service plans designed for organisations with multi-site UPS installations"
+      ],
+      "sectorSlugs": ["government", "corporate-and-healthcare", "manufacturing-and-industrial", "infrastructure-and-hospitality"],
+      "relatedSlugs": ["data-center-infrastructure", "annual-maintenance-contracts", "computer-and-laptop-repair"],
+      "explainerHeading": "Continuous conditioned power from desktop desks to 1000 kVA plants",
+      "explainer": [
+        "Power fluctuations, brownouts and utility outages interrupt server operations, corrupt active databases and shorten the life of desktop power supplies, copiers and lab instruments. An Uninterruptible Power Supply bridges outages instantly while conditioning incoming voltage before it reaches sensitive electronics.",
+        "Requirements differ sharply by facility: individual workstations or small branch routers rely on compact single-phase 1 kVA to 10 kVA UPS units, while full data centers, hospital wards, manufacturing lines and college campuses require three-phase UPS infrastructure scaling up to 1000 kVA.",
+        "Varun Shree Infotech supports the full lifecycle from capacity selection and installation through chip-level repair and multi-site AMC service plans across Hyderabad, Telangana and Andhra Pradesh."
+      ]
+    },
+    {
+      "slug": "data-center-infrastructure",
+      "pillarSlug": "data-center-and-power",
+      "name": "Server Racks and Data Center Infrastructure",
+      "url": "/solutions/data-center-infrastructure/",
+      "photoId": "server-cabinets",
+      "ctaType": "supply_install",
+      "shortSummary": "Server racks, power distribution units (PDUs), structured cabling, storage consolidation and physical server room organisation.",
+      "whatWeProvide": [
+        "Enclosed server racks and structured equipment mounting",
+        "Power Distribution Units (PDUs) and rack-level power organisation",
+        "Integration with single-phase and three-phase UPS systems",
+        "Structured CAT5e/CAT6 patching, network security separation and server management readiness",
+        "Storage consolidation, thin clients, VMware virtualisation and VPN integration"
+      ],
+      "sectorSlugs": ["government", "corporate-and-healthcare", "manufacturing-and-industrial"],
+      "relatedSlugs": ["ups-systems", "servers-and-storage", "cloud-managed-services"],
+      "explainerHeading": "Organising physical server rooms for airflow, safety and serviceability",
+      "explainer": [
+        "An improvised server room with open shelves, tangled extension boards and trailing Ethernet cords invites overheating, accidental power disconnects and lengthy outages whenever a switch or server needs maintenance.",
+        "Dedicated server racks, clean rack-mounted Power Distribution Units (PDUs), tidy front-to-back cabling paths and right-sized UPS protection transform server closets and campus data centers into manageable engineering environments. Every port, power feed and host remains accessible without disturbing neighbouring equipment.",
+        "Combined with server hardware supply, storage consolidation and network security setup, Varun Shree Infotech helps organisations build reliable on-premises server rooms designed for years of structured growth."
+      ]
+    },
+    {
+      "slug": "cloud-managed-services",
+      "pillarSlug": "data-center-and-power",
+      "name": "Cloud Managed Services",
+      "url": "/solutions/cloud-managed-services/",
+      "photoId": "cloud-devices",
+      "ctaType": "supply_install",
+      "shortSummary": "Cloud adoption roadmaps, assessment, workload migration and management across virtual, hybrid cloud and converged infrastructure.",
+      "whatWeProvide": [
+        "Cloud assessment and practical adoption roadmap planning",
+        "Workload migration and ongoing cloud operations management",
+        "Enablement and automation across virtual, hybrid cloud and converged infrastructure platforms",
+        "IT infrastructure modernisation aimed at reducing unnecessary operational expenses and improving productivity"
+      ],
+      "sectorSlugs": ["corporate-and-healthcare", "government", "infrastructure-and-hospitality"],
+      "relatedSlugs": ["servers-and-storage", "data-center-infrastructure", "network-security"],
+      "explainerHeading": "Connecting on-premises servers with structured cloud operations",
+      "explainer": [
+        "Many organisations run a mix of local office hardware and external cloud-hosted applications, but struggle when workloads migrate piecemeal without clear cost governance, network security or hybrid connectivity.",
+        "A structured cloud roadmap begins by assessing existing servers, storage, VPN requirements and software dependencies before deciding which systems belong in virtual, hybrid cloud or converged infrastructure environments. Clear planning helps modernise IT operations while avoiding unnecessary recurring expenses.",
+        "Varun Shree Infotech works alongside internal IT teams to assess, migrate and manage cloud workloads coherently with on-premises networks, servers and endpoint security."
+      ]
+    },
+    {
+      "slug": "annual-maintenance-contracts",
+      "pillarSlug": "amc-and-support",
+      "name": "Annual Maintenance Contracts",
+      "url": "/solutions/annual-maintenance-contracts/",
+      "photoId": "contract-signing",
+      "sidePhotoId": "lab-monitors-strip",
+      "ctaType": "maintenance_repair",
+      "shortSummary": "Comprehensive annual maintenance contracts covering computers, LANs, copiers, printers and UPS systems with proactive monitoring under contract.",
+      "whatWeProvide": [
+        "Computer maintenance covering desktops, laptops, servers and workstation setups",
+        "LAN maintenance and debugging of switches, routers and network modules",
+        "Copier maintenance and printer maintenance including chip-level technical capability",
+        "UPS maintenance across single-phase and three-phase installations",
+        "Proactive monitoring of networks and computers placed under a service contract",
+        "Contracts structured for central and state governments, engineering colleges, hospitals, schools and corporate offices"
+      ],
+      "sectorSlugs": ["government", "corporate-and-healthcare", "manufacturing-and-industrial", "infrastructure-and-hospitality"],
+      "relatedSlugs": ["computer-and-laptop-repair", "ups-systems", "facility-management"],
+      "explainerHeading": "Predictable multi-asset IT care under one technical team",
+      "explainer": [
+        "Managing IT equipment through emergency call-outs alone leaves offices exposed to sudden breakdowns, uncoordinated repair bills and long waits while parts are sourced. An Annual Maintenance Contract (AMC) establishes scheduled preventive care and direct technical escalation across your active hardware fleet.",
+        "Varun Shree Infotech offers two complementary contract tracks: comprehensive hardware AMCs spanning desktops, laptops, servers, printers, scanners, copiers and UPS units; and networking contracts covering WAN and LAN infrastructure where networks and computers under contract are proactively monitored.",
+        "With engineers trained in corporate service discipline and experience across multi-brand equipment in Hyderabad, Telangana and Andhra Pradesh, our team bridges installation, ongoing troubleshooting and component-level repair without splitting responsibility across multiple contractors."
+      ]
+    },
+    {
+      "slug": "computer-and-laptop-repair",
+      "pillarSlug": "amc-and-support",
+      "name": "Computer and Laptop Maintenance and Repair",
+      "url": "/solutions/computer-and-laptop-repair/",
+      "photoId": "workspace-open",
+      "ctaType": "maintenance_repair",
+      "shortSummary": "Hardware repairs and upgrades for servers, desktops, laptops, monitors, scanners, printers and UPS alongside data recovery, OS debugging and remote support.",
+      "whatWeProvide": [
+        "Server maintenance and repairs",
+        "UPS, scanner and printer repair",
+        "Desktop maintenance and repairs",
+        "Laptop maintenance, hardware upgrades and repairs",
+        "Monitor repairs",
+        "Hard drive data recovery",
+        "Operating system debugging and memory paging issue resolution",
+        "Virus and malware removal, with data preserved wherever possible",
+        "Remote management and monitoring support including remote client installation"
+      ],
+      "sectorSlugs": ["government", "corporate-and-healthcare", "manufacturing-and-industrial", "infrastructure-and-hospitality"],
+      "relatedSlugs": ["annual-maintenance-contracts", "printers-copiers-peripherals", "ups-systems"],
+      "explainerHeading": "Comprehensive fault diagnosis from hardware components to operating systems",
+      "explainer": [
+        "Workstation and server slowdowns rarely trace back to a single cause. A failing hard disk, memory paging misconfiguration, damaged LCD monitor inverter, corrupted operating system update or malware infection can halt daily operations just as abruptly as a broken laptop hinge or faulty motherboard.",
+        "Our technical team combines component-level hardware repair, replacement part supply and software-level debugging under one service workflow. From recovering files off failing hard drives and resolving memory paging issues to removing viruses with data preserved wherever possible, machines are restored methodically rather than wiped indiscriminately.",
+        "For organisations across Hyderabad, Telangana and Andhra Pradesh, we also install remote support clients so engineers can inspect routine OS, printer and network diagnostics quickly without waiting for minor issues to accumulate."
+      ]
+    },
+    {
+      "slug": "facility-management",
+      "pillarSlug": "amc-and-support",
+      "name": "Facility Management Services",
+      "url": "/solutions/facility-management/",
+      "photoId": "factory-managers",
+      "ctaType": "maintenance_repair",
+      "shortSummary": "Commercial engineering and non-engineering facility management for offices, campuses, institutions and industrial sites covering maintenance and vendor coordination.",
+      "whatWeProvide": [
+        "Engineering and non-engineering facility management services for commercial and institutional premises",
+        "Preventive upkeep and minor repair execution across office buildings, campuses and industrial sites",
+        "Housekeeping oversight and daily operational site discipline",
+        "Scheduled maintenance task tracking across utility and workplace systems",
+        "Structured vendor coordination to keep multi-service buildings running smoothly"
+      ],
+      "sectorSlugs": ["corporate-and-healthcare", "government", "manufacturing-and-industrial", "infrastructure-and-hospitality"],
+      "relatedSlugs": ["annual-maintenance-contracts", "manpower-supply", "ups-systems"],
+      "explainerHeading": "Single-point site coordination for offices, institutions and industrial premises",
+      "explainer": [
+        "Managing modern corporate offices, educational campuses, hospitals and industrial parks involves far more than maintaining servers and desks. Minor electrical or building repairs, housekeeping oversight, preventive checks and specialist external contractors all compete for administrative staff time.",
+        "Varun Shree Infotech extends its technical discipline into commercial facility management services across Andhra Pradesh and Telangana, handling both engineering and non-engineering maintenance duties with clear operational accountability.",
+        "Pairing facility management with IT annual maintenance contracts gives site heads and operations managers one reliable point of coordination across physical premises, utility upkeep and workplace technology."
+      ]
+    },
+    {
+      "slug": "manpower-supply",
+      "pillarSlug": "amc-and-support",
+      "name": "Manpower Supply",
+      "url": "/solutions/manpower-supply/",
+      "photoId": "site-engineers",
+      "ctaType": "manpower_dual",
+      "shortSummary": "Structured candidate screening, evaluation and placement matching technical and operational staff with roles in client organisations.",
+      "whatWeProvide": [
+        "Manpower supply and recruitment support for client organisations across IT and commercial operations",
+        "Structured candidate screening and technical evaluation against employer job requirements",
+        "Matching qualified candidates to open technical, support and site operational posts",
+        "Dedicated employer requirement intake and candidate interest registration on one page"
+      ],
+      "sectorSlugs": ["corporate-and-healthcare", "government", "manufacturing-and-industrial", "infrastructure-and-hospitality"],
+      "relatedSlugs": ["facility-management", "annual-maintenance-contracts", "computer-and-laptop-repair"],
+      "explainerHeading": "Screening and matching technical talent for client operations",
+      "explainer": [
+        "Organisations expanding support desks, managing multi-building campuses or staffing project offices frequently need dependable technicians, operators and site personnel without diverting internal department heads into weeks of initial resume sifting.",
+        "Varun Shree Infotech evaluates applicants through structured screening focused on practical role fit, technical capability and reliability before matching candidates to open posts inside client organisations. Employers retain clarity over role duration, location and required skills from the outset.",
+        "Both employers submitting staffing requirements and candidates registering interest for technical or operational roles can submit details directly through the dedicated intake forms below."
+      ]
+    }
+  ]
+}

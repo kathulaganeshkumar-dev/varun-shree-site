@@ -1,0 +1,80 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ResponsivePhoto from '../components/ResponsivePhoto.astro';
+import ClientLogoWall from '../components/ClientLogoWall.astro';
+import TwoPathCta from '../components/TwoPathCta.astro';
+import { clients, getPageMeta, sectors, site } from '../lib/siteData';
+
+const meta = getPageMeta('/clients/');
+---
+<BaseLayout
+  title={meta.title}
+  description={meta.description}
+  currentUrl="/clients/"
+  indexable={true}
+  heroPhotoId="contract-signing"
+  heroSizes="(max-width: 899px) 92vw, 560px"
+>
+  <section class="band band-white" aria-labelledby="clients-h1">
+    <div class="container split-grid">
+      <div>
+        <h1 id="clients-h1">{meta.h1}</h1>
+        <p class="mt-md">
+          {site.legalName} serves {clients.length} client organisations pictured in the company profiles across central and state government departments, universities, colleges, hospitals, corporate workspaces, manufacturing plants and infrastructure contractors.
+        </p>
+        <p class="text-soft">
+          Hover or focus any tile below to inspect the organisation logo in full colour. Individual project details are shared only when formally authorised by the respective client organisation.
+        </p>
+        <div class="btn-row mt-md">
+          <a class="btn btn-primary" href="/request-a-quote/">Request a quote</a>
+          <a class="btn btn-secondary" href="/sectors/">Explore sectors we serve</a>
+        </div>
+      </div>
+
+      <div>
+        <ResponsivePhoto
+          photoId="contract-signing"
+          ratio="16x9"
+          sizes="(max-width: 899px) 92vw, 560px"
+          isHero={true}
+        />
+      </div>
+    </div>
+  </section>
+
+  {
+    site.showClientLogos && (
+      <section class="band band-mist" aria-labelledby="clients-wall-title">
+        <div class="container">
+          <div class="section-intro">
+            <h2 id="clients-wall-title">Client directory ({clients.length} organisations)</h2>
+            <p>
+              Organisations represented across {site.serviceArea}.
+            </p>
+          </div>
+          <ClientLogoWall showCaption={true} />
+        </div>
+      </section>
+    )
+  }
+
+  <section class="band band-white" aria-labelledby="clients-sectors-title">
+    <div class="container">
+      <h2 id="clients-sectors-title">Browse technology needs by sector</h2>
+      <div class="grid-2 mt-md">
+        {
+          sectors.map((sec) => (
+            <div class="info-block">
+              <h3>
+                <a href={`/sectors/${sec.slug}/`}>{sec.name}</a>
+              </h3>
+              <p>{sec.summary}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <TwoPathCta />
+</BaseLayout>

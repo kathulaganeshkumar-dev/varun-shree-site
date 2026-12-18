@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getPageMeta, site } from '../lib/siteData';
+
+const meta = getPageMeta('/thank-you/');
+---
+<BaseLayout
+  title={meta.title}
+  description={meta.description}
+  currentUrl="/thank-you/"
+  indexable={false}
+>
+  <section class="band band-white" aria-labelledby="thankyou-h1">
+    <div class="container">
+      <div class="section-intro">
+        <h1 id="thankyou-h1">{meta.h1}</h1>
+        <p>
+          Your enquiry has been submitted to {site.legalName}. Our Moosapet, Hyderabad desk reviews incoming quotations, service requests and manpower submissions during office operations.
+        </p>
+      </div>
+
+      <div class="grid-2 mt-md">
+        <div class="info-block">
+          <h2>Urgent telephone contact</h2>
+          <p class="mt-sm">
+            If your requirement relates to an active hardware or UPS outage, telephone our office directly:
+          </p>
+          <p>
+            <a href={`tel:${site.phones[0].href}`}>{site.phones[0].display}</a> or{' '}
+            <a href={`tel:${site.phones[1].href}`}>{site.phones[1].display}</a>
+          </p>
+        </div>
+
+        <div class="info-block">
+          <h2>Continue browsing</h2>
+          <ul>
+            <li><a href="/">Return to Home</a></li>
+            <li><a href="/solutions/">Explore Six Technology Pillars</a></li>
+            <li><a href="/sectors/">View Sectors We Serve</a></li>
+            <li><a href="/faq/">Read Frequently Asked Questions</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,11 @@
+{
+  "schema": {
+    "person": "string (full name)",
+    "role": "string (job title)",
+    "organisation": "string (company or department)",
+    "quote": "string (written testimonial approved for publication)",
+    "permissionConfirmed": "boolean (must be true before rendering)",
+    "date": "string (ISO 8601 date YYYY-MM-DD)"
+  },
+  "items": []
+}

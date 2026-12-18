@@ -1,0 +1,82 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ResponsivePhoto from '../../components/ResponsivePhoto.astro';
+import TwoPathCta from '../../components/TwoPathCta.astro';
+import { getPageMeta, sectors, site } from '../../lib/siteData';
+
+const meta = getPageMeta('/sectors/');
+---
+<BaseLayout
+  title={meta.title}
+  description={meta.description}
+  currentUrl="/sectors/"
+  indexable={true}
+  heroPhotoId="tower-building"
+  heroSizes="(max-width: 899px) 92vw, 560px"
+>
+  <section class="band band-white" aria-labelledby="sectors-h1">
+    <div class="container split-grid">
+      <div>
+        <h1 id="sectors-h1">{meta.h1}</h1>
+        <p class="mt-md">
+          {site.legalName} supplies and maintains IT hardware, enterprise networks, AV rooms, physical security and backup power systems across four core sector groupings in {site.serviceArea}.
+        </p>
+        <p>
+          Explore each sector below to see relevant infrastructure priorities, linked solutions and listed client organisations.
+        </p>
+        <div class="btn-row mt-md">
+          <a class="btn btn-primary" href="/request-a-quote/">Request a quote</a>
+          <a class="btn btn-secondary" href="/clients/">View all client organisations</a>
+        </div>
+      </div>
+
+      <div>
+        <ResponsivePhoto
+          photoId="tower-building"
+          ratio="4x3"
+          sizes="(max-width: 899px) 92vw, 560px"
+          isHero={true}
+        />
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-mist" aria-labelledby="sectors-groups-title">
+    <div class="container">
+      <div class="section-intro">
+        <h2 id="sectors-groups-title">Four sector groups</h2>
+        <p>Select a sector group to examine operational technology requirements and associated solution pillars.</p>
+      </div>
+
+      <div class="sector-panels">
+        {
+          sectors.map((sec) => (
+            <article class="sector-panel">
+              <ResponsivePhoto
+                photoId={sec.photoId}
+                ratio="4x3"
+                sizes="(max-width: 767px) 92vw, (max-width: 1023px) 45vw, 220px"
+              />
+              <div class="sector-panel-content">
+                <h3>
+                  <a href={`/sectors/${sec.slug}/`}>{sec.name}</a>
+                </h3>
+                <p>{sec.summary}</p>
+                <ul>
+                  {sec.subSectors.map((sub) => (
+                    <li>{sub}</li>
+                  ))}
+                </ul>
+                <a class="link-action" href={`/sectors/${sec.slug}/`}>
+                  Explore {sec.name}
+                </a>
+              </div>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <TwoPathCta />
+</BaseLayout>

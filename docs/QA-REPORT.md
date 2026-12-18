@@ -1,0 +1,94 @@
+# Final Quality Assurance and Verification Report
+
+Build evaluated: `dist/` generated via `npm run build:preview` on `2026-12-18` (41 indexable pages plus `/404.html` and `/thank-you/`, 43 total built HTML pages).
+
+---
+
+## 1. Static, Sitemap, SEO, Symbol and Favicon Checks (`npm run verify:preview`)
+
+Status: PASS (0 failures)
+
+- **Pages verified**: 43 (`41` indexable + `/404.html` + `/thank-you/`)
+- **Total main-content words**: 18,814 words across site (Home: 1,122; About: 525; Pillars: 626 to 747; Services: 351 to 552; Sectors: 380 to 460)
+- **Symbol, emoji and typography scan**: 0 banned Unicode characters, 0 emojis, 0 ampersands in visible copy or alt text, 0 decorative arrow or bar sequences, 0 inline `style` attributes or inline executable scripts (strict CSP compatible)
+- **Sitemap checks**:
+  - `dist/sitemap.xml`: valid sitemaps.org 0.9 XML containing all `41` indexable URLs, no query parameters, no duplicates, no `noindex` URLs
+  - `dist/robots.txt`: preview mode enforces `Disallow: /`
+  - `/sitemap/`: HTML sitemap lists all `41` indexable URLs grouped by section
+  - `SITEMAP.md`: generated from `src/data/pages.json`
+  - Footer of every page links to `/sitemap/`
+- **Crawl graph and HTTP checks**:
+  - Maximum crawl depth from `/`: 1 click (target: at most 3 clicks)
+  - Orphan pages and broken links/anchors: 0
+  - Local HTTP check: all 41 sitemap URLs, `/favicon.ico`, `/robots.txt`, and `/site.webmanifest` return HTTP 200
+- **Favicon set verification**:
+  - `favicon.ico` verified containing `16x16`, `32x32` and `48x48` icon entries
+  - `favicon-16x16.png` (16x16), `favicon-32x32.png` (32x32), `apple-touch-icon.png` (180x180), `android-chrome-192x192.png` (192x192), `android-chrome-512x512.png` (512x512), `maskable-512x512.png` (512x512 within central safe zone), and `site.webmanifest` verified
+- **Head and metadata checks**:
+  - Unique 50 to 60 character `<title>` and unique 120 to 160 character meta description on all 43 pages
+  - Single `<h1>` per page, sequential heading levels, `lang="en-IN"`, canonical link, Open Graph tags, Twitter tags, valid JSON-LD, explicit `width`, `height` and `alt` on every image
+  - Zero occurrences of `TODO_CONFIRM`, `Varun Systems`, `varunsystems`, `Cloud First`, or `AWS` in `dist/`
+- **JavaScript weight**: `3,879` bytes gzipped (`public/js/site.js`, budget limit `60 KB`)
+- **Production gate check (`npm run build`)**: verified that production build stops with exit code 1 and prints all 9 unresolved `TODO_CONFIRM` fields in `src/data/site.json`.
+
+---
+
+## 2. Browser, Responsive, Accessibility and Interaction Suite (`npm run qa:browser`)
+
+Status: PASS (0 issues across 77 viewport checks, 13 axe audits, 4 interactive checks, no-JS check, reduced-motion check, and 14 Lighthouse audits)
+
+### Responsive Viewport Matrix (`77` checks)
+
+Tested widths across 7 representative templates (`/`, `/solutions/it-infrastructure/`, `/solutions/cctv-surveillance/`, `/sectors/government/`, `/clients/`, `/contact/`, `/request-a-quote/`):
+- `320x568`, `360x780`, `390x844`, `414x896`, `768x1024`, `820x1180`, `844x390` (landscape), `1024x768`, `1280x800`, `1440x900`, `1920x1080`
+- Horizontal scroll (`scrollWidth > clientWidth`): 0 occurrences
+- Broken images (`naturalWidth === 0`): 0 occurrences
+- Over-upscaled images (`> 1.5x` native size): 0 occurrences
+- Console errors, page errors, or CSP violations: 0 occurrences
+
+### Axe-Core WCAG 2.2 AA Audit (`13` routes)
+
+Tested routes: `/`, `/solutions/it-infrastructure/`, `/solutions/cctv-surveillance/`, `/sectors/government/`, `/clients/`, `/contact/`, `/request-a-quote/`, `/about/`, `/solutions/`, `/solutions/manpower-supply/`, `/service-request/`, `/faq/`, `/sitemap/`.
+- Total violations across all 13 pages: **0** (0 serious, 0 critical, 0 moderate, 0 minor).
+
+### Interactive, No-JavaScript and Reduced-Motion Checks
+
+- Mobile navigation drawer opens on Menu click and closes on Escape key with focus restoration: **PASS**
+- Home hero layered technology stack switches active layer on click/hover/focus: **PASS**
+- Client logo marquee Pause/Resume toggle sets `aria-pressed`: **PASS**
+- Query parameter pre-fill (`?topic=cctv-surveillance`) and empty submit inline validation (`aria-invalid` + status banner): **PASS**
+- No-JavaScript mode (`javaScriptEnabled: false`): all 6 hero technology layers remain visible and readable in HTML: **PASS**
+- Reduced motion (`prefers-reduced-motion: reduce`): marquee animation resolves to `none`: **PASS**
+
+---
+
+## 3. Lighthouse Scores per Template (Simulated Local Gzip HTTP Server)
+
+| Template | Path | Form Factor | Performance | Accessibility | Best Practices | Technical SEO Audits | Preview Noindex Active | LCP (ms) | CLS | Transfer (bytes) |
+|---|---|---|---:|---:|---:|---|---|---:|---:|---:|
+| Home | `/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 765 | 0.0000 | 379,538 |
+| Home | `/` | Desktop | 96 | 100 | 100 | 100% pass | Yes (score 69) | 863 | 0.0000 | 440,390 |
+| Pillar | `/solutions/it-infrastructure/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,439 | 0.0000 | 159,804 |
+| Pillar | `/solutions/it-infrastructure/` | Desktop | 96 | 100 | 100 | 100% pass | Yes (score 69) | 1,366 | 0.0000 | 151,652 |
+| Service | `/solutions/cctv-surveillance/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,285 | 0.0000 | 144,494 |
+| Service | `/solutions/cctv-surveillance/` | Desktop | 97 | 100 | 100 | 100% pass | Yes (score 69) | 1,134 | 0.0000 | 137,830 |
+| Sector | `/sectors/government/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,514 | 0.0000 | 229,250 |
+| Sector | `/sectors/government/` | Desktop | 95 | 100 | 100 | 100% pass | Yes (score 69) | 1,367 | 0.0000 | 324,678 |
+| Clients | `/clients/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,140 | 0.0000 | 389,550 |
+| Clients | `/clients/` | Desktop | 98 | 100 | 100 | 100% pass | Yes (score 69) | 1,071 | 0.0012 | 385,782 |
+| Contact | `/contact/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 762 | 0.0000 | 175,747 |
+| Contact | `/contact/` | Desktop | 92 | 100 | 100 | 100% pass | Yes (score 69) | 1,509 | 0.0000 | 158,353 |
+| Request a Quote | `/request-a-quote/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,438 | 0.0000 | 163,278 |
+| Request a Quote | `/request-a-quote/` | Desktop | 93 | 100 | 100 | 100% pass | Yes (score 69) | 1,445 | 0.0000 | 157,232 |
+
+Note on SEO score: Preview builds intentionally output `<meta name="robots" content="noindex, nofollow">` and `Disallow: /` in `robots.txt` per project specification Section 6 so incomplete placeholder data is never indexed. Lighthouse deducts 31 points specifically for the `is-crawlable` audit in preview mode; all other weighted SEO audits (`document-title`, `meta-description`, `canonical`, `link-text`, `crawlable-anchors`, `font-size`, `http-status-code`, structured data) scored 100% across all 14 runs.
+
+---
+
+## 4. Visual Review Summary
+
+Screenshots captured at `320x568`, `360x780`, `390x844`, `768x1024`, and `1440x900` were manually reviewed and iterated:
+- Adjusted mobile header logo sizing (`clamp(22px, 6.4vw, 32px)`) and compact desktop header sizing between `1024px` and `1219px` to eliminate header overflow at `320px` and `1024px`.
+- Added top-weighted portrait focal positioning (`photo-focal-top`) and natural portrait aspect ratios (`3:4`) on people-centric hero photographs (`it-infra-office`, `amc-review`, `why-choose-laptop`, `site-engineers`) so faces and foreheads are never clipped.
+- Composited `The Work Spaces` transparent white logo onto its source `#041C40` navy tile so all 27 client logos display cleanly.
+- Verified `16x16` and `32x32` favicons against light and dark tab backgrounds and ensured the `512x512` maskable icon remains inside the central 80% safe circle.

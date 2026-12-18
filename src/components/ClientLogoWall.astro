@@ -1,0 +1,32 @@
+---
+import { clients, site } from '../lib/siteData';
+
+interface Props {
+  sectorSlug?: string;
+  showCaption?: boolean;
+}
+
+const { sectorSlug, showCaption = false } = Astro.props;
+const visibleClients = sectorSlug
+  ? clients.filter((c) => c.sector === sectorSlug)
+  : clients;
+---
+{
+  site.showClientLogos && visibleClients.length > 0 && (
+    <div class="client-wall-grid">
+      {visibleClients.map((client) => (
+        <div class="client-wall-tile">
+          <img
+            src={client.src}
+            alt={client.alt}
+            width={client.width}
+            height={client.height}
+            loading="lazy"
+            decoding="async"
+          />
+          {showCaption && <span class="field-help">{client.name}</span>}
+        </div>
+      ))}
+    </div>
+  )
+}

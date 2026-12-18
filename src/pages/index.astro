@@ -1,0 +1,486 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ResponsivePhoto from '../components/ResponsivePhoto.astro';
+import TwoPathCta from '../components/TwoPathCta.astro';
+import {
+  caseStudies,
+  clients,
+  faqs,
+  getLocalBusinessJsonLd,
+  getOrganizationJsonLd,
+  getPageMeta,
+  getYearsInOperation,
+  sectors,
+  servicesData,
+  site,
+  testimonials,
+} from '../lib/siteData';
+
+const meta = getPageMeta('/');
+const yearsInOperation = getYearsInOperation();
+const serviceBySlug = new Map(servicesData.services.map((s) => [s.slug, s]));
+const confirmedTestimonials = testimonials.items.filter((item: any) => item.permissionConfirmed === true);
+const confirmedCaseStudies = caseStudies.items.filter((item: any) => item.permissionConfirmed === true);
+const previewFaqs = faqs.slice(0, 3);
+
+const whyChooseUs = [
+  'Service reach across Hyderabad, Telangana and Andhra Pradesh supported by local service locations and field engineers.',
+  'A professionally managed team of qualified and experienced computer and network engineers.',
+  'Consistent growth and a long operational record across hardware supply, installations and annual maintenance contracts.',
+  'A direct focus on customer satisfaction built into day-to-day technical service delivery.',
+  'Dependable, prompt execution tailored to institutional, commercial and industrial site needs.',
+];
+
+const engagementSteps = [
+  {
+    step: '01',
+    title: 'Assessment and requirements',
+    body: 'Review site conditions, asset quantities, network layout, power load and operational workflows with your technical or administrative team.',
+  },
+  {
+    step: '02',
+    title: 'Proposal and quotation',
+    body: 'Receive a clear itemised bill of materials, service scope or annual maintenance contract structure matched to your budget cycle.',
+  },
+  {
+    step: '03',
+    title: 'Supply and installation',
+    body: 'Coordinated hardware delivery, assembling, cabling, system configuration, testing and handover on site.',
+  },
+  {
+    step: '04',
+    title: 'Support and AMC',
+    body: 'Ongoing troubleshooting, chip-level component repair, proactive monitoring under contract and multi-site preventative maintenance.',
+  },
+];
+---
+<BaseLayout
+  title={meta.title}
+  description={meta.description}
+  currentUrl="/"
+  indexable={true}
+  jsonLd={[getOrganizationJsonLd(), getLocalBusinessJsonLd()]}
+>
+  {/* 1. Hero with Two Visitor Paths and Layered Technology Stack */}
+  <section class="hero-home" aria-labelledby="home-hero-title">
+    <div class="container hero-home-grid">
+      <div>
+        <h1 id="home-hero-title">{site.pillarTagline}</h1>
+        <p class="hero-subtitle">{site.tagline}</p>
+
+        <div class="visitor-paths">
+          <div class="path-panel path-panel-primary">
+            <div>
+              <h2>New equipment, networks or systems</h2>
+              <p>Procure servers, workstations, cabling, enterprise AV, surveillance or UPS infrastructure installed on site.</p>
+            </div>
+            <div>
+              <a class="btn btn-primary" href="/request-a-quote/">Request a quote</a>
+            </div>
+          </div>
+
+          <div class="path-panel">
+            <div>
+              <h2>Support for what you already run</h2>
+              <p>Arrange computer, printer, copier, LAN or UPS repairs, remote support or an annual maintenance contract.</p>
+            </div>
+            <div>
+              <a class="btn btn-secondary" href="/service-request/">Service request and AMC</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack-showcase" data-tech-stack>
+        <div class="stack-header">
+          <div>
+            <div class="stack-header-title">{site.pillarSubline}</div>
+            <div class="stack-header-note">Select a technology layer to inspect included services</div>
+          </div>
+          <svg
+            width="44"
+            height="36"
+            viewBox="0 0 44 36"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <polygon points="22,2 42,10 22,18 2,10" fill="#F27B30" />
+            <polygon points="22,12 42,20 22,28 2,20" fill="#864388" />
+            <polygon points="22,21 42,29 22,36 2,29" fill="#612268" />
+          </svg>
+        </div>
+
+        <div class="stack-planes">
+          {
+            servicesData.pillars.map((pillar, idx) => {
+              const panelId = `stack-layer-body-${pillar.slug}`;
+              const topChildren = pillar.childSlugs
+                .slice(0, 3)
+                .map((slug) => serviceBySlug.get(slug))
+                .filter(Boolean);
+              return (
+                <div class:list={['stack-layer', idx === 0 ? 'is-active' : '']} data-stack-layer>
+                  <button
+                    type="button"
+                    class="stack-layer-btn"
+                    data-stack-btn
+                    aria-expanded={idx === 0 ? 'true' : 'false'}
+                    aria-controls={panelId}
+                  >
+                    <span class="stack-layer-bar">
+                      <span class="stack-layer-swatch" aria-hidden="true"></span>
+                      <span>{pillar.name}</span>
+                    </span>
+                    <span class="chevron" aria-hidden="true"></span>
+                  </button>
+                  <div id={panelId} class="stack-layer-body">
+                    <ul class="stack-layer-services">
+                      {topChildren.map((child: any) => (
+                        <li>
+                          <a href={child.url}>{child.name}</a>
+                        </li>
+                      ))}
+                    </ul>
+                    <a class="link-action" href={pillar.url}>
+                      Explore {pillar.name}
+                    </a>
+                  </div>
+                </div>
+              );
+            })
+          }
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* 2. Client Logo Marquee directly under hero */}
+  {
+    site.showClientLogos && (
+      <section class="band band-tight band-mist" aria-labelledby="home-clients-title">
+        <div class="container">
+          <div class="marquee-head">
+            <h2 id="home-clients-title">Organisations we serve</h2>
+            <div class="marquee-controls">
+              <button
+                type="button"
+                class="marquee-toggle"
+                data-marquee-toggle
+                aria-pressed="false"
+              >
+                Pause
+              </button>
+              <a class="link-action" href="/clients/">View all clients</a>
+            </div>
+          </div>
+          <div class="marquee-viewport" data-marquee-viewport>
+            <div class="marquee-track">
+              {
+                clients.map((client) => (
+                  <div class="client-tile">
+                    <img
+                      src={client.src}
+                      alt={client.alt}
+                      width={client.width}
+                      height={client.height}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                ))
+              }
+              <div class="marquee-clone" aria-hidden="true">
+                {
+                  clients.map((client) => (
+                    <div class="client-tile">
+                      <img
+                        src={client.src}
+                        alt=""
+                        width={client.width}
+                        height={client.height}
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </div>
+                  ))
+                }
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  {/* 3. Verified Figures Band */}
+  <section class="band band-tight band-white" aria-label="Verified operational figures">
+    <div class="container">
+      <div class="figures-grid">
+        <div class="figure-item">
+          <span class="figure-value" data-count-target={yearsInOperation} data-count-suffix="+">
+            {yearsInOperation}+
+          </span>
+          <span class="figure-label">Years in operation since {site.foundedYear}</span>
+        </div>
+        <div class="figure-item">
+          <span class="figure-value" data-count-target="6">6</span>
+          <span class="figure-label">Technology solution areas</span>
+        </div>
+        <div class="figure-item">
+          <span class="figure-value" data-count-target={clients.length}>{clients.length}</span>
+          <span class="figure-label">Client organisations shown</span>
+        </div>
+        <div class="figure-item">
+          <span class="figure-value">1 kVA to 1000 kVA</span>
+          <span class="figure-label">Single and three-phase UPS range</span>
+        </div>
+        <div class="figure-item">
+          <span class="figure-value" data-count-target="4">4</span>
+          <span class="figure-label">Major sector groups served</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* 4. Solutions Editorial List (no uniform rounded cards) */}
+  <section class="band band-white" aria-labelledby="home-solutions-title">
+    <div class="container">
+      <div class="section-intro">
+        <h2 id="home-solutions-title">Six integrated technology pillars</h2>
+        <p>
+          From endpoint hardware and structured CAT6 cabling to interactive classrooms, surveillance, data center power and ongoing annual maintenance contracts, every layer is supported under one roof.
+        </p>
+      </div>
+
+      <div class="editorial-list">
+        {
+          servicesData.pillars.map((pillar) => {
+            const topThree = pillar.childSlugs
+              .slice(0, 3)
+              .map((slug) => serviceBySlug.get(slug))
+              .filter(Boolean);
+            return (
+              <article class="editorial-row">
+                <div>
+                  <a class="editorial-row-title" href={pillar.url}>
+                    {pillar.name}
+                  </a>
+                  <p class="editorial-row-desc">{pillar.shortSummary}</p>
+                </div>
+
+                <div>
+                  <ul class="inline-service-links">
+                    {topThree.map((child: any) => (
+                      <li>
+                        <a href={child.url}>{child.name}</a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div class="editorial-row-thumb">
+                  <ResponsivePhoto
+                    photoId={pillar.homeThumbPhotoId}
+                    ratio="16x9"
+                    sizes="240px"
+                  />
+                </div>
+              </article>
+            );
+          })
+        }
+      </div>
+
+      <div class="mt-lg">
+        <a class="btn btn-secondary" href="/solutions/">Compare all solution areas</a>
+      </div>
+    </div>
+  </section>
+
+  {/* 5. Full-width Purple AMC Feature Band */}
+  <section class="band band-purple" aria-labelledby="home-amc-title">
+    <div class="container">
+      <div class="split-grid">
+        <div>
+          <h2 id="home-amc-title">Annual maintenance contracts built for multi-asset reliability</h2>
+          <p>
+            Varun Shree Infotech Pvt. Ltd. provides unified AMC coverage across central and state government departments, engineering colleges, hospitals, educational institutions and corporate offices. Networks and computers under a service contract are proactively monitored alongside scheduled troubleshooting.
+          </p>
+          <div class="btn-row mt-md">
+            <a class="btn btn-primary" href="/service-request/?topic=annual-maintenance-contracts">
+              Enquire about an AMC
+            </a>
+            <a class="btn btn-secondary" href="/solutions/annual-maintenance-contracts/">
+              Read AMC coverage scope
+            </a>
+          </div>
+        </div>
+
+        <div class="info-block info-block-dark">
+          <h3>Core AMC coverage areas</h3>
+          <ul>
+            <li>Computer maintenance across desktops, laptops, servers and monitors</li>
+            <li>LAN maintenance, switch debugging and WAN/LAN support</li>
+            <li>Copier maintenance and chip-level diagnostic repairs</li>
+            <li>Printer maintenance for laser, inkjet, multifunction and network units</li>
+            <li>UPS maintenance for single-phase and three-phase systems</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* 6. Why Organisations Choose Us */}
+  <section class="band band-mist" aria-labelledby="home-why-title">
+    <div class="container">
+      <div class="split-grid">
+        <div>
+          <h2 id="home-why-title">Why organisations choose Varun Shree Infotech</h2>
+          <ul class="list-spaced mt-md">
+            {whyChooseUs.map((point) => (
+              <li>{point}</li>
+            ))}
+          </ul>
+          <div class="mt-md">
+            <a class="link-action" href="/about/">Read our company profile and leadership story</a>
+          </div>
+        </div>
+
+        <div>
+          <ResponsivePhoto
+            photoId="why-choose-laptop"
+            ratio="3x4"
+            focal="top"
+            sizes="(max-width: 767px) 92vw, 440px"
+            maxClass="sm"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* 7. Sectors */}
+  <section class="band band-white" aria-labelledby="home-sectors-title">
+    <div class="container">
+      <div class="section-intro">
+        <h2 id="home-sectors-title">Built for public institutions, campuses, industry and commercial sites</h2>
+        <p>
+          Hardware specifications, physical security rules and uptime expectations vary sharply between a university classroom, a hospital ward and a manufacturing floor.
+        </p>
+      </div>
+
+      <div class="sector-panels">
+        {
+          sectors.map((sec) => (
+            <article class="sector-panel">
+              <ResponsivePhoto
+                photoId={sec.homePhotoId}
+                ratio="4x3"
+                sizes="(max-width: 767px) 92vw, (max-width: 1023px) 45vw, 220px"
+              />
+              <div class="sector-panel-content">
+                <h3>
+                  <a href={`/sectors/${sec.slug}/`}>{sec.name}</a>
+                </h3>
+                <p>{sec.summary}</p>
+                <a class="link-action" href={`/sectors/${sec.slug}/`}>
+                  View sector requirements
+                </a>
+              </div>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  {/* 8. How an Engagement Works (genuine numbered sequence 01 to 04) */}
+  <section class="band band-mist" aria-labelledby="home-process-title">
+    <div class="container">
+      <div class="section-intro">
+        <h2 id="home-process-title">How an engagement works</h2>
+        <p>
+          Every supply, installation or maintenance contract moves through four practical operational stages.
+        </p>
+      </div>
+
+      <div class="steps-grid">
+        {
+          engagementSteps.map((st) => (
+            <div class="step-item">
+              <span class="step-number">{st.step}</span>
+              <h3>{st.title}</h3>
+              <p>{st.body}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  {/* 9. Data-driven Proof Section (omitted completely when empty) */}
+  {
+    (confirmedTestimonials.length > 0 || confirmedCaseStudies.length > 0) && (
+      <section class="band band-white" aria-labelledby="home-proof-title">
+        <div class="container">
+          <h2 id="home-proof-title">Verified client feedback and project records</h2>
+          <div class="grid-2 mt-md">
+            {confirmedTestimonials.map((item: any) => (
+              <figure class="pull-quote">
+                <blockquote>{item.quote}</blockquote>
+                <figcaption>
+                  {item.person}, {item.role}, {item.organisation}
+                </figcaption>
+              </figure>
+            ))}
+            {confirmedCaseStudies.map((cs: any) => (
+              <article class="info-block">
+                <h3>{cs.title}</h3>
+                <p>{cs.summary}</p>
+                <p class="text-soft">{cs.organisation}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  {/* 10. FAQ Preview */}
+  <section class="band band-white" aria-labelledby="home-faq-title">
+    <div class="container">
+      <div class="section-intro">
+        <h2 id="home-faq-title">Common procurement and service questions</h2>
+        <p>
+          Straightforward answers on maintenance coverage, hardware brands, UPS capacity ranges and support channels.
+        </p>
+      </div>
+
+      <div class="faq-list">
+        {
+          previewFaqs.map((item) => (
+            <details class="faq-item">
+              <summary>
+                <span>{item.question}</span>
+                <span class="chevron" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                <p>{item.answer}</p>
+              </div>
+            </details>
+          ))
+        }
+      </div>
+
+      <div class="mt-md">
+        <a class="btn btn-secondary" href="/faq/">View all 14 frequently asked questions</a>
+      </div>
+    </div>
+  </section>
+
+  {/* 11. Closing Band */}
+  <TwoPathCta
+    heading="Discuss new IT infrastructure or ongoing maintenance"
+    lead="Submit equipment specifications for a quotation, raise a hardware or UPS service ticket, or call our Moosapet, Hyderabad office directly."
+  />
+</BaseLayout>

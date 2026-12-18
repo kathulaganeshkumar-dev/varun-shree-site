@@ -1,0 +1,216 @@
+---
+import { media, servicesData, site } from '../lib/siteData';
+
+interface Props {
+  currentUrl: string;
+}
+
+const { currentUrl } = Astro.props;
+const logoDims = media.logo.dimensions['600'];
+const serviceBySlug = new Map(servicesData.services.map((s) => [s.slug, s]));
+const inSolutions = currentUrl.startsWith('/solutions/');
+const inSectors = currentUrl.startsWith('/sectors/');
+---
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand-mark" href="/" aria-label={`${site.legalName} home`}>
+      <img
+        src="/images/brand/logo-600.webp"
+        srcset="/images/brand/logo-600.webp 600w, /images/brand/logo-1200.webp 1200w"
+        sizes="(max-width: 1023px) 210px, 270px"
+        width={logoDims.width}
+        height={logoDims.height}
+        alt={site.legalName}
+      />
+    </a>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <ul class="nav-list">
+        <li>
+          <button
+            type="button"
+            class="nav-trigger"
+            data-mega-trigger
+            aria-expanded="false"
+            aria-controls="solutions-mega-panel"
+            aria-current={inSolutions ? 'true' : undefined}
+          >
+            <span>Solutions</span>
+            <span class="chevron" aria-hidden="true"></span>
+          </button>
+        </li>
+        <li>
+          <a class="nav-link" href="/sectors/" aria-current={inSectors ? 'page' : undefined}>
+            Sectors
+          </a>
+        </li>
+        <li>
+          <a class="nav-link" href="/clients/" aria-current={currentUrl === '/clients/' ? 'page' : undefined}>
+            Clients
+          </a>
+        </li>
+        <li>
+          <a class="nav-link" href="/about/" aria-current={currentUrl === '/about/' ? 'page' : undefined}>
+            About
+          </a>
+        </li>
+        <li>
+          <a class="nav-link" href="/contact/" aria-current={currentUrl === '/contact/' ? 'page' : undefined}>
+            Contact
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a class="header-quiet-link" href="/service-request/">Service request</a>
+      <a class="btn btn-primary header-cta" href="/request-a-quote/">Request a quote</a>
+    </div>
+
+    <button
+      type="button"
+      class="mobile-menu-btn"
+      data-drawer-open
+      aria-expanded="false"
+      aria-controls="mobile-nav-drawer"
+    >
+      <span class="hamburger-lines" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </span>
+      <span>Menu</span>
+    </button>
+  </div>
+
+  <div id="solutions-mega-panel" class="mega-panel" data-mega-panel hidden>
+    <div class="container">
+      <div class="mega-header">
+        <strong>Six Technology Solution Pillars</strong>
+        <a class="link-action" href="/solutions/">View all solutions overview</a>
+      </div>
+      <div class="mega-grid">
+        {
+          servicesData.pillars.map((pillar) => (
+            <div>
+              <a class="mega-pillar-title" href={pillar.url}>
+                {pillar.name}
+              </a>
+              <ul class="mega-sublist">
+                {pillar.childSlugs.map((slug) => {
+                  const child = serviceBySlug.get(slug);
+                  if (!child) return null;
+                  return (
+                    <li>
+                      <a href={child.url}>{child.name}</a>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </div>
+</header>
+
+<div
+  id="mobile-nav-drawer"
+  class="mobile-drawer"
+  role="dialog"
+  aria-modal="true"
+  aria-label="Mobile navigation"
+  data-mobile-drawer
+  hidden
+>
+  <div class="drawer-top">
+    <a class="brand-mark" href="/" aria-label={`${site.legalName} home`}>
+      <img
+        src="/images/brand/logo-600.webp"
+        width={logoDims.width}
+        height={logoDims.height}
+        alt={site.legalName}
+      />
+    </a>
+    <button type="button" class="drawer-close-btn" data-drawer-close>
+      Close
+    </button>
+  </div>
+
+  <div class="drawer-body">
+    <div class="drawer-ctas">
+      <a class="btn btn-primary" href="/request-a-quote/">Request a quote</a>
+      <a class="btn btn-secondary" href="/service-request/">Service request</a>
+    </div>
+
+    <ul class="drawer-nav-list">
+      <li class="drawer-nav-item">
+        <button
+          type="button"
+          class="drawer-acc-btn"
+          data-acc-btn
+          aria-expanded="false"
+          aria-controls="drawer-solutions-panel"
+        >
+          <span>Solutions</span>
+          <span class="chevron" aria-hidden="true"></span>
+        </button>
+        <div id="drawer-solutions-panel" class="drawer-subpillars" hidden>
+          <a class="drawer-link" href="/solutions/">All Solutions Overview</a>
+          {
+            servicesData.pillars.map((pillar) => {
+              const panelId = `drawer-pillar-${pillar.slug}`;
+              return (
+                <div class="drawer-pillar-group">
+                  <button
+                    type="button"
+                    class="drawer-pillar-btn"
+                    data-acc-btn
+                    aria-expanded="false"
+                    aria-controls={panelId}
+                  >
+                    <span>{pillar.name}</span>
+                    <span class="chevron" aria-hidden="true"></span>
+                  </button>
+                  <ul id={panelId} class="drawer-pillar-links" hidden>
+                    <li>
+                      <a href={pillar.url}>Overview: {pillar.name}</a>
+                    </li>
+                    {pillar.childSlugs.map((slug) => {
+                      const child = serviceBySlug.get(slug);
+                      if (!child) return null;
+                      return (
+                        <li>
+                          <a href={child.url}>{child.name}</a>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </div>
+              );
+            })
+          }
+        </div>
+      </li>
+      <li class="drawer-nav-item">
+        <a class="drawer-link" href="/sectors/">Sectors</a>
+      </li>
+      <li class="drawer-nav-item">
+        <a class="drawer-link" href="/clients/">Clients</a>
+      </li>
+      <li class="drawer-nav-item">
+        <a class="drawer-link" href="/about/">About</a>
+      </li>
+      <li class="drawer-nav-item">
+        <a class="drawer-link" href="/contact/">Contact</a>
+      </li>
+      <li class="drawer-nav-item">
+        <a class="drawer-link" href="/faq/">Frequently Asked Questions</a>
+      </li>
+      <li class="drawer-nav-item">
+        <a class="drawer-link" href="/sitemap/">Sitemap</a>
+      </li>
+    </ul>
+  </div>
+</div>

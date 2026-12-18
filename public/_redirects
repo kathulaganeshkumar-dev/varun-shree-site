@@ -1,0 +1,3 @@
+# Canonical host and legacy profile path redirects.
+# Replace placeholder domain lines below once siteUrl and canonicalHostRule are confirmed.
+/index.html / 301

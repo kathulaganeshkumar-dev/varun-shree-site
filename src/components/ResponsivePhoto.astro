@@ -1,0 +1,48 @@
+---
+import { getPhotoById } from '../lib/siteData';
+
+interface Props {
+  photoId: string;
+  ratio?: '16x9' | '4x3' | '3x4' | '1x1' | 'auto';
+  sizes?: string;
+  isHero?: boolean;
+  decorative?: boolean;
+  altOverride?: string;
+  maxClass?: 'xs' | 'sm' | 'md' | 'none';
+  focal?: 'center' | 'top';
+  extraClass?: string;
+}
+
+const {
+  photoId,
+  ratio = '4x3',
+  sizes = '(max-width: 767px) 100vw, 560px',
+  isHero = false,
+  decorative = false,
+  altOverride,
+  maxClass = 'none',
+  focal = 'center',
+  extraClass = '',
+} = Astro.props;
+
+const photo = getPhotoById(photoId);
+const srcset = photo.widths.map((w: number) => `${photo.files[String(w)]} ${w}w`).join(', ');
+const ratioClass = ratio === 'auto' ? '' : `ratio-${ratio}`;
+const sizeCapClass = maxClass !== 'none' ? `photo-max-${maxClass}` : '';
+const focalClass = focal === 'top' ? 'photo-focal-top' : '';
+const altText = decorative ? '' : (altOverride || photo.alt);
+---
+<div class:list={['photo-frame', ratioClass, sizeCapClass, focalClass, extraClass]}>
+  <img
+    src={photo.defaultSrc}
+    srcset={srcset}
+    sizes={sizes}
+    width={photo.nativeWidth}
+    height={photo.nativeHeight}
+    alt={altText}
+    aria-hidden={decorative ? 'true' : undefined}
+    loading={isHero ? 'eager' : 'lazy'}
+    decoding={isHero ? 'sync' : 'async'}
+    fetchpriority={isHero ? 'high' : undefined}
+  />
+</div>

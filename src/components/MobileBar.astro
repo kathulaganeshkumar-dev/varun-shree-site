@@ -1,0 +1,9 @@
+---
+import { site } from '../lib/siteData';
+
+const mainPhone = site.phones[0];
+---
+<div class="mobile-sticky-bar" aria-label="Quick contact actions">
+  <a class="btn btn-call" href={`tel:${mainPhone.href}`}>Call</a>
+  <a class="btn btn-primary" href="/request-a-quote/">Request a quote</a>
+</div>

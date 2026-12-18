@@ -1,0 +1,41 @@
+---
+import { site } from '../lib/siteData';
+
+interface Props {
+  topicSlug?: string;
+  heading?: string;
+  lead?: string;
+}
+
+const {
+  topicSlug = '',
+  heading = 'Start a new deployment or support request',
+  lead = 'Choose the option that matches your current requirement, or speak directly with our Moosapet, Hyderabad office.',
+} = Astro.props;
+
+const quoteHref = topicSlug ? `/request-a-quote/?topic=${encodeURIComponent(topicSlug)}` : '/request-a-quote/';
+const serviceHref = topicSlug ? `/service-request/?topic=${encodeURIComponent(topicSlug)}` : '/service-request/';
+---
+<section class="band band-purple" aria-labelledby="closing-cta-title">
+  <div class="container">
+    <div class="split-grid">
+      <div>
+        <h2 id="closing-cta-title">{heading}</h2>
+        <p>{lead}</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href={quoteHref}>Request a quote</a>
+          <a class="btn btn-secondary" href={serviceHref}>Raise a service request</a>
+        </div>
+      </div>
+      <div>
+        <h3>Direct office contact</h3>
+        <p>{site.address.full}</p>
+        <p>
+          Telephone: {site.phones.map((phone, idx) => (
+            <Fragment>{idx > 0 ? ', ' : ''}<a href={`tel:${phone.href}`}>{phone.display}</a></Fragment>
+          ))}
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

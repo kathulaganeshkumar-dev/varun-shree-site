@@ -1,0 +1,138 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ResponsivePhoto from '../../components/ResponsivePhoto.astro';
+import TwoPathCta from '../../components/TwoPathCta.astro';
+import { getPageMeta, servicesData, site } from '../../lib/siteData';
+
+const meta = getPageMeta('/solutions/');
+const serviceBySlug = new Map(servicesData.services.map((s) => [s.slug, s]));
+---
+<BaseLayout
+  title={meta.title}
+  description={meta.description}
+  currentUrl="/solutions/"
+  indexable={true}
+  heroPhotoId="tower-building"
+  heroSizes="(max-width: 899px) 92vw, 560px"
+>
+  <section class="band band-white" aria-labelledby="solutions-h1">
+    <div class="container split-grid">
+      <div>
+        <h1 id="solutions-h1">{meta.h1}</h1>
+        <p class="mt-md">
+          {site.legalName} organises its capabilities into six core technology pillars spanning workplace hardware, enterprise networking, audio-visual collaboration, premises surveillance, data center power and ongoing support contracts.
+        </p>
+        <p>
+          Select any pillar below to view detailed product lines, engineering checklists, relevant industry sectors and linked specialist service pages across {site.serviceArea}.
+        </p>
+        <div class="btn-row mt-md">
+          <a class="btn btn-primary" href="/request-a-quote/">Request a quote</a>
+          <a class="btn btn-secondary" href="/service-request/">Raise a service request</a>
+        </div>
+      </div>
+
+      <div>
+        <ResponsivePhoto
+          photoId="tower-building"
+          ratio="4x3"
+          sizes="(max-width: 899px) 92vw, 560px"
+          isHero={true}
+        />
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-mist" aria-labelledby="solutions-pillars-title">
+    <div class="container">
+      <div class="section-intro">
+        <h2 id="solutions-pillars-title">All six solution pillars</h2>
+        <p>
+          Each pillar integrates equipment supply, configuration and support under a single engineering team.
+        </p>
+      </div>
+
+      <div class="editorial-list">
+        {
+          servicesData.pillars.map((pillar) => {
+            const childItems = pillar.childSlugs
+              .map((slug) => serviceBySlug.get(slug))
+              .filter(Boolean);
+            return (
+              <article class="editorial-row">
+                <div>
+                  <a class="editorial-row-title" href={pillar.url}>
+                    {pillar.name}
+                  </a>
+                  <p class="editorial-row-desc">{pillar.shortSummary}</p>
+                </div>
+
+                <div>
+                  <ul class="inline-service-links">
+                    {childItems.map((child: any) => (
+                      <li>
+                        <a href={child.url}>{child.name}</a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div class="editorial-row-thumb">
+                  <ResponsivePhoto
+                    photoId={pillar.homeThumbPhotoId}
+                    ratio="16x9"
+                    sizes="240px"
+                  />
+                </div>
+              </article>
+            );
+          })
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-white" aria-labelledby="solutions-matrix-title">
+    <div class="container">
+      <div class="section-intro">
+        <h2 id="solutions-matrix-title">What each area covers</h2>
+        <p>
+          Side-by-side overview of scope items, typical client environments and available engagement routes.
+        </p>
+      </div>
+
+      <p class="table-scroll-hint">Scroll sideways inside the table if columns extend beyond screen width.</p>
+      <div class="table-wrap" tabindex="0" aria-label="Comparison of technology pillars">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th scope="col">Pillar</th>
+              <th scope="col">Primary scope covered</th>
+              <th scope="col">Engagement focus</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              servicesData.pillars.map((pillar) => (
+                <tr>
+                  <td>
+                    <a href={pillar.url}><strong>{pillar.name}</strong></a>
+                  </td>
+                  <td>
+                    {pillar.covers.map((c) => c.title).join(', ')}
+                  </td>
+                  <td>
+                    {pillar.slug === 'amc-and-support'
+                      ? 'Maintenance contracts, repairs, onsite support and manpower'
+                      : 'Supply, installation, configuration and AMC continuity'}
+                  </td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <TwoPathCta />
+</BaseLayout>

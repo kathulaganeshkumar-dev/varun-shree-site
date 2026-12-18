@@ -1,0 +1,203 @@
+---
+import { isConfirmed, site } from '../lib/siteData';
+import EmailSlot from './EmailSlot.astro';
+
+const endpoint = isConfirmed(site.formEndpoint) ? site.formEndpoint : '';
+
+const ASSET_TYPES = [
+  { id: 'desktops', label: 'Desktops', topicSlugs: 'desktops-laptops-workstations,computer-and-laptop-repair,annual-maintenance-contracts' },
+  { id: 'laptops', label: 'Laptops', topicSlugs: 'desktops-laptops-workstations,computer-and-laptop-repair,annual-maintenance-contracts' },
+  { id: 'servers', label: 'Servers', topicSlugs: 'servers-and-storage,data-center-infrastructure,annual-maintenance-contracts' },
+  { id: 'printers', label: 'Printers', topicSlugs: 'printers-copiers-peripherals,computer-and-laptop-repair,annual-maintenance-contracts' },
+  { id: 'copiers', label: 'Copiers', topicSlugs: 'printers-copiers-peripherals,annual-maintenance-contracts' },
+  { id: 'ups', label: 'UPS systems', topicSlugs: 'ups-systems,data-center-and-power,annual-maintenance-contracts' },
+  { id: 'network', label: 'Network (LAN and WAN)', topicSlugs: 'networking-and-security,structured-cabling-and-lan,wireless-and-wan-networking,network-security' },
+  { id: 'cctv', label: 'CCTV and security', topicSlugs: 'cctv-surveillance,surveillance-and-access-control,access-control-systems,biometric-attendance' },
+];
+---
+<div class="form-shell">
+  <form
+    id="service-request-form"
+    method="post"
+    action={endpoint || '#'}
+    data-validate-form
+    data-topic-map
+    data-form-endpoint={endpoint}
+    novalidate
+  >
+    <input type="hidden" name="form_name" value="Service Request and AMC Enquiry" />
+    <div class="form-hp" aria-hidden="true">
+      <label for="sr-hp">Leave this field blank</label>
+      <input id="sr-hp" name="company_website_url" type="text" tabindex="-1" autocomplete="off" />
+    </div>
+
+    <div class="form-status" data-form-status role="alert" aria-live="assertive" hidden></div>
+
+    <div class="form-grid form-grid-2">
+      <div class="field">
+        <label for="sr-org">Organisation name</label>
+        <input
+          id="sr-org"
+          name="organisation"
+          type="text"
+          autocomplete="organization"
+          required
+          aria-required="true"
+          aria-describedby="sr-org-error"
+          data-error-msg="Enter your organisation or institution name."
+        />
+        <span id="sr-org-error" class="field-error" role="alert" hidden></span>
+      </div>
+
+      <div class="field">
+        <label for="sr-contact">Contact person</label>
+        <input
+          id="sr-contact"
+          name="contact_person"
+          type="text"
+          autocomplete="name"
+          required
+          aria-required="true"
+          aria-describedby="sr-contact-error"
+          data-error-msg="Enter the name of the person our engineer should ask for."
+        />
+        <span id="sr-contact-error" class="field-error" role="alert" hidden></span>
+      </div>
+
+      <div class="field">
+        <label for="sr-phone">Telephone number</label>
+        <input
+          id="sr-phone"
+          name="phone"
+          type="tel"
+          autocomplete="tel"
+          required
+          aria-required="true"
+          aria-describedby="sr-phone-error"
+          data-error-msg="Enter a valid telephone number."
+        />
+        <span id="sr-phone-error" class="field-error" role="alert" hidden></span>
+      </div>
+
+      <div class="field">
+        <label for="sr-email">Email address</label>
+        <input
+          id="sr-email"
+          name="email"
+          type="email"
+          autocomplete="email"
+          required
+          aria-required="true"
+          aria-describedby="sr-email-error"
+          data-error-msg="Enter a valid email address."
+        />
+        <span id="sr-email-error" class="field-error" role="alert" hidden></span>
+      </div>
+
+      <div class="field field-full">
+        <label for="sr-address">Site address</label>
+        <input
+          id="sr-address"
+          name="site_address"
+          type="text"
+          autocomplete="street-address"
+          required
+          aria-required="true"
+          aria-describedby="sr-address-error"
+          data-error-msg="Enter the site address where support or AMC coverage is needed."
+        />
+        <span id="sr-address-error" class="field-error" role="alert" hidden></span>
+      </div>
+
+      <div class="field field-full">
+        <fieldset>
+          <legend>Asset types covered (optional)</legend>
+          <div class="check-grid">
+            {ASSET_TYPES.map((asset) => (
+              <label class="check-option" for={`sr-asset-${asset.id}`}>
+                <input
+                  id={`sr-asset-${asset.id}`}
+                  type="checkbox"
+                  name="asset_types"
+                  value={asset.label}
+                  data-topic-slugs={asset.topicSlugs}
+                />
+                <span>{asset.label}</span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
+      </div>
+
+      <div class="field">
+        <label for="sr-quantities">Approximate quantities (optional)</label>
+        <input
+          id="sr-quantities"
+          name="approximate_quantities"
+          type="text"
+          placeholder="Example: 35 desktops, 4 printers, 2 three-phase UPS units"
+        />
+      </div>
+
+      <div class="field">
+        <label for="sr-arrangement">Current maintenance arrangement</label>
+        <select
+          id="sr-arrangement"
+          name="current_arrangement"
+          required
+          aria-required="true"
+          aria-describedby="sr-arrangement-error"
+          data-error-msg="Select your current maintenance arrangement."
+        >
+          <option value="">Select arrangement</option>
+          <option value="none">None</option>
+          <option value="in-house">In-house team</option>
+          <option value="another-vendor">Another vendor</option>
+        </select>
+        <span id="sr-arrangement-error" class="field-error" role="alert" hidden></span>
+      </div>
+
+      <div class="field field-full">
+        <label for="sr-message">Fault description or AMC scope notes</label>
+        <textarea
+          id="sr-message"
+          name="message"
+          required
+          aria-required="true"
+          aria-describedby="sr-message-error"
+          data-error-msg="Describe the issue or contract scope you want assessed."
+        ></textarea>
+        <span id="sr-message-error" class="field-error" role="alert" hidden></span>
+      </div>
+
+      <div class="field field-full">
+        <label class="check-option" for="sr-consent">
+          <input
+            id="sr-consent"
+            name="consent"
+            type="checkbox"
+            required
+            aria-required="true"
+            aria-describedby="sr-consent-error"
+            data-error-msg="Confirm consent so our support team may respond."
+          />
+          <span>
+            I authorise Varun Shree Infotech Pvt. Ltd. to use these details to respond to this service enquiry as described in the <a href="/privacy-policy/">Privacy Policy</a>.
+          </span>
+        </label>
+        <span id="sr-consent-error" class="field-error" role="alert" hidden></span>
+      </div>
+
+      <div class="field field-full">
+        <div class="btn-row">
+          <button type="submit" class="btn btn-primary">Submit service request</button>
+        </div>
+        <p class="field-help">
+          Direct support desk telephone: <a href={`tel:${site.phones[0].href}`}>{site.phones[0].display}</a> or{' '}
+          <a href={`tel:${site.phones[1].href}`}>{site.phones[1].display}</a>.{' '}
+          <EmailSlot />
+        </p>
+      </div>
+    </div>
+  </form>
+</div>

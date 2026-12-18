@@ -1,0 +1,135 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ResponsivePhoto from '../components/ResponsivePhoto.astro';
+import TwoPathCta from '../components/TwoPathCta.astro';
+import { getOrganizationJsonLd, getPageMeta, getYearsInOperation, sectors, site } from '../lib/siteData';
+
+const meta = getPageMeta('/about/');
+const years = getYearsInOperation();
+
+const whyChooseUs = [
+  'Delivery of IT services across Hyderabad, Telangana and Andhra Pradesh through regional service locations and a team of field engineers and technicians.',
+  'A well-established, professionally managed organisation led by qualified and experienced computer engineers.',
+  'Consistent growth and a long operational record across hardware supply, network engineering and annual maintenance contracts.',
+  'Clear priority placed on customer satisfaction and dependable day-to-day technical execution.',
+  'Expedient, practical support aligned to the operational schedules of offices, hospitals, factories and campuses.',
+];
+---
+<BaseLayout
+  title={meta.title}
+  description={meta.description}
+  currentUrl="/about/"
+  indexable={true}
+  heroPhotoId="about-team"
+  heroSizes="(max-width: 899px) 92vw, 560px"
+  jsonLd={[getOrganizationJsonLd()]}
+>
+  <section class="band band-white" aria-labelledby="about-h1">
+    <div class="container split-grid">
+      <div>
+        <h1 id="about-h1">{meta.h1}</h1>
+        <p class="mt-md">
+          {site.legalName} is a holistic IT services, hardware supply and infrastructure support provider headquartered in Moosapet, Hyderabad, Telangana. Since {site.foundedYear} ({years} years of operational presence), the organisation has focused on computer hardware, structured networking, physical security, power protection and annual maintenance contracts.
+        </p>
+        <p>
+          Rather than separating hardware procurement from ongoing maintenance, our engineers handle computer assembling, software installation, LAN and WAN configuration, chip-level printer, copier and UPS repairs, and long-term IT infrastructure management for organisations across {site.serviceArea}.
+        </p>
+        <p>
+          Working with procurement officers, college registrars, hospital administrators and plant managers, we coordinate hardware selection, pre-deployment testing, physical site installation and post-handover maintenance schedules so every layer of technology stays accountable to one engineering team.
+        </p>
+      </div>
+      <div>
+        <ResponsivePhoto
+          photoId="about-team"
+          ratio="16x9"
+          sizes="(max-width: 899px) 92vw, 560px"
+          isHero={true}
+        />
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-mist" aria-labelledby="about-leadership">
+    <div class="container grid-2">
+      <div>
+        <h2 id="about-leadership">Leadership and service philosophy</h2>
+        <p class="mt-sm">
+          Under the leadership of {site.leaderName} since inception in {site.foundedYear}, the company evolved as a dedicated provider of computer hardware and network solutions. Bringing {site.leaderExperienceSummary}, {site.leaderName} has directed operations around accountable technical execution and lasting client relationships.
+        </p>
+        <p>
+          Our technical team combines computer hardware diagnostics, networking configuration and corporate service discipline so institutions and businesses receive direct engineering assistance from initial deployment through multi-year asset maintenance. From desktop upgrades and hard drive data recovery to single-phase and three-phase UPS maintenance, technicians are assigned according to site scale and contract requirements.
+        </p>
+      </div>
+
+      <div>
+        <figure class="pull-quote">
+          <blockquote>
+            {site.qualityStatement}
+          </blockquote>
+          <figcaption>Core positioning statement, {site.legalName}</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-white" aria-labelledby="about-offerings">
+    <div class="container grid-2">
+      <div class="info-block">
+        <h2 id="about-offerings">Hardware lines we supply and service</h2>
+        <p class="mt-sm">
+          We supply branded servers, desktops, laptops, tablet PCs, workstations, printers, copiers, scanners, UPS systems, hard disks, LCD monitors, toner cartridges and workplace peripherals.
+        </p>
+        <p>
+          Brands we supply and service include {site.brandsSupplied.join(', ')}, among additional OEM product families matched to project requirements.
+        </p>
+        <p class="text-soft text-small">
+          Brand names are trademarks of their respective owners.
+        </p>
+      </div>
+
+      <div class="info-block">
+        <h2>Sectors and institutions supported</h2>
+        <p class="mt-sm">
+          Our operations cover both state and central government departments, public sector undertakings, engineering colleges, degree colleges, schools, hospitals, IT offices, industrial plants and infrastructure operators.
+        </p>
+        <ul>
+          {sectors.map((sec) => (
+            <li>
+              <a href={`/sectors/${sec.slug}/`}>{sec.name}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-mist" aria-labelledby="about-why">
+    <div class="container">
+      <h2 id="about-why">Why organisations choose {site.shortName}</h2>
+      <div class="grid-2 mt-md">
+        <ul class="list-spaced mb-0">
+          {whyChooseUs.map((item) => (
+            <li>{item}</li>
+          ))}
+        </ul>
+        <div class="info-block">
+          <h3>Registered Hyderabad office</h3>
+          <p>{site.address.full}</p>
+          <p>
+            Telephone: <a href={`tel:${site.phones[0].href}`}>{site.phones[0].display}</a>,{' '}
+            <a href={`tel:${site.phones[1].href}`}>{site.phones[1].display}</a>
+          </p>
+          <div class="btn-row mt-md">
+            <a class="btn btn-secondary" href="/clients/">View our client directory</a>
+            <a class="link-action" href="/contact/">Office contact details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <TwoPathCta
+    heading="Partner with Varun Shree Infotech Pvt. Ltd."
+    lead="Request an equipment or network deployment proposal, or enquire about an annual maintenance contract for your organisation."
+  />
+</BaseLayout>

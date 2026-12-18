@@ -1,0 +1,50 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ResponsivePhoto from '../components/ResponsivePhoto.astro';
+import ServiceRequestForm from '../components/ServiceRequestForm.astro';
+import { getPageMeta, site } from '../lib/siteData';
+
+const meta = getPageMeta('/service-request/');
+---
+<BaseLayout
+  title={meta.title}
+  description={meta.description}
+  currentUrl="/service-request/"
+  indexable={true}
+  heroPhotoId="amc-review"
+  heroSizes="(max-width: 899px) 92vw, 440px"
+>
+  <section class="band band-white" aria-labelledby="service-req-h1">
+    <div class="container split-grid">
+      <div>
+        <h1 id="service-req-h1">{meta.h1}</h1>
+        <p class="mt-md">
+          Report a hardware or network fault or request a comprehensive Annual Maintenance Contract (AMC) proposal covering desktops, laptops, servers, LAN infrastructure, copiers, printers, CCTV or single-phase and three-phase UPS systems.
+        </p>
+        <p class="text-soft">
+          Looking to procure new hardware or commission a fresh site deployment instead? Visit <a href="/request-a-quote/">Request a quote</a>. Direct office telephone: <a href={`tel:${site.phones[0].href}`}>{site.phones[0].display}</a>.
+        </p>
+      </div>
+
+      <div>
+        <ResponsivePhoto
+          photoId="amc-review"
+          ratio="3x4"
+          focal="top"
+          sizes="(max-width: 899px) 92vw, 440px"
+          maxClass="sm"
+          isHero={true}
+        />
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-mist" aria-labelledby="service-req-form-title">
+    <div class="container">
+      <h2 id="service-req-form-title">Asset support and AMC enquiry details</h2>
+      <div class="mt-md">
+        <ServiceRequestForm />
+      </div>
+    </div>
+  </section>
+</BaseLayout>

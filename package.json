@@ -1,0 +1,30 @@
+{
+  "name": "varun-shree-infotech-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Corporate website for Varun Shree Infotech Pvt. Ltd.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "node scripts/prebuild.mjs --prod && astro build && node scripts/postbuild.mjs --prod",
+    "build:preview": "node scripts/prebuild.mjs --preview && astro build && node scripts/postbuild.mjs --preview",
+    "preview": "astro preview",
+    "images": "node scripts/build-images.mjs",
+    "favicons": "node scripts/make-favicons.mjs",
+    "verify": "node scripts/verify-site.mjs",
+    "verify:preview": "node scripts/verify-site.mjs --preview",
+    "qa:browser": "node scripts/qa-browser.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
+    "@fontsource-variable/public-sans": "^5.3.1",
+    "astro": "^7.5.2"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "lighthouse": "^13.9.0",
+    "playwright": "^1.66.1",
+    "png-to-ico": "^3.0.2",
+    "sharp": "^0.35.6"
+  }
+}

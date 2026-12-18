@@ -1,0 +1,260 @@
+---
+import { isConfirmed, site } from '../lib/siteData';
+import EmailSlot from './EmailSlot.astro';
+
+const endpoint = isConfirmed(site.formEndpoint) ? site.formEndpoint : '';
+---
+<div class="grid-2">
+  <div class="form-shell">
+    <h2>Employers: submit a manpower requirement</h2>
+    <p class="text-soft">Specify the technical or operational roles, headcount, site location and engagement duration.</p>
+
+    <form
+      id="employer-manpower-form"
+      method="post"
+      action={endpoint || '#'}
+      data-validate-form
+      data-form-endpoint={endpoint}
+      novalidate
+    >
+      <input type="hidden" name="form_name" value="Employer Manpower Requirement" />
+      <div class="form-hp" aria-hidden="true">
+        <label for="emp-hp">Leave this field blank</label>
+        <input id="emp-hp" name="company_website_url" type="text" tabindex="-1" autocomplete="off" />
+      </div>
+
+      <div class="form-status" data-form-status role="alert" aria-live="assertive" hidden></div>
+
+      <div class="form-grid">
+        <div class="field">
+          <label for="emp-org">Organisation name</label>
+          <input
+            id="emp-org"
+            name="organisation"
+            type="text"
+            autocomplete="organization"
+            required
+            aria-required="true"
+            aria-describedby="emp-org-error"
+            data-error-msg="Enter your organisation name."
+          />
+          <span id="emp-org-error" class="field-error" role="alert" hidden></span>
+        </div>
+
+        <div class="field">
+          <label for="emp-contact">Contact person and telephone</label>
+          <input
+            id="emp-contact"
+            name="contact"
+            type="text"
+            required
+            aria-required="true"
+            aria-describedby="emp-contact-error"
+            data-error-msg="Enter a contact name and telephone number or email."
+          />
+          <span id="emp-contact-error" class="field-error" role="alert" hidden></span>
+        </div>
+
+        <div class="field">
+          <label for="emp-roles">Roles needed</label>
+          <input
+            id="emp-roles"
+            name="roles_needed"
+            type="text"
+            required
+            aria-required="true"
+            aria-describedby="emp-roles-error"
+            data-error-msg="Describe the roles you need filled."
+          />
+          <span id="emp-roles-error" class="field-error" role="alert" hidden></span>
+        </div>
+
+        <div class="field">
+          <label for="emp-count">Number of personnel required</label>
+          <input
+            id="emp-count"
+            name="number_required"
+            type="text"
+            required
+            aria-required="true"
+            aria-describedby="emp-count-error"
+            data-error-msg="Enter the approximate number of positions."
+          />
+          <span id="emp-count-error" class="field-error" role="alert" hidden></span>
+        </div>
+
+        <div class="field">
+          <label for="emp-location">Work location</label>
+          <input
+            id="emp-location"
+            name="location"
+            type="text"
+            required
+            aria-required="true"
+            aria-describedby="emp-location-error"
+            data-error-msg="Enter the city or facility location."
+          />
+          <span id="emp-location-error" class="field-error" role="alert" hidden></span>
+        </div>
+
+        <div class="field">
+          <label for="emp-duration">Expected duration</label>
+          <input
+            id="emp-duration"
+            name="duration"
+            type="text"
+            required
+            aria-required="true"
+            aria-describedby="emp-duration-error"
+            data-error-msg="Enter the expected deployment duration."
+          />
+          <span id="emp-duration-error" class="field-error" role="alert" hidden></span>
+        </div>
+
+        <div class="field">
+          <button type="submit" class="btn btn-primary">Submit staffing requirement</button>
+          <p class="field-help">
+            Telephone desk: <a href={`tel:${site.phones[0].href}`}>{site.phones[0].display}</a>. <EmailSlot />
+          </p>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <div class="form-shell">
+    <h2>Candidates: register your interest</h2>
+    <p class="text-soft">Register for technical, hardware support or site operations screening across client openings.</p>
+
+    <form
+      id="candidate-manpower-form"
+      method="post"
+      action={endpoint || '#'}
+      enctype="multipart/form-data"
+      data-validate-form
+      data-form-endpoint={endpoint}
+      novalidate
+    >
+      <input type="hidden" name="form_name" value="Candidate Registration" />
+      <div class="form-hp" aria-hidden="true">
+        <label for="cand-hp">Leave this field blank</label>
+        <input id="cand-hp" name="company_website_url" type="text" tabindex="-1" autocomplete="off" />
+      </div>
+
+      <div class="form-status" data-form-status role="alert" aria-live="assertive" hidden></div>
+
+      <div class="form-grid">
+        <div class="field">
+          <label for="cand-name">Full name</label>
+          <input
+            id="cand-name"
+            name="name"
+            type="text"
+            autocomplete="name"
+            required
+            aria-required="true"
+            aria-describedby="cand-name-error"
+            data-error-msg="Enter your full name."
+          />
+          <span id="cand-name-error" class="field-error" role="alert" hidden></span>
+        </div>
+
+        <div class="field">
+          <label for="cand-phone">Telephone number</label>
+          <input
+            id="cand-phone"
+            name="phone"
+            type="tel"
+            autocomplete="tel"
+            required
+            aria-required="true"
+            aria-describedby="cand-phone-error"
+            data-error-msg="Enter a valid telephone number."
+          />
+          <span id="cand-phone-error" class="field-error" role="alert" hidden></span>
+        </div>
+
+        <div class="field">
+          <label for="cand-email">Email address</label>
+          <input
+            id="cand-email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            required
+            aria-required="true"
+            aria-describedby="cand-email-error"
+            data-error-msg="Enter a valid email address."
+          />
+          <span id="cand-email-error" class="field-error" role="alert" hidden></span>
+        </div>
+
+        <div class="field">
+          <label for="cand-role">Role of interest</label>
+          <input
+            id="cand-role"
+            name="role_of_interest"
+            type="text"
+            required
+            aria-required="true"
+            aria-describedby="cand-role-error"
+            data-error-msg="Enter the technical or operational role you are applying for."
+          />
+          <span id="cand-role-error" class="field-error" role="alert" hidden></span>
+        </div>
+
+        <div class="field">
+          <label for="cand-location">Preferred location</label>
+          <input
+            id="cand-location"
+            name="location"
+            type="text"
+            autocomplete="address-level2"
+            required
+            aria-required="true"
+            aria-describedby="cand-location-error"
+            data-error-msg="Enter your current city or preferred work location."
+          />
+          <span id="cand-location-error" class="field-error" role="alert" hidden></span>
+        </div>
+
+        <div class="field">
+          <label for="cand-cv">Curriculum vitae (PDF or DOC, max 5 MB)</label>
+          <input
+            id="cand-cv"
+            name="cv_file"
+            type="file"
+            accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+            aria-describedby="cand-cv-help cand-cv-error"
+          />
+          <span id="cand-cv-help" class="field-help">Accepted formats: PDF or DOC up to 5 MB.</span>
+          <span id="cand-cv-error" class="field-error" role="alert" hidden></span>
+        </div>
+
+        <div class="field">
+          <label class="check-option" for="cand-consent">
+            <input
+              id="cand-consent"
+              name="consent"
+              type="checkbox"
+              required
+              aria-required="true"
+              aria-describedby="cand-consent-error"
+              data-error-msg="Confirm consent before submitting your registration."
+            />
+            <span>
+              Privacy notice: Varun Shree Infotech Pvt. Ltd. reviews submitted candidate details and CVs solely to screen applicants against client vacancies in accordance with our <a href="/privacy-policy/">Privacy Policy</a>.
+            </span>
+          </label>
+          <span id="cand-consent-error" class="field-error" role="alert" hidden></span>
+        </div>
+
+        <div class="field">
+          <button type="submit" class="btn btn-secondary">Register candidate interest</button>
+          <p class="field-help">
+            Recruitment enquiries: <a href={`tel:${site.phones[0].href}`}>{site.phones[0].display}</a>. <EmailSlot />
+          </p>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>

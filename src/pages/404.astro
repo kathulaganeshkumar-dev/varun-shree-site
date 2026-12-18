@@ -1,0 +1,61 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getPageMeta, servicesData, site } from '../lib/siteData';
+
+const meta = getPageMeta('/404.html');
+---
+<BaseLayout
+  title={meta.title}
+  description={meta.description}
+  currentUrl="/404.html"
+  indexable={false}
+>
+  <section class="band band-white" aria-labelledby="not-found-h1">
+    <div class="container">
+      <div class="section-intro">
+        <h1 id="not-found-h1">{meta.h1}</h1>
+        <p>
+          The requested page could not be found at this address. Choose one of our primary sections below, view the full <a href="/sitemap/">HTML sitemap</a>, or return to the home page.
+        </p>
+        <div class="btn-row mt-md">
+          <a class="btn btn-primary" href="/">Return to Home</a>
+          <a class="btn btn-secondary" href="/contact/">Contact us</a>
+        </div>
+      </div>
+
+      <div class="grid-3 mt-lg">
+        <div class="info-block">
+          <h2>Solution pillars</h2>
+          <ul>
+            {servicesData.pillars.map((pillar) => (
+              <li>
+                <a href={pillar.url}>{pillar.name}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div class="info-block">
+          <h2>Key sections</h2>
+          <ul>
+            <li><a href="/about/">About {site.shortName}</a></li>
+            <li><a href="/sectors/">Sectors We Serve</a></li>
+            <li><a href="/clients/">Our Clients</a></li>
+            <li><a href="/faq/">Frequently Asked Questions</a></li>
+            <li><a href="/sitemap/">Complete HTML Sitemap</a></li>
+          </ul>
+        </div>
+
+        <div class="info-block">
+          <h2>Enquiries and support</h2>
+          <ul>
+            <li><a href="/request-a-quote/">Request a Quote</a></li>
+            <li><a href="/service-request/">Service Request and AMC Enquiry</a></li>
+            <li><a href="/solutions/manpower-supply/">Manpower Supply</a></li>
+            <li><a href={`tel:${site.phones[0].href}`}>{site.phones[0].display}</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

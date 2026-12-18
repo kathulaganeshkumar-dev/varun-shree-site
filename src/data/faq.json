@@ -1,0 +1,100 @@
+[
+  {
+    "id": "what-amc-covers",
+    "category": "amc-and-support",
+    "serviceSlugs": ["annual-maintenance-contracts", "computer-and-laptop-repair"],
+    "question": "What does an annual maintenance contract cover?",
+    "answer": "Varun Shree Infotech Pvt. Ltd. offers annual maintenance contracts covering five core areas: computer maintenance, LAN maintenance, copier maintenance, printer maintenance and UPS maintenance. Agreements can cover servers, desktops, laptops, network switches, scanners and integrated network environments across single or multiple sites. Networks and computers covered under a service contract are proactively monitored."
+  },
+  {
+    "id": "brands-supplied",
+    "category": "it-infrastructure",
+    "serviceSlugs": ["desktops-laptops-workstations", "servers-and-storage", "printers-copiers-peripherals"],
+    "question": "Which IT hardware brands do you supply and service?",
+    "answer": "Brands we supply and service include HP, Compaq, IBM, Dell, Acer, HCL, Zenith, Samsung and Canon, along with additional enterprise hardware lines depending on project requirements. Offerings span servers, desktops, laptops, tablet PCs, workstations, printers, copiers, scanners, UPS systems, hard disks, LCD monitors, cartridges and peripherals."
+  },
+  {
+    "id": "ups-capacity-range",
+    "category": "data-center-and-power",
+    "serviceSlugs": ["ups-systems", "data-center-infrastructure"],
+    "question": "What capacity range of UPS systems do you install and repair?",
+    "answer": "Our technical team handles installation, preventive maintenance, troubleshooting and chip-level repair for both single-phase and three-phase UPS systems ranging from 1 kVA to 1000 kVA. Multi-site service plans are available for organisations operating across multiple buildings or campuses."
+  },
+  {
+    "id": "sectors-served",
+    "category": "general",
+    "serviceSlugs": ["facility-management", "manpower-supply"],
+    "question": "Which sectors does Varun Shree Infotech serve?",
+    "answer": "We serve state and central government departments, public sector undertakings, universities and schools, smart city projects, corporate offices, industrial parks and SEZs, hospitals and clinical facilities, IT companies, manufacturing and assembly plants, pharmaceutical facilities, warehouses, construction firms, transport operators, hotels, clubs and convention centres."
+  },
+  {
+    "id": "service-region",
+    "category": "general",
+    "serviceSlugs": ["annual-maintenance-contracts", "facility-management"],
+    "question": "Which geographic locations do you cover?",
+    "answer": "Our head office is located in Moosapet, Hyderabad, Telangana, and our service footprint covers Hyderabad, Telangana and Andhra Pradesh through service locations and field engineers."
+  },
+  {
+    "id": "supply-and-maintenance-both",
+    "category": "general",
+    "serviceSlugs": ["desktops-laptops-workstations", "printers-copiers-peripherals", "ups-systems"],
+    "question": "Do you handle both new equipment supply and ongoing maintenance?",
+    "answer": "Yes. Organisations can engage Varun Shree Infotech Pvt. Ltd. for hardware procurement, assembling, software installation and structured commissioning, for standalone repair or chip-level servicing of existing assets, or for comprehensive annual maintenance contracts."
+  },
+  {
+    "id": "network-cabling-and-wireless",
+    "category": "networking-and-security",
+    "serviceSlugs": ["structured-cabling-and-lan", "wireless-and-wan-networking", "network-security"],
+    "question": "What networking and cabling standards are supported?",
+    "answer": "We configure wired local area networks using CAT5e and CAT6 cabling, install network modules, deploy Wi-Fi access points, and design, install and maintain LAN, MAN and WAN links. Our scope also includes router and switch debugging, firewall and proxy server security, and remote management and monitoring support."
+  },
+  {
+    "id": "printer-copier-chip-service",
+    "category": "it-infrastructure",
+    "serviceSlugs": ["printers-copiers-peripherals", "computer-and-laptop-repair"],
+    "question": "Which types of printers and copiers do you repair?",
+    "answer": "We supply and perform chip-level service for laser, inkjet, multifunction and network printers as well as office copiers and scanners. Replacement parts and consumables such as cartridges are also supplied."
+  },
+  {
+    "id": "virus-and-data-recovery",
+    "category": "amc-and-support",
+    "serviceSlugs": ["computer-and-laptop-repair"],
+    "question": "Do you offer operating system troubleshooting and hard drive data recovery?",
+    "answer": "Yes. Our hardware and systems support scope covers hard drive data recovery, operating system debugging, memory paging troubleshooting, monitor repair, remote client installation, and virus and malware removal with data preserved wherever possible."
+  },
+  {
+    "id": "interactive-panels-uses",
+    "category": "enterprise-av-and-collaboration",
+    "serviceSlugs": ["interactive-flat-panels", "public-address-systems"],
+    "question": "Where are interactive flat panels typically installed?",
+    "answer": "Interactive flat panels are deployed in school and college classrooms, training rooms, corporate meeting rooms and conference halls for collaborative presentations, interactive lessons, workshops and team sessions. Alongside panels, we supply video conferencing, professional audio and public address systems."
+  },
+  {
+    "id": "surveillance-and-access-difference",
+    "category": "surveillance-and-access-control",
+    "serviceSlugs": ["cctv-surveillance", "biometric-attendance", "access-control-systems", "fire-alarm-detection"],
+    "question": "What is the difference between biometric attendance and access control systems?",
+    "answer": "Biometric attendance systems record staff entry and time logs using biometric scanners, key cards or facial recognition. Access control systems govern physical entry and exit across doors or restricted zones, supporting user and schedule permissions, zone lockdown on threat detection, live video triggers and break-in event logging."
+  },
+  {
+    "id": "cloud-and-virtualisation",
+    "category": "data-center-and-power",
+    "serviceSlugs": ["cloud-managed-services", "servers-and-storage", "data-center-infrastructure"],
+    "question": "What do your server, storage and cloud managed services cover?",
+    "answer": "We provide customised server and storage hardware configurations covering storage consolidation, thin clients, VMware virtualisation, VPN and server management. Our cloud managed services cover cloud readiness assessment, workload migration, hybrid or converged infrastructure platforms and ongoing cloud operations."
+  },
+  {
+    "id": "how-to-request-quote",
+    "category": "support",
+    "serviceSlugs": [],
+    "question": "How can an organisation request a quotation for new equipment or deployment?",
+    "answer": "Procurement teams and IT heads can submit specifications through the Request a Quote form, select the relevant solution areas and enter site scale details, or telephone our Hyderabad office directly on +91 98489 52992 or +91 92469 61768."
+  },
+  {
+    "id": "how-to-request-service",
+    "category": "support",
+    "serviceSlugs": ["annual-maintenance-contracts", "computer-and-laptop-repair", "ups-systems"],
+    "question": "How do I raise a service request or enquire about an AMC?",
+    "answer": "Use the Service Request and AMC Enquiry page to list your asset categories, approximate unit counts, site address and current maintenance arrangement, or call our support desk on +91 98489 52992 or +91 92469 61768."
+  }
+]

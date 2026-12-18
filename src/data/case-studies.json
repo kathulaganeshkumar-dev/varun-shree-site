@@ -1,0 +1,13 @@
+{
+  "schema": {
+    "slug": "string (url-safe slug)",
+    "title": "string (project title)",
+    "organisation": "string (client name, only with explicit written permission)",
+    "sector": "string (one of the four sector slugs)",
+    "summary": "string (verified factual overview)",
+    "solutionsUsed": "array of pillar or service slugs",
+    "permissionConfirmed": "boolean (must be true before rendering)",
+    "date": "string (ISO 8601 date YYYY-MM-DD)"
+  },
+  "items": []
+}

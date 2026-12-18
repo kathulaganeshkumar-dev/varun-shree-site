@@ -1,0 +1,331 @@
+{
+  "timestamp": "2026-12-18T07:38:44.614Z",
+  "playwright": {
+    "responsiveChecks": 77,
+    "axeAudits": [
+      {
+        "path": "/",
+        "totalViolations": 0,
+        "seriousOrCritical": 0,
+        "violations": []
+      },
+      {
+        "path": "/solutions/it-infrastructure/",
+        "totalViolations": 0,
+        "seriousOrCritical": 0,
+        "violations": []
+      },
+      {
+        "path": "/solutions/cctv-surveillance/",
+        "totalViolations": 0,
+        "seriousOrCritical": 0,
+        "violations": []
+      },
+      {
+        "path": "/sectors/government/",
+        "totalViolations": 0,
+        "seriousOrCritical": 0,
+        "violations": []
+      },
+      {
+        "path": "/clients/",
+        "totalViolations": 0,
+        "seriousOrCritical": 0,
+        "violations": []
+      },
+      {
+        "path": "/contact/",
+        "totalViolations": 0,
+        "seriousOrCritical": 0,
+        "violations": []
+      },
+      {
+        "path": "/request-a-quote/",
+        "totalViolations": 0,
+        "seriousOrCritical": 0,
+        "violations": []
+      },
+      {
+        "path": "/about/",
+        "totalViolations": 0,
+        "seriousOrCritical": 0,
+        "violations": []
+      },
+      {
+        "path": "/solutions/",
+        "totalViolations": 0,
+        "seriousOrCritical": 0,
+        "violations": []
+      },
+      {
+        "path": "/solutions/manpower-supply/",
+        "totalViolations": 0,
+        "seriousOrCritical": 0,
+        "violations": []
+      },
+      {
+        "path": "/service-request/",
+        "totalViolations": 0,
+        "seriousOrCritical": 0,
+        "violations": []
+      },
+      {
+        "path": "/faq/",
+        "totalViolations": 0,
+        "seriousOrCritical": 0,
+        "violations": []
+      },
+      {
+        "path": "/sitemap/",
+        "totalViolations": 0,
+        "seriousOrCritical": 0,
+        "violations": []
+      }
+    ],
+    "interactions": {
+      "mobileDrawerOpenAndEsc": true,
+      "heroStackInteractive": true,
+      "marqueePauseToggle": true,
+      "topicPrefillAndFormValidation": true
+    },
+    "noJsCheck": {
+      "allSixStackLayersReadable": true,
+      "h1": "Powering businesses with end-to-end technology solutions"
+    },
+    "reducedMotionCheck": {
+      "marqueeAnimationName": "none"
+    },
+    "screenshots": [
+      "home-320x568.png",
+      "home-360x780.png",
+      "pillar-360x780.png",
+      "service-360x780.png",
+      "sector-360x780.png",
+      "clients-360x780.png",
+      "contact-360x780.png",
+      "quote-360x780.png",
+      "home-390x844.png",
+      "home-390x844-full.png",
+      "pillar-390x844.png",
+      "service-390x844.png",
+      "sector-390x844.png",
+      "clients-390x844.png",
+      "contact-390x844.png",
+      "quote-390x844.png",
+      "home-768x1024.png",
+      "pillar-768x1024.png",
+      "service-768x1024.png",
+      "sector-768x1024.png",
+      "clients-768x1024.png",
+      "contact-768x1024.png",
+      "quote-768x1024.png",
+      "home-1440x900.png",
+      "home-1440x900-full.png",
+      "pillar-1440x900.png",
+      "service-1440x900.png",
+      "sector-1440x900.png",
+      "clients-1440x900.png",
+      "contact-1440x900.png",
+      "quote-1440x900.png"
+    ]
+  },
+  "lighthouse": [
+    {
+      "template": "home",
+      "path": "/",
+      "formFactor": "mobile",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seoPreviewScore": 69,
+      "seoTechnical100": true,
+      "previewNoindexActive": true,
+      "lcpMs": 765,
+      "cls": 0,
+      "transferBytes": 379538
+    },
+    {
+      "template": "home",
+      "path": "/",
+      "formFactor": "desktop",
+      "performance": 96,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seoPreviewScore": 69,
+      "seoTechnical100": true,
+      "previewNoindexActive": true,
+      "lcpMs": 863,
+      "cls": 0,
+      "transferBytes": 440390
+    },
+    {
+      "template": "pillar",
+      "path": "/solutions/it-infrastructure/",
+      "formFactor": "mobile",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seoPreviewScore": 69,
+      "seoTechnical100": true,
+      "previewNoindexActive": true,
+      "lcpMs": 1439,
+      "cls": 0,
+      "transferBytes": 159804
+    },
+    {
+      "template": "pillar",
+      "path": "/solutions/it-infrastructure/",
+      "formFactor": "desktop",
+      "performance": 96,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seoPreviewScore": 69,
+      "seoTechnical100": true,
+      "previewNoindexActive": true,
+      "lcpMs": 1366,
+      "cls": 0,
+      "transferBytes": 151652
+    },
+    {
+      "template": "service",
+      "path": "/solutions/cctv-surveillance/",
+      "formFactor": "mobile",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seoPreviewScore": 69,
+      "seoTechnical100": true,
+      "previewNoindexActive": true,
+      "lcpMs": 1285,
+      "cls": 0,
+      "transferBytes": 144494
+    },
+    {
+      "template": "service",
+      "path": "/solutions/cctv-surveillance/",
+      "formFactor": "desktop",
+      "performance": 97,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seoPreviewScore": 69,
+      "seoTechnical100": true,
+      "previewNoindexActive": true,
+      "lcpMs": 1134,
+      "cls": 0,
+      "transferBytes": 137830
+    },
+    {
+      "template": "sector",
+      "path": "/sectors/government/",
+      "formFactor": "mobile",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seoPreviewScore": 69,
+      "seoTechnical100": true,
+      "previewNoindexActive": true,
+      "lcpMs": 1514,
+      "cls": 0,
+      "transferBytes": 229250
+    },
+    {
+      "template": "sector",
+      "path": "/sectors/government/",
+      "formFactor": "desktop",
+      "performance": 95,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seoPreviewScore": 69,
+      "seoTechnical100": true,
+      "previewNoindexActive": true,
+      "lcpMs": 1367,
+      "cls": 0,
+      "transferBytes": 324678
+    },
+    {
+      "template": "clients",
+      "path": "/clients/",
+      "formFactor": "mobile",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seoPreviewScore": 69,
+      "seoTechnical100": true,
+      "previewNoindexActive": true,
+      "lcpMs": 1140,
+      "cls": 0,
+      "transferBytes": 389550
+    },
+    {
+      "template": "clients",
+      "path": "/clients/",
+      "formFactor": "desktop",
+      "performance": 98,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seoPreviewScore": 69,
+      "seoTechnical100": true,
+      "previewNoindexActive": true,
+      "lcpMs": 1071,
+      "cls": 0.0012,
+      "transferBytes": 385782
+    },
+    {
+      "template": "contact",
+      "path": "/contact/",
+      "formFactor": "mobile",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seoPreviewScore": 69,
+      "seoTechnical100": true,
+      "previewNoindexActive": true,
+      "lcpMs": 762,
+      "cls": 0,
+      "transferBytes": 175747
+    },
+    {
+      "template": "contact",
+      "path": "/contact/",
+      "formFactor": "desktop",
+      "performance": 92,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seoPreviewScore": 69,
+      "seoTechnical100": true,
+      "previewNoindexActive": true,
+      "lcpMs": 1509,
+      "cls": 0,
+      "transferBytes": 158353
+    },
+    {
+      "template": "quote",
+      "path": "/request-a-quote/",
+      "formFactor": "mobile",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seoPreviewScore": 69,
+      "seoTechnical100": true,
+      "previewNoindexActive": true,
+      "lcpMs": 1438,
+      "cls": 0,
+      "transferBytes": 163278
+    },
+    {
+      "template": "quote",
+      "path": "/request-a-quote/",
+      "formFactor": "desktop",
+      "performance": 93,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seoPreviewScore": 69,
+      "seoTechnical100": true,
+      "previewNoindexActive": true,
+      "lcpMs": 1445,
+      "cls": 0,
+      "transferBytes": 157232
+    }
+  ],
+  "issues": []
+}

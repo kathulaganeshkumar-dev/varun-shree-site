@@ -1,0 +1,466 @@
+{
+  "logo": {
+    "widths": [
+      600,
+      1200
+    ],
+    "aspectWidth": 600,
+    "aspectHeight": 81,
+    "dimensions": {
+      "600": {
+        "width": 600,
+        "height": 81
+      },
+      "1200": {
+        "width": 1200,
+        "height": 161
+      }
+    }
+  },
+  "photos": {
+    "cover-laptop": {
+      "id": "cover-laptop",
+      "alt": "Hands typing on a laptop beside a cup of coffee on a speckled desk",
+      "nativeWidth": 657,
+      "nativeHeight": 772,
+      "widths": [
+        400,
+        600,
+        657
+      ],
+      "defaultSrc": "/images/photos/cover-laptop-657.webp",
+      "files": {
+        "400": "/images/photos/cover-laptop-400.webp",
+        "600": "/images/photos/cover-laptop-600.webp",
+        "657": "/images/photos/cover-laptop-657.webp"
+      }
+    },
+    "about-team": {
+      "id": "about-team",
+      "alt": "Office colleagues collaborating at desks with dual monitors and laptops",
+      "nativeWidth": 1128,
+      "nativeHeight": 693,
+      "widths": [
+        400,
+        600,
+        800,
+        1128
+      ],
+      "defaultSrc": "/images/photos/about-team-1128.webp",
+      "files": {
+        "400": "/images/photos/about-team-400.webp",
+        "600": "/images/photos/about-team-600.webp",
+        "800": "/images/photos/about-team-800.webp",
+        "1128": "/images/photos/about-team-1128.webp"
+      }
+    },
+    "why-choose-laptop": {
+      "id": "why-choose-laptop",
+      "alt": "Three colleagues gathered around a laptop screen in an office",
+      "nativeWidth": 499,
+      "nativeHeight": 806,
+      "widths": [
+        400,
+        499
+      ],
+      "defaultSrc": "/images/photos/why-choose-laptop-499.webp",
+      "files": {
+        "400": "/images/photos/why-choose-laptop-400.webp",
+        "499": "/images/photos/why-choose-laptop-499.webp"
+      }
+    },
+    "it-infra-office": {
+      "id": "it-infra-office",
+      "alt": "Specialist smiling while working on a laptop at an office workstation",
+      "nativeWidth": 720,
+      "nativeHeight": 1108,
+      "widths": [
+        400,
+        600,
+        720
+      ],
+      "defaultSrc": "/images/photos/it-infra-office-720.webp",
+      "files": {
+        "400": "/images/photos/it-infra-office-400.webp",
+        "600": "/images/photos/it-infra-office-600.webp",
+        "720": "/images/photos/it-infra-office-720.webp"
+      }
+    },
+    "amc-review": {
+      "id": "amc-review",
+      "alt": "Colleagues reviewing information together on a laptop in a bright office",
+      "nativeWidth": 720,
+      "nativeHeight": 1108,
+      "widths": [
+        400,
+        600,
+        720
+      ],
+      "defaultSrc": "/images/photos/amc-review-720.webp",
+      "files": {
+        "400": "/images/photos/amc-review-400.webp",
+        "600": "/images/photos/amc-review-600.webp",
+        "720": "/images/photos/amc-review-720.webp"
+      }
+    },
+    "corporate-office": {
+      "id": "corporate-office",
+      "alt": "Modern corporate conference room and open office seating overlooking a city skyline",
+      "nativeWidth": 722,
+      "nativeHeight": 1021,
+      "widths": [
+        400,
+        600,
+        722
+      ],
+      "defaultSrc": "/images/photos/corporate-office-722.webp",
+      "files": {
+        "400": "/images/photos/corporate-office-400.webp",
+        "600": "/images/photos/corporate-office-600.webp",
+        "722": "/images/photos/corporate-office-722.webp"
+      }
+    },
+    "copier-hand": {
+      "id": "copier-hand",
+      "alt": "Hand operating the control panel of an enterprise multifunction copier",
+      "nativeWidth": 1241,
+      "nativeHeight": 735,
+      "widths": [
+        400,
+        600,
+        800,
+        1200,
+        1241
+      ],
+      "defaultSrc": "/images/photos/copier-hand-1241.webp",
+      "files": {
+        "400": "/images/photos/copier-hand-400.webp",
+        "600": "/images/photos/copier-hand-600.webp",
+        "800": "/images/photos/copier-hand-800.webp",
+        "1200": "/images/photos/copier-hand-1200.webp",
+        "1241": "/images/photos/copier-hand-1241.webp"
+      }
+    },
+    "workspace-open": {
+      "id": "workspace-open",
+      "alt": "Colleagues working across desktop monitors and laptops in an open workspace",
+      "nativeWidth": 1241,
+      "nativeHeight": 727,
+      "widths": [
+        400,
+        600,
+        800,
+        1200,
+        1241
+      ],
+      "defaultSrc": "/images/photos/workspace-open-1241.webp",
+      "files": {
+        "400": "/images/photos/workspace-open-400.webp",
+        "600": "/images/photos/workspace-open-600.webp",
+        "800": "/images/photos/workspace-open-800.webp",
+        "1200": "/images/photos/workspace-open-1200.webp",
+        "1241": "/images/photos/workspace-open-1241.webp"
+      }
+    },
+    "network-engineer": {
+      "id": "network-engineer",
+      "alt": "Engineer reviewing system displays at a dual-monitor workstation",
+      "nativeWidth": 507,
+      "nativeHeight": 585,
+      "widths": [
+        400,
+        507
+      ],
+      "defaultSrc": "/images/photos/network-engineer-507.webp",
+      "files": {
+        "400": "/images/photos/network-engineer-400.webp",
+        "507": "/images/photos/network-engineer-507.webp"
+      }
+    },
+    "server-aisle-tech": {
+      "id": "server-aisle-tech",
+      "alt": "Technician inspecting equipment with a laptop inside a server rack aisle",
+      "nativeWidth": 845,
+      "nativeHeight": 391,
+      "widths": [
+        400,
+        600,
+        800,
+        845
+      ],
+      "defaultSrc": "/images/photos/server-aisle-tech-845.webp",
+      "files": {
+        "400": "/images/photos/server-aisle-tech-400.webp",
+        "600": "/images/photos/server-aisle-tech-600.webp",
+        "800": "/images/photos/server-aisle-tech-800.webp",
+        "845": "/images/photos/server-aisle-tech-845.webp"
+      }
+    },
+    "lab-monitors-strip": {
+      "id": "lab-monitors-strip",
+      "alt": "Rows of desktop computer monitors arranged on desks inside a computer lab",
+      "nativeWidth": 395,
+      "nativeHeight": 1755,
+      "widths": [
+        395
+      ],
+      "defaultSrc": "/images/photos/lab-monitors-strip-395.webp",
+      "files": {
+        "395": "/images/photos/lab-monitors-strip-395.webp"
+      }
+    },
+    "patch-cables": {
+      "id": "patch-cables",
+      "alt": "Close-up of structured network patch cables with active switch port indicator lights",
+      "nativeWidth": 454,
+      "nativeHeight": 1047,
+      "widths": [
+        400,
+        454
+      ],
+      "defaultSrc": "/images/photos/patch-cables-454.webp",
+      "files": {
+        "400": "/images/photos/patch-cables-400.webp",
+        "454": "/images/photos/patch-cables-454.webp"
+      }
+    },
+    "av-meeting-duotone": {
+      "id": "av-meeting-duotone",
+      "alt": "Team seated around a conference table during a presentation and meeting",
+      "nativeWidth": 819,
+      "nativeHeight": 1227,
+      "widths": [
+        400,
+        600,
+        800,
+        819
+      ],
+      "defaultSrc": "/images/photos/av-meeting-duotone-819.webp",
+      "files": {
+        "400": "/images/photos/av-meeting-duotone-400.webp",
+        "600": "/images/photos/av-meeting-duotone-600.webp",
+        "800": "/images/photos/av-meeting-duotone-800.webp",
+        "819": "/images/photos/av-meeting-duotone-819.webp"
+      }
+    },
+    "cctv-cameras": {
+      "id": "cctv-cameras",
+      "alt": "Assortment of dome and bullet CCTV surveillance cameras",
+      "nativeWidth": 1130,
+      "nativeHeight": 730,
+      "widths": [
+        400,
+        600,
+        800,
+        1130
+      ],
+      "defaultSrc": "/images/photos/cctv-cameras-1130.webp",
+      "files": {
+        "400": "/images/photos/cctv-cameras-400.webp",
+        "600": "/images/photos/cctv-cameras-600.webp",
+        "800": "/images/photos/cctv-cameras-800.webp",
+        "1130": "/images/photos/cctv-cameras-1130.webp"
+      }
+    },
+    "security-lens": {
+      "id": "security-lens",
+      "alt": "Close-up of a security camera optical lens assembly",
+      "nativeWidth": 858,
+      "nativeHeight": 878,
+      "widths": [
+        400,
+        600,
+        800,
+        858
+      ],
+      "defaultSrc": "/images/photos/security-lens-858.webp",
+      "files": {
+        "400": "/images/photos/security-lens-400.webp",
+        "600": "/images/photos/security-lens-600.webp",
+        "800": "/images/photos/security-lens-800.webp",
+        "858": "/images/photos/security-lens-858.webp"
+      }
+    },
+    "cloud-devices": {
+      "id": "cloud-devices",
+      "alt": "Illustration showing cloud services connected to a workstation, laptop and tablet",
+      "nativeWidth": 1698,
+      "nativeHeight": 1367,
+      "widths": [
+        400,
+        600,
+        800,
+        1200,
+        1600,
+        1698
+      ],
+      "defaultSrc": "/images/photos/cloud-devices-1698.webp",
+      "files": {
+        "400": "/images/photos/cloud-devices-400.webp",
+        "600": "/images/photos/cloud-devices-600.webp",
+        "800": "/images/photos/cloud-devices-800.webp",
+        "1200": "/images/photos/cloud-devices-1200.webp",
+        "1600": "/images/photos/cloud-devices-1600.webp",
+        "1698": "/images/photos/cloud-devices-1698.webp"
+      }
+    },
+    "server-cabinets": {
+      "id": "server-cabinets",
+      "alt": "Enclosed server rack cabinets arranged inside a clean data center room",
+      "nativeWidth": 1102,
+      "nativeHeight": 1236,
+      "widths": [
+        400,
+        600,
+        800,
+        1102
+      ],
+      "defaultSrc": "/images/photos/server-cabinets-1102.webp",
+      "files": {
+        "400": "/images/photos/server-cabinets-400.webp",
+        "600": "/images/photos/server-cabinets-600.webp",
+        "800": "/images/photos/server-cabinets-800.webp",
+        "1102": "/images/photos/server-cabinets-1102.webp"
+      }
+    },
+    "factory-managers": {
+      "id": "factory-managers",
+      "alt": "Two operations managers reviewing tablet data inside a manufacturing facility",
+      "nativeWidth": 800,
+      "nativeHeight": 851,
+      "widths": [
+        400,
+        600,
+        800
+      ],
+      "defaultSrc": "/images/photos/factory-managers-800.webp",
+      "files": {
+        "400": "/images/photos/factory-managers-400.webp",
+        "600": "/images/photos/factory-managers-600.webp",
+        "800": "/images/photos/factory-managers-800.webp"
+      }
+    },
+    "factory-robot-thumb": {
+      "id": "factory-robot-thumb",
+      "alt": "Engineers inspecting automated assembly equipment inside a plant",
+      "nativeWidth": 294,
+      "nativeHeight": 294,
+      "widths": [
+        294
+      ],
+      "defaultSrc": "/images/photos/factory-robot-thumb-294.webp",
+      "files": {
+        "294": "/images/photos/factory-robot-thumb-294.webp"
+      }
+    },
+    "site-engineers": {
+      "id": "site-engineers",
+      "alt": "Site engineers wearing safety helmets and reflective vests holding plans",
+      "nativeWidth": 594,
+      "nativeHeight": 638,
+      "widths": [
+        400,
+        594
+      ],
+      "defaultSrc": "/images/photos/site-engineers-594.webp",
+      "files": {
+        "400": "/images/photos/site-engineers-400.webp",
+        "594": "/images/photos/site-engineers-594.webp"
+      }
+    },
+    "laptop-sunlit": {
+      "id": "laptop-sunlit",
+      "alt": "Person typing on a laptop at a sunlit wooden desk",
+      "nativeWidth": 423,
+      "nativeHeight": 422,
+      "widths": [
+        400,
+        423
+      ],
+      "defaultSrc": "/images/photos/laptop-sunlit-423.webp",
+      "files": {
+        "400": "/images/photos/laptop-sunlit-400.webp",
+        "423": "/images/photos/laptop-sunlit-423.webp"
+      }
+    },
+    "contract-signing": {
+      "id": "contract-signing",
+      "alt": "Hands reviewing and signing a printed agreement beside a laptop",
+      "nativeWidth": 1024,
+      "nativeHeight": 550,
+      "widths": [
+        400,
+        600,
+        800,
+        1024
+      ],
+      "defaultSrc": "/images/photos/contract-signing-1024.webp",
+      "files": {
+        "400": "/images/photos/contract-signing-400.webp",
+        "600": "/images/photos/contract-signing-600.webp",
+        "800": "/images/photos/contract-signing-800.webp",
+        "1024": "/images/photos/contract-signing-1024.webp"
+      }
+    },
+    "tower-building": {
+      "id": "tower-building",
+      "alt": "Modern multi-storey commercial office tower seen from below",
+      "nativeWidth": 1241,
+      "nativeHeight": 1037,
+      "widths": [
+        400,
+        600,
+        800,
+        1200,
+        1241
+      ],
+      "defaultSrc": "/images/photos/tower-building-1241.webp",
+      "files": {
+        "400": "/images/photos/tower-building-400.webp",
+        "600": "/images/photos/tower-building-600.webp",
+        "800": "/images/photos/tower-building-800.webp",
+        "1200": "/images/photos/tower-building-1200.webp",
+        "1241": "/images/photos/tower-building-1241.webp"
+      }
+    },
+    "students-thumb": {
+      "id": "students-thumb",
+      "alt": "Students writing notes at desks during a training session",
+      "nativeWidth": 301,
+      "nativeHeight": 302,
+      "widths": [
+        301
+      ],
+      "defaultSrc": "/images/photos/students-thumb-301.webp",
+      "files": {
+        "301": "/images/photos/students-thumb-301.webp"
+      }
+    },
+    "desk-laptop-thumb": {
+      "id": "desk-laptop-thumb",
+      "alt": "Person working on a laptop beside a desk notebook and coffee cup",
+      "nativeWidth": 301,
+      "nativeHeight": 302,
+      "widths": [
+        301
+      ],
+      "defaultSrc": "/images/photos/desk-laptop-thumb-301.webp",
+      "files": {
+        "301": "/images/photos/desk-laptop-thumb-301.webp"
+      }
+    },
+    "iso-devices-thumb": {
+      "id": "iso-devices-thumb",
+      "alt": "Isometric diagram of servers, cloud storage and connected office endpoints",
+      "nativeWidth": 385,
+      "nativeHeight": 556,
+      "widths": [
+        385
+      ],
+      "defaultSrc": "/images/photos/iso-devices-thumb-385.webp",
+      "files": {
+        "385": "/images/photos/iso-devices-thumb-385.webp"
+      }
+    }
+  }
+}

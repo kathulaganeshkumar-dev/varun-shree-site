@@ -1,0 +1,231 @@
+---
+import { isConfirmed, sectors, servicesData, site } from '../lib/siteData';
+import EmailSlot from './EmailSlot.astro';
+
+interface Props {
+  compact?: boolean;
+  formId?: string;
+}
+
+const { compact = false, formId = 'quote-form' } = Astro.props;
+const endpoint = isConfirmed(site.formEndpoint) ? site.formEndpoint : '';
+const p = formId;
+
+const topicMapByPillar: Record<string, string> = {
+  'it-infrastructure': 'it-infrastructure,desktops-laptops-workstations,servers-and-storage,printers-copiers-peripherals',
+  'networking-and-security': 'networking-and-security,structured-cabling-and-lan,wireless-and-wan-networking,network-security',
+  'enterprise-av-and-collaboration': 'enterprise-av-and-collaboration,interactive-flat-panels,public-address-systems',
+  'surveillance-and-access-control': 'surveillance-and-access-control,cctv-surveillance,biometric-attendance,access-control-systems,fire-alarm-detection',
+  'data-center-and-power': 'data-center-and-power,ups-systems,data-center-infrastructure,cloud-managed-services',
+  'amc-and-support': 'amc-and-support,annual-maintenance-contracts,computer-and-laptop-repair,facility-management,manpower-supply',
+};
+---
+<div class="form-shell">
+  <form
+    id={formId}
+    method="post"
+    action={endpoint || '#'}
+    data-validate-form
+    data-topic-map
+    data-form-endpoint={endpoint}
+    novalidate
+  >
+    <input type="hidden" name="form_name" value={compact ? 'Contact Enquiry' : 'Request a Quote'} />
+    <div class="form-hp" aria-hidden="true">
+      <label for={`${p}-hp`}>Leave this field blank</label>
+      <input id={`${p}-hp`} name="company_website_url" type="text" tabindex="-1" autocomplete="off" />
+    </div>
+
+    <div class="form-status" data-form-status role="alert" aria-live="assertive" hidden></div>
+
+    <div class="form-grid form-grid-2">
+      <div class="field">
+        <label for={`${p}-name`}>Full name</label>
+        <input
+          id={`${p}-name`}
+          name="name"
+          type="text"
+          autocomplete="name"
+          required
+          aria-required="true"
+          aria-describedby={`${p}-name-error`}
+          data-error-msg="Enter your full name."
+        />
+        <span id={`${p}-name-error`} class="field-error" role="alert" hidden></span>
+      </div>
+
+      <div class="field">
+        <label for={`${p}-org`}>Organisation name</label>
+        <input
+          id={`${p}-org`}
+          name="organisation"
+          type="text"
+          autocomplete="organization"
+          required
+          aria-required="true"
+          aria-describedby={`${p}-org-error`}
+          data-error-msg="Enter your company, department or institution name."
+        />
+        <span id={`${p}-org-error`} class="field-error" role="alert" hidden></span>
+      </div>
+
+      {!compact && (
+        <div class="field">
+          <label for={`${p}-role`}>Role or designation (optional)</label>
+          <input
+            id={`${p}-role`}
+            name="role"
+            type="text"
+            autocomplete="organization-title"
+          />
+        </div>
+      )}
+
+      <div class="field">
+        <label for={`${p}-email`}>Work email address</label>
+        <input
+          id={`${p}-email`}
+          name="email"
+          type="email"
+          autocomplete="email"
+          required
+          aria-required="true"
+          aria-describedby={`${p}-email-error`}
+          data-error-msg="Enter a valid work email address."
+        />
+        <span id={`${p}-email-error`} class="field-error" role="alert" hidden></span>
+      </div>
+
+      <div class="field">
+        <label for={`${p}-phone`}>Telephone number</label>
+        <input
+          id={`${p}-phone`}
+          name="phone"
+          type="tel"
+          autocomplete="tel"
+          required
+          aria-required="true"
+          aria-describedby={`${p}-phone-error`}
+          data-error-msg="Enter a contact phone number."
+        />
+        <span id={`${p}-phone-error`} class="field-error" role="alert" hidden></span>
+      </div>
+
+      {!compact && (
+        <div class="field">
+          <label for={`${p}-sector`}>Sector</label>
+          <select
+            id={`${p}-sector`}
+            name="sector"
+            required
+            aria-required="true"
+            aria-describedby={`${p}-sector-error`}
+            data-error-msg="Select the sector that best matches your organisation."
+          >
+            <option value="">Select a sector</option>
+            {sectors.map((sec) => (
+              <option value={sec.slug}>{sec.name}</option>
+            ))}
+            <option value="other">Other commercial or institutional body</option>
+          </select>
+          <span id={`${p}-sector-error`} class="field-error" role="alert" hidden></span>
+        </div>
+      )}
+
+      {!compact && (
+        <div class="field">
+          <label for={`${p}-city`}>City or site location</label>
+          <input
+            id={`${p}-city`}
+            name="city"
+            type="text"
+            autocomplete="address-level2"
+            required
+            aria-required="true"
+            aria-describedby={`${p}-city-error`}
+            data-error-msg="Enter the city or district where equipment or service is required."
+          />
+          <span id={`${p}-city-error`} class="field-error" role="alert" hidden></span>
+        </div>
+      )}
+
+      {!compact && (
+        <div class="field field-full">
+          <fieldset>
+            <legend>Solution areas of interest (optional)</legend>
+            <div class="check-grid">
+              {servicesData.pillars.map((pillar) => (
+                <label class="check-option" for={`${p}-area-${pillar.slug}`}>
+                  <input
+                    id={`${p}-area-${pillar.slug}`}
+                    type="checkbox"
+                    name="areas_of_interest"
+                    value={pillar.name}
+                    data-topic-slugs={topicMapByPillar[pillar.slug] || pillar.slug}
+                  />
+                  <span>{pillar.name}</span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+        </div>
+      )}
+
+      {!compact && (
+        <div class="field field-full">
+          <label for={`${p}-scale`}>Approximate scale (optional)</label>
+          <input
+            id={`${p}-scale`}
+            name="approximate_scale"
+            type="text"
+            placeholder="Example: 40 desktops across two floors, or two UPS units at one plant"
+          />
+        </div>
+      )}
+
+      <div class="field field-full">
+        <label for={`${p}-message`}>Project or enquiry details</label>
+        <textarea
+          id={`${p}-message`}
+          name="message"
+          required
+          aria-required="true"
+          aria-describedby={`${p}-message-error`}
+          data-error-msg="Describe the equipment, installation or support requirement."
+        ></textarea>
+        <span id={`${p}-message-error`} class="field-error" role="alert" hidden></span>
+      </div>
+
+      <div class="field field-full">
+        <label class="check-option" for={`${p}-consent`}>
+          <input
+            id={`${p}-consent`}
+            name="consent"
+            type="checkbox"
+            required
+            aria-required="true"
+            aria-describedby={`${p}-consent-error`}
+            data-error-msg="Confirm consent so our team may respond to your enquiry."
+          />
+          <span>
+            I authorise Varun Shree Infotech Pvt. Ltd. to use these details to respond to my enquiry as described in the <a href="/privacy-policy/">Privacy Policy</a>.
+          </span>
+        </label>
+        <span id={`${p}-consent-error`} class="field-error" role="alert" hidden></span>
+      </div>
+
+      <div class="field field-full">
+        <div class="btn-row">
+          <button type="submit" class="btn btn-primary">
+            {compact ? 'Send enquiry' : 'Submit quotation request'}
+          </button>
+        </div>
+        <p class="field-help">
+          Direct telephone fallback: <a href={`tel:${site.phones[0].href}`}>{site.phones[0].display}</a> or{' '}
+          <a href={`tel:${site.phones[1].href}`}>{site.phones[1].display}</a>.{' '}
+          <EmailSlot />
+        </p>
+      </div>
+    </div>
+  </form>
+</div>

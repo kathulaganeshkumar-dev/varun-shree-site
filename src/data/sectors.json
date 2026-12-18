@@ -1,0 +1,215 @@
+[
+  {
+    "slug": "government",
+    "name": "Government and Public Sector",
+    "shortName": "Government and Public Sector",
+    "photoId": "about-team",
+    "thumbPhotoId": "students-thumb",
+    "homePhotoId": "about-team",
+    "summary": "Technology supply, campus networking, audio-visual classrooms and annual maintenance contracts for public bodies, universities and schools.",
+    "subSectors": [
+      "State Government Departments",
+      "Central Government Departments",
+      "Public Sector Undertakings (PSUs)",
+      "Educational Institutions",
+      "Smart City Projects"
+    ],
+    "needsOverview": [
+      "State and central government offices, public sector undertakings and higher education institutions operate under strict procurement clarity, multi-building campus layouts and long asset replacement cycles. Hardware must arrive ready for administrative workloads, laboratory instruction or departmental public service delivery, backed by traceable documentation and structured maintenance.",
+      "Universities, agricultural colleges and schools rely on dependable desktop labs, campus-wide structured LAN and Wi-Fi access points, interactive flat panels in lecture halls, public address systems across academic blocks and continuous UPS backup so power interruptions do not disrupt examinations or record-keeping.",
+      "Public sector administrative buildings also depend on high-volume multifunction copiers, network printers, biometric attendance terminals and CCTV surveillance at public entrances. Consolidating endpoint supply, network cabling and annual maintenance under one technical team simplifies vendor coordination across multi-department premises in Hyderabad, Telangana and Andhra Pradesh."
+    ],
+    "relevantSolutions": [
+      {
+        "title": "IT Infrastructure Solutions",
+        "url": "/solutions/it-infrastructure/",
+        "reason": "Desktops, laptops, servers, printers and high-volume office copiers for administrative offices and teaching labs."
+      },
+      {
+        "title": "Enterprise AV and Collaboration Solutions",
+        "url": "/solutions/enterprise-av-and-collaboration/",
+        "reason": "Interactive flat panels for classrooms, auditorium audio and campus public address systems."
+      },
+      {
+        "title": "Surveillance and Access Control Solutions",
+        "url": "/solutions/surveillance-and-access-control/",
+        "reason": "CCTV perimeter coverage, biometric staff attendance and fire alarm detection for public buildings."
+      },
+      {
+        "title": "Annual Maintenance Contracts",
+        "url": "/solutions/annual-maintenance-contracts/",
+        "reason": "Structured preventative and corrective AMC coverage across desktops, LANs, copiers, printers and UPS assets."
+      }
+    ],
+    "clientSlugs": [
+      "esic",
+      "krishna-university",
+      "ap-state-police-housing-corporation",
+      "apsche",
+      "hmwssb",
+      "osmania-university",
+      "college-of-agriculture",
+      "iirm",
+      "krishi-vigyan-kendra",
+      "sri-balasai-degree-college",
+      "cambridge-high-school",
+      "educational-institution-seal"
+    ],
+    "ctaLabel": "Request a quote for public sector deployment",
+    "ctaUrl": "/request-a-quote/?topic=government"
+  },
+  {
+    "slug": "corporate-and-healthcare",
+    "name": "Corporate, IT and Healthcare",
+    "shortName": "Corporate, IT and Healthcare",
+    "photoId": "corporate-office",
+    "thumbPhotoId": "desk-laptop-thumb",
+    "homePhotoId": "corporate-office",
+    "summary": "High-availability workstations, structured networks, servers, access control and maintenance support for offices, managed workspaces, IT teams and hospitals.",
+    "subSectors": [
+      "Corporate Offices",
+      "Industrial Parks and SEZs",
+      "Hospitals and Healthcare Facilities",
+      "IT and Software Companies",
+      "Commercial Buildings"
+    ],
+    "needsOverview": [
+      "Corporate offices, coworking centres, IT software companies and multispeciality hospitals require continuous availability across user workstations, conference rooms, structured cabling and server rooms. When an internal network segment, firewall appliance or departmental printer goes offline, clinical teams and project squads lose operational momentum immediately.",
+      "Hospitals and clinical research organisations carry additional operational sensitivity: patient registration counters, diagnostic equipment interfaces, pharmacy printers and protected record rooms demand clean power via single-phase or three-phase UPS units, reliable LAN cabling, and strict physical access control around laboratories and storage vaults.",
+      "Multi-floor commercial buildings and business centres also benefit from integrated meeting room AV, video conferencing systems, biometric entry gates, CCTV monitoring and responsive onsite engineering or annual maintenance contracts that cover computers, switches, printers and power protection together."
+    ],
+    "relevantSolutions": [
+      {
+        "title": "Networking and Security Solutions",
+        "url": "/solutions/networking-and-security/",
+        "reason": "CAT6 structured cabling, enterprise Wi-Fi, firewall configuration and proactive monitoring under contract."
+      },
+      {
+        "title": "Servers and Storage Solutions",
+        "url": "/solutions/servers-and-storage/",
+        "reason": "Storage consolidation, virtualisation, thin clients, VPN connectivity and server administration."
+      },
+      {
+        "title": "Access Control Systems",
+        "url": "/solutions/access-control-systems/",
+        "reason": "Role-based door permissions, zone lock-down and video monitoring for sensitive floors and labs."
+      },
+      {
+        "title": "AMC and Support Services",
+        "url": "/solutions/amc-and-support/",
+        "reason": "Dedicated maintenance contracts, onsite hardware support and technical manpower supply."
+      }
+    ],
+    "clientSlugs": [
+      "nims-multispeciality-hospital",
+      "mazi-zen-clinical-research",
+      "the-work-spaces",
+      "isprout",
+      "future-trends",
+      "spca",
+      "digiflex"
+    ],
+    "ctaLabel": "Request a quote for corporate or healthcare sites",
+    "ctaUrl": "/request-a-quote/?topic=corporate-and-healthcare"
+  },
+  {
+    "slug": "manufacturing-and-industrial",
+    "name": "Manufacturing and Industrial",
+    "shortName": "Manufacturing and Industrial",
+    "photoId": "factory-managers",
+    "thumbPhotoId": "factory-robot-thumb",
+    "homePhotoId": "factory-managers",
+    "summary": "Industrial power continuity, surveillance, shift attendance systems, structured networking and facility management for plants, pharma units and warehouses.",
+    "subSectors": [
+      "Manufacturing Industries",
+      "Assembly Units",
+      "Bottling Plants",
+      "Pharmaceutical Industries",
+      "Warehouses and Logistics Centers"
+    ],
+    "needsOverview": [
+      "Manufacturing plants, assembly lines, bottling facilities, pharmaceutical production units and large warehouses operate across dusty shop floors, wide campus perimeters and multi-shift schedules. Equipment on site must tolerate continuous daily duty while remaining linked to central administrative and inventory offices.",
+      "Unstable grid power or voltage transients pose direct risks to industrial automation terminals, server cabinets, weighbridge computers and quality-control workstations. Heavy-duty three-phase UPS installations up to 1000 kVA, proper server rack enclosures and power distribution units keep critical control rooms and production logging active.",
+      "Shift-based workforces require reliable biometric time and attendance terminals at factory gates, perimeter IP CCTV cameras covering loading bays and raw-material yards, public address paging across noisy shop floors, fire alarm detection systems and commercial facility management covering both engineering and non-engineering tasks."
+    ],
+    "relevantSolutions": [
+      {
+        "title": "UPS Systems Supply and Service",
+        "url": "/solutions/ups-systems/",
+        "reason": "Single-phase and three-phase UPS systems from 1 kVA to 1000 kVA with chip-level servicing."
+      },
+      {
+        "title": "CCTV Surveillance Systems",
+        "url": "/solutions/cctv-surveillance/",
+        "reason": "HD and IP camera coverage with NVR/DVR recording for production bays, gates and yards."
+      },
+      {
+        "title": "Biometric Attendance Systems",
+        "url": "/solutions/biometric-attendance/",
+        "reason": "Shift attendance logging via biometric scanners, key cards or facial recognition."
+      },
+      {
+        "title": "Facility Management Services",
+        "url": "/solutions/facility-management/",
+        "reason": "Engineering and non-engineering site maintenance, minor repairs and vendor coordination."
+      }
+    ],
+    "clientSlugs": ["kyb"],
+    "ctaLabel": "Request a quote for industrial sites",
+    "ctaUrl": "/request-a-quote/?topic=manufacturing-and-industrial"
+  },
+  {
+    "slug": "infrastructure-and-hospitality",
+    "name": "Infrastructure, Logistics and Hospitality",
+    "shortName": "Infrastructure, Logistics and Hospitality",
+    "photoId": "site-engineers",
+    "thumbPhotoId": "iso-devices-thumb",
+    "homePhotoId": "site-engineers",
+    "summary": "Distributed WAN networking, security, public address audio, multi-site support and manpower placement for engineering firms, logistics hubs and hospitality venues.",
+    "subSectors": [
+      "Transport and Logistics Companies",
+      "Construction and Infrastructure Companies",
+      "Hotels and Hospitality Industry",
+      "Clubs and Recreational Centers",
+      "Resorts and Convention Centers",
+      "Catering and Event Management Companies"
+    ],
+    "needsOverview": [
+      "Infrastructure engineering contractors, transport operators and hospitality venues share one defining operational challenge: distributed sites. Construction project offices, transport dispatch yards, convention centres and multi-property resorts need reliable laptops, workstations, printers and secure WAN links back to headquarters.",
+      "Hospitality venues, clubs, resorts and convention halls also rely heavily on crisp public address and professional audio systems for guest announcements and large events, backed by interactive displays in conference suites, discrete CCTV coverage across lobbies and parking areas, and continuous UPS backup for front-desk billing systems.",
+      "When projects scale rapidly or span multiple cities across Telangana and Andhra Pradesh, dynamic multi-site service plans for UPS, printers and endpoint hardware, paired with technical manpower supply and site facility coordination, prevent remote offices from facing prolonged downtime."
+    ],
+    "relevantSolutions": [
+      {
+        "title": "Wireless and WAN Networking",
+        "url": "/solutions/wireless-and-wan-networking/",
+        "reason": "Wide area network links connecting remote project sites, branches and dispatch offices to headquarters."
+      },
+      {
+        "title": "Public Address Systems",
+        "url": "/solutions/public-address-systems/",
+        "reason": "Clear announcement paging and professional audio systems for convention centres, hotels and resorts."
+      },
+      {
+        "title": "Enterprise Fire Alarm Detection",
+        "url": "/solutions/fire-alarm-detection/",
+        "reason": "Early fire detection and voice announcement systems protecting staff, guests and commercial venues."
+      },
+      {
+        "title": "Manpower Supply",
+        "url": "/solutions/manpower-supply/",
+        "reason": "Screened technical and operational personnel matched to project and facility posts."
+      }
+    ],
+    "clientSlugs": [
+      "raghava-constructions",
+      "plr-projects",
+      "vrk-infrastructure",
+      "avl-construction-group",
+      "praneeth-group",
+      "vessella-group"
+    ],
+    "ctaLabel": "Request a quote for multi-site operations",
+    "ctaUrl": "/request-a-quote/?topic=infrastructure-and-hospitality"
+  }
+]

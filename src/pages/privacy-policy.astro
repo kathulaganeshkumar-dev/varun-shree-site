@@ -1,0 +1,55 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EmailSlot from '../components/EmailSlot.astro';
+import { getPageMeta, site } from '../lib/siteData';
+
+const meta = getPageMeta('/privacy-policy/');
+---
+<BaseLayout
+  title={meta.title}
+  description={meta.description}
+  currentUrl="/privacy-policy/"
+  indexable={true}
+>
+  <section class="band band-white" aria-labelledby="privacy-h1">
+    <div class="container">
+      <h1 id="privacy-h1">{meta.h1}</h1>
+      <p class="text-soft mt-sm">
+        Applies to {site.legalName}, {site.address.full}.
+      </p>
+
+      <h2 class="mt-lg">1. Information you provide through forms</h2>
+      <p class="mt-sm">
+        When you submit a quotation request, service request, AMC enquiry, general contact message or manpower registration on this website, we collect only the details you choose to enter, such as your name, organisation, role, telephone number, email address, site address, project requirements and optional CV files on candidate registrations.
+      </p>
+
+      <h2 class="mt-md">2. Purpose of processing</h2>
+      <p class="mt-sm">
+        Submitted details are used solely to review your technology or maintenance request, prepare proposals, coordinate service engineers, or screen manpower applicants against client openings. Information is handled in alignment with the principles of India's Digital Personal Data Protection Act, 2023, limiting collection and use to the explicit enquiry purpose you authorised.
+      </p>
+
+      <h2 class="mt-md">3. Analytics and cookies</h2>
+      <p class="mt-sm">
+        This website does not load third-party advertising networks, third-party analytics trackers or non-essential tracking cookies. Form entries are not stored in browser local storage.
+      </p>
+
+      <h2 class="mt-md">4. Form transmission and third-party processors</h2>
+      <p class="mt-sm">
+        Enquiry submissions are transmitted over encrypted HTTPS to the configured form processing service listed in our site configuration so our office team can receive and respond to your message. External map links open your chosen map application separately and are governed by that provider's terms.
+      </p>
+
+      <h2 class="mt-md">5. Retention, correction and withdrawal of consent</h2>
+      <p class="mt-sm">
+        You may contact {site.legalName} at any time to request correction or deletion of personal contact details or candidate CVs previously submitted through this website, subject to statutory record obligations.
+      </p>
+
+      <h2 class="mt-md">6. Contact for privacy enquiries</h2>
+      <p class="mt-sm">
+        Write to {site.legalName} at {site.address.full}, or call{' '}
+        <a href={`tel:${site.phones[0].href}`}>{site.phones[0].display}</a> or{' '}
+        <a href={`tel:${site.phones[1].href}`}>{site.phones[1].display}</a>.{' '}
+        <EmailSlot />
+      </p>
+    </div>
+  </section>
+</BaseLayout>

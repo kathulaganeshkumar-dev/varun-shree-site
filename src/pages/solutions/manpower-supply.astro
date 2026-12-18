@@ -1,0 +1,133 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ResponsivePhoto from '../../components/ResponsivePhoto.astro';
+import ManpowerForms from '../../components/ManpowerForms.astro';
+import TwoPathCta from '../../components/TwoPathCta.astro';
+import { faqs, getPageMeta, getServiceJsonLd, sectors, servicesData, site } from '../../lib/siteData';
+
+const item = servicesData.services.find((s) => s.slug === 'manpower-supply')!;
+const meta = getPageMeta('/solutions/manpower-supply/');
+const sectorBySlug = new Map(sectors.map((s) => [s.slug, s]));
+const serviceBySlug = new Map(servicesData.services.map((s) => [s.slug, s]));
+const matchedFaqs = faqs.filter((f) => f.serviceSlugs.includes('manpower-supply') || f.category === 'general').slice(0, 3);
+---
+<BaseLayout
+  title={meta.title}
+  description={meta.description}
+  currentUrl="/solutions/manpower-supply/"
+  indexable={true}
+  heroPhotoId={item.photoId}
+  heroSizes="(max-width: 899px) 92vw, 540px"
+  jsonLd={[getServiceJsonLd(item.name, meta.description, item.url)]}
+>
+  <section class="band band-white" aria-labelledby="manpower-h1">
+    <div class="container split-grid">
+      <div>
+        <h1 id="manpower-h1">{meta.h1}</h1>
+        <p class="mt-md">{item.shortSummary}</p>
+        <p>
+          Two paths serve employers seeking screened personnel and candidates registering for openings across {site.serviceArea}.
+        </p>
+        <div class="btn-row mt-md">
+          <a class="btn btn-primary" href="#manpower-intake-forms">Submit requirement or register</a>
+          <a class="btn btn-secondary" href="/solutions/amc-and-support/">AMC and Support overview</a>
+        </div>
+      </div>
+
+      <div>
+        <ResponsivePhoto
+          photoId={item.photoId}
+          ratio="4x3"
+          focal="top"
+          sizes="(max-width: 899px) 92vw, 540px"
+          maxClass="md"
+          isHero={true}
+        />
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-mist" aria-labelledby="manpower-provide-title">
+    <div class="container split-grid">
+      <div>
+        <h2 id="manpower-provide-title">How screening and placement operate</h2>
+        <ul class="list-spaced mt-md">
+          {item.whatWeProvide.map((point) => (
+            <li>{point}</li>
+          ))}
+        </ul>
+        <div class="mt-md">
+          {item.explainer.map((para) => (
+            <p>{para}</p>
+          ))}
+        </div>
+      </div>
+
+      <div class="info-block">
+        <h3>Where it is used</h3>
+        <ul>
+          {
+            item.sectorSlugs.map((secSlug) => {
+              const sec = sectorBySlug.get(secSlug);
+              if (!sec) return null;
+              return (
+                <li>
+                  <a href={`/sectors/${sec.slug}/`}>{sec.name}</a>
+                </li>
+              );
+            })
+          }
+        </ul>
+        <h3 class="mt-md">Related services</h3>
+        <ul>
+          {
+            item.relatedSlugs.map((relSlug) => {
+              const rel = serviceBySlug.get(relSlug);
+              if (!rel) return null;
+              return (
+                <li>
+                  <a href={rel.url}>{rel.name}</a>
+                </li>
+              );
+            })
+          }
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="manpower-intake-forms" class="band band-white" aria-labelledby="manpower-forms-title">
+    <div class="container">
+      <div class="section-intro">
+        <h2 id="manpower-forms-title">Employer requirements and candidate registration</h2>
+        <p>
+          Use the employer panel to request staffing support, or use the candidate panel to share your role preferences and CV.
+        </p>
+      </div>
+      <ManpowerForms />
+    </div>
+  </section>
+
+  <section class="band band-mist" aria-labelledby="manpower-faq-title">
+    <div class="container">
+      <h2 id="manpower-faq-title">Frequently asked questions</h2>
+      <div class="faq-list mt-md">
+        {
+          matchedFaqs.map((faqItem) => (
+            <details class="faq-item">
+              <summary>
+                <span>{faqItem.question}</span>
+                <span class="chevron" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                <p>{faqItem.answer}</p>
+              </div>
+            </details>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <TwoPathCta topicSlug="manpower-supply" />
+</BaseLayout>

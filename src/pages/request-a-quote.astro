@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ResponsivePhoto from '../components/ResponsivePhoto.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import { getPageMeta, site } from '../lib/siteData';
+
+const meta = getPageMeta('/request-a-quote/');
+---
+<BaseLayout
+  title={meta.title}
+  description={meta.description}
+  currentUrl="/request-a-quote/"
+  indexable={true}
+  heroPhotoId="cover-laptop"
+  heroSizes="(max-width: 899px) 92vw, 540px"
+>
+  <section class="band band-white" aria-labelledby="quote-h1">
+    <div class="container split-grid">
+      <div>
+        <h1 id="quote-h1">{meta.h1}</h1>
+        <p class="mt-md">
+          Request an itemised quotation for branded servers, desktops, laptops, tablet PCs, printers, copiers, structured cabling, Wi-Fi, interactive flat panels, CCTV, biometric access control or UPS systems across {site.serviceArea}.
+        </p>
+        <p class="text-soft">
+          If you navigated here from a specific solution page, matching pillar checkboxes or sector selections are pre-selected automatically below. Already running equipment that needs repair or maintenance? Switch to <a href="/service-request/">Service request and AMC enquiry</a>.
+        </p>
+      </div>
+
+      <div>
+        <ResponsivePhoto
+          photoId="cover-laptop"
+          ratio="4x3"
+          sizes="(max-width: 899px) 92vw, 540px"
+          maxClass="md"
+          isHero={true}
+        />
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-mist" aria-labelledby="quote-form-heading">
+    <div class="container">
+      <h2 id="quote-form-heading">Project and hardware quotation form</h2>
+      <div class="mt-md">
+        <QuoteForm compact={false} formId="quote-form" />
+      </div>
+    </div>
+  </section>
+</BaseLayout>

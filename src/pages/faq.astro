@@ -1,0 +1,59 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TwoPathCta from '../components/TwoPathCta.astro';
+import { faqs, getPageMeta } from '../lib/siteData';
+
+const meta = getPageMeta('/faq/');
+
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((item) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.answer,
+    },
+  })),
+};
+---
+<BaseLayout
+  title={meta.title}
+  description={meta.description}
+  currentUrl="/faq/"
+  indexable={true}
+  jsonLd={[faqJsonLd]}
+>
+  <section class="band band-white" aria-labelledby="faq-h1">
+    <div class="container">
+      <div class="section-intro">
+        <h1 id="faq-h1">{meta.h1}</h1>
+        <p>
+          Practical answers covering annual maintenance contracts, hardware brands, UPS capacities, networking standards, security systems and enquiry procedures.
+        </p>
+      </div>
+
+      <div class="faq-list">
+        {
+          faqs.map((item, idx) => (
+            <details class="faq-item" open={idx === 0}>
+              <summary>
+                <span>{item.question}</span>
+                <span class="chevron" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                <p>{item.answer}</p>
+              </div>
+            </details>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <TwoPathCta
+    heading="Need advice specific to your site?"
+    lead="Send us your equipment inventory or infrastructure specifications, or speak directly with our Hyderabad engineering desk."
+  />
+</BaseLayout>

@@ -1,0 +1,97 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getPageMeta, pages, servicesData } from '../lib/siteData';
+
+const meta = getPageMeta('/sitemap/');
+const indexablePages = pages.filter((p) => p.indexable === true);
+const pageByUrl = new Map(indexablePages.map((p) => [p.url, p]));
+
+const companyPages = ['/','/about/','/clients/','/faq/'].map((u) => pageByUrl.get(u)).filter(Boolean);
+const sectorPages = indexablePages.filter((p) => p.section === 'sectors').sort((a, b) => a.order - b.order);
+const supportPages = indexablePages.filter((p) => p.section === 'support').sort((a, b) => a.order - b.order);
+const legalPages = indexablePages.filter((p) => p.section === 'legal').sort((a, b) => a.order - b.order);
+---
+<BaseLayout
+  title={meta.title}
+  description={meta.description}
+  currentUrl="/sitemap/"
+  indexable={true}
+>
+  <section class="band band-white" aria-labelledby="sitemap-h1">
+    <div class="container">
+      <div class="section-intro">
+        <h1 id="sitemap-h1">{meta.h1}</h1>
+        <p>
+          Directory of all {indexablePages.length} public indexable pages on the Varun Shree Infotech Pvt. Ltd. website, generated directly from the site page inventory.
+        </p>
+      </div>
+
+      <div class="sitemap-columns">
+        <div class="sitemap-group">
+          <h2>Company</h2>
+          <ul>
+            {companyPages.map((p: any) => (
+              <li>
+                <a href={p.url}>{p.navTitle === 'Home' ? 'Home' : p.h1}</a>
+              </li>
+            ))}
+          </ul>
+
+          <h2 class="mt-lg">Sectors</h2>
+          <ul>
+            {sectorPages.map((p) => (
+              <li>
+                <a href={p.url}>{p.h1}</a>
+              </li>
+            ))}
+          </ul>
+
+          <h2 class="mt-lg">Support and contact</h2>
+          <ul>
+            {supportPages.map((p) => (
+              <li>
+                <a href={p.url}>{p.h1}</a>
+              </li>
+            ))}
+          </ul>
+
+          <h2 class="mt-lg">Legal</h2>
+          <ul>
+            {legalPages.map((p) => (
+              <li>
+                <a href={p.url}>{p.h1}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div class="sitemap-group">
+          <h2>Solutions and services</h2>
+          <ul>
+            <li>
+              <a href="/solutions/">Solutions Hub (All Six Pillars)</a>
+            </li>
+            {
+              servicesData.pillars.map((pillar) => (
+                <li>
+                  <a href={pillar.url}><strong>{pillar.name}</strong></a>
+                  <ul>
+                    {pillar.childSlugs.map((slug) => {
+                      const child = servicesData.services.find((s) => s.slug === slug);
+                      if (!child) return null;
+                      return (
+                        <li>
+                          <a href={child.url}>{child.name}</a>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

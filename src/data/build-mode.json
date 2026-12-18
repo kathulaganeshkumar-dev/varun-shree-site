@@ -1,0 +1,16 @@
+{
+  "preview": true,
+  "mode": "preview",
+  "buildYear": 2026,
+  "placeholdersFound": [
+    "email",
+    "siteUrl",
+    "canonicalHostRule",
+    "formEndpoint",
+    "businessHours",
+    "googleSiteVerification",
+    "bingSiteVerification",
+    "socialLinks.linkedin",
+    "socialLinks.x"
+  ]
+}
