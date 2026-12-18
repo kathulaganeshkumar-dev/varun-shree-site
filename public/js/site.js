@@ -258,42 +258,7 @@
     });
   });
 
-  /* 3. Count-up Verified Figures (runs once when visible unless reduced motion) */
-  const countEls = Array.from(document.querySelectorAll('[data-count-target]'));
-  if (countEls.length > 0 && !prefersReduced && 'IntersectionObserver' in window) {
-    const observer = new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (entry) {
-          if (!entry.isIntersecting) return;
-          const el = entry.target;
-          observer.unobserve(el);
-          const target = Number(el.getAttribute('data-count-target'));
-          const suffix = el.getAttribute('data-count-suffix') || '';
-          if (!Number.isFinite(target) || target <= 0) return;
-          const duration = 520;
-          const start = performance.now();
-          function step(now) {
-            const progress = Math.min(1, (now - start) / duration);
-            const eased = 1 - Math.pow(1 - progress, 3);
-            const val = Math.max(1, Math.round(target * eased));
-            el.textContent = String(val) + suffix;
-            if (progress < 1) {
-              requestAnimationFrame(step);
-            } else {
-              el.textContent = String(target) + suffix;
-            }
-          }
-          requestAnimationFrame(step);
-        });
-      },
-      { threshold: 0.35 }
-    );
-    countEls.forEach(function (el) {
-      observer.observe(el);
-    });
-  }
-
-  /* 6. Email Link Assembly (reduces simple HTML scraping) */
+  /* 3. Email Link Assembly (reduces simple HTML scraping) */
   document.querySelectorAll('[data-email-slot]').forEach(function (slot) {
     const user = slot.getAttribute('data-email-user');
     const domain = slot.getAttribute('data-email-domain');

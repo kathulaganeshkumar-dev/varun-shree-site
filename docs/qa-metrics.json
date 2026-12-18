@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T08:31:36.539Z",
+  "timestamp": "2026-12-18T08:37:59.891Z",
   "playwright": {
     "responsiveChecks": 77,
     "axeAudits": [
@@ -137,15 +137,15 @@
       "template": "home",
       "path": "/",
       "formFactor": "mobile",
-      "performance": 97,
+      "performance": 95,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 768,
+      "lcpMs": 766,
       "cls": 0,
-      "transferBytes": 379506
+      "transferBytes": 404802
     },
     {
       "template": "home",
@@ -157,9 +157,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 843,
+      "lcpMs": 859,
       "cls": 0,
-      "transferBytes": 440358
+      "transferBytes": 471202
     },
     {
       "template": "pillar",
@@ -171,23 +171,23 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1449,
+      "lcpMs": 1365,
       "cls": 0,
-      "transferBytes": 160178
+      "transferBytes": 159672
     },
     {
       "template": "pillar",
       "path": "/solutions/it-infrastructure/",
       "formFactor": "desktop",
-      "performance": 94,
+      "performance": 96,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1372,
+      "lcpMs": 1284,
       "cls": 0,
-      "transferBytes": 152026
+      "transferBytes": 151520
     },
     {
       "template": "service",
@@ -199,9 +199,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1296,
+      "lcpMs": 1226,
       "cls": 0,
-      "transferBytes": 144867
+      "transferBytes": 144361
     },
     {
       "template": "service",
@@ -213,9 +213,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1138,
+      "lcpMs": 1136,
       "cls": 0,
-      "transferBytes": 138203
+      "transferBytes": 137697
     },
     {
       "template": "sector",
@@ -227,41 +227,13 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1516,
+      "lcpMs": 1514,
       "cls": 0,
-      "transferBytes": 229612
+      "transferBytes": 229105
     },
     {
       "template": "sector",
       "path": "/sectors/government/",
-      "formFactor": "desktop",
-      "performance": 96,
-      "accessibility": 100,
-      "bestPractices": 100,
-      "seoPreviewScore": 69,
-      "seoTechnical100": true,
-      "previewNoindexActive": true,
-      "lcpMs": 1364,
-      "cls": 0,
-      "transferBytes": 325040
-    },
-    {
-      "template": "clients",
-      "path": "/clients/",
-      "formFactor": "mobile",
-      "performance": 100,
-      "accessibility": 100,
-      "bestPractices": 100,
-      "seoPreviewScore": 69,
-      "seoTechnical100": true,
-      "previewNoindexActive": true,
-      "lcpMs": 1141,
-      "cls": 0,
-      "transferBytes": 389870
-    },
-    {
-      "template": "clients",
-      "path": "/clients/",
       "formFactor": "desktop",
       "performance": 95,
       "accessibility": 100,
@@ -269,9 +241,37 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1157,
-      "cls": 0.0029,
-      "transferBytes": 386102
+      "lcpMs": 1365,
+      "cls": 0,
+      "transferBytes": 324533
+    },
+    {
+      "template": "clients",
+      "path": "/clients/",
+      "formFactor": "mobile",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seoPreviewScore": 69,
+      "seoTechnical100": true,
+      "previewNoindexActive": true,
+      "lcpMs": 1143,
+      "cls": 0,
+      "transferBytes": 389363
+    },
+    {
+      "template": "clients",
+      "path": "/clients/",
+      "formFactor": "desktop",
+      "performance": 98,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seoPreviewScore": 69,
+      "seoTechnical100": true,
+      "previewNoindexActive": true,
+      "lcpMs": 1068,
+      "cls": 0.0022,
+      "transferBytes": 385595
     },
     {
       "template": "contact",
@@ -283,23 +283,23 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 764,
+      "lcpMs": 760,
       "cls": 0,
-      "transferBytes": 176109
+      "transferBytes": 175602
     },
     {
       "template": "contact",
       "path": "/contact/",
       "formFactor": "desktop",
-      "performance": 90,
+      "performance": 93,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1510,
+      "lcpMs": 1432,
       "cls": 0,
-      "transferBytes": 158715
+      "transferBytes": 158208
     },
     {
       "template": "quote",
@@ -311,23 +311,23 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1438,
+      "lcpMs": 1444,
       "cls": 0,
-      "transferBytes": 163634
+      "transferBytes": 163128
     },
     {
       "template": "quote",
       "path": "/request-a-quote/",
       "formFactor": "desktop",
-      "performance": 92,
+      "performance": 93,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1435,
+      "lcpMs": 1433,
       "cls": 0,
-      "transferBytes": 157588
+      "transferBytes": 157082
     }
   ],
   "issues": []

@@ -9,7 +9,6 @@ import {
   getLocalBusinessJsonLd,
   getOrganizationJsonLd,
   getPageMeta,
-  getYearsInOperation,
   sectors,
   servicesData,
   site,
@@ -17,7 +16,6 @@ import {
 } from '../lib/siteData';
 
 const meta = getPageMeta('/');
-const yearsInOperation = getYearsInOperation();
 const serviceBySlug = new Map(servicesData.services.map((s) => [s.slug, s]));
 const confirmedTestimonials = testimonials.items.filter((item: any) => item.permissionConfirmed === true);
 const confirmedCaseStudies = caseStudies.items.filter((item: any) => item.permissionConfirmed === true);
@@ -156,37 +154,7 @@ const engagementSteps = [
     )
   }
 
-  {/* 3. Verified Figures Band */}
-  <section class="band band-tight band-white" aria-label="Verified operational figures">
-    <div class="container">
-      <div class="figures-grid">
-        <div class="figure-item">
-          <span class="figure-value" data-count-target={yearsInOperation} data-count-suffix="+">
-            {yearsInOperation}+
-          </span>
-          <span class="figure-label">Years in operation since {site.foundedYear}</span>
-        </div>
-        <div class="figure-item">
-          <span class="figure-value" data-count-target="6">6</span>
-          <span class="figure-label">Technology solution areas</span>
-        </div>
-        <div class="figure-item">
-          <span class="figure-value" data-count-target={clients.length}>{clients.length}</span>
-          <span class="figure-label">Client organisations shown</span>
-        </div>
-        <div class="figure-item">
-          <span class="figure-value">1 kVA to 1000 kVA</span>
-          <span class="figure-label">Single and three-phase UPS range</span>
-        </div>
-        <div class="figure-item">
-          <span class="figure-value" data-count-target="4">4</span>
-          <span class="figure-label">Major sector groups served</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  {/* 4. Solutions Editorial List (no uniform rounded cards) */}
+  {/* 3. Solutions Editorial List (no uniform rounded cards) */}
   <section class="band band-white" aria-labelledby="home-solutions-title">
     <div class="container">
       <div class="section-intro">
