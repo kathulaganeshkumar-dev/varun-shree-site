@@ -1823,7 +1823,13 @@ table.data-table th {
 
   .marquee-track {
     animation: none !important;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 1rem;
+    width: 100%;
+  }
+
+  .marquee-track .client-tile {
     width: auto;
   }
 
