@@ -272,9 +272,37 @@ async function runPlaywrightQa(origin) {
     }
     await mobCtx.close();
 
-    const deskCtx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+    const deskCtx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
     const deskPage = await deskCtx.newPage();
     await deskPage.goto(`${origin}/`, { waitUntil: 'networkidle' });
+
+    // Hover open, bridge traversal into panel, pillar highlight, screenshot, hover-leave close
+    const triggerBox = await deskPage.locator('[data-mega-trigger]').boundingBox();
+    if (!triggerBox) {
+      issues.push('Desktop mega-menu trigger bounding box missing');
+    } else {
+      await deskPage.mouse.move(triggerBox.x + triggerBox.width / 2, triggerBox.y + triggerBox.height / 2);
+      await deskPage.waitForTimeout(120);
+      const megaOpenedOnHover = await deskPage.isVisible('[data-mega-panel]');
+      const backdropVisible = await deskPage.isVisible('[data-mega-backdrop]');
+      await deskPage.locator('[data-mega-pillar="it-infrastructure"]').hover();
+      await deskPage.waitForTimeout(80);
+      const highlightedCount = await deskPage.locator('.mega-service-link.is-highlighted').count();
+      await deskPage.screenshot({ path: path.join(SCREENSHOT_DIR, 'desktop-mega-menu-1440x900.png'), fullPage: false });
+      report.screenshots.push('desktop-mega-menu-1440x900.png');
+      // Move pointer away to dimmed backdrop below panel
+      await deskPage.mouse.move(200, 760);
+      await deskPage.waitForTimeout(260);
+      const megaClosedOnLeave = !(await deskPage.isVisible('[data-mega-panel]'));
+      report.interactions.desktopMegaMenuHover =
+        megaOpenedOnHover && backdropVisible && highlightedCount === 3 && megaClosedOnLeave;
+      if (!report.interactions.desktopMegaMenuHover) {
+        issues.push(
+          `Desktop mega-menu hover check failed (open=${megaOpenedOnHover}, backdrop=${backdropVisible}, highlighted=${highlightedCount}, closed=${megaClosedOnLeave})`
+        );
+      }
+    }
+
     const secondLayerBtn = deskPage.locator('[data-stack-btn]').nth(1);
     await secondLayerBtn.click();
     const secondExpanded = await secondLayerBtn.getAttribute('aria-expanded');

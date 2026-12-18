@@ -26,7 +26,7 @@ const inSectors = currentUrl.startsWith('/sectors/');
 
     <nav class="desktop-nav" aria-label="Primary navigation">
       <ul class="nav-list">
-        <li>
+        <li class="nav-mega-item" data-mega-item>
           <button
             type="button"
             class="nav-trigger"
@@ -85,35 +85,94 @@ const inSectors = currentUrl.startsWith('/sectors/');
 
   <div id="solutions-mega-panel" class="mega-panel" data-mega-panel hidden>
     <div class="container">
-      <div class="mega-header">
-        <strong>Six Technology Solution Pillars</strong>
-        <a class="link-action" href="/solutions/">View all solutions overview</a>
-      </div>
-      <div class="mega-grid">
-        {
-          servicesData.pillars.map((pillar) => (
-            <div>
-              <a class="mega-pillar-title" href={pillar.url}>
-                {pillar.name}
-              </a>
-              <ul class="mega-sublist">
-                {pillar.childSlugs.map((slug) => {
+      <div class="mega-expo-grid" data-mega-grid>
+        <div class="mega-col mega-col-pillars">
+          <p class="mega-col-label">Technology pillars</p>
+          <ul class="mega-pillar-list">
+            {
+              servicesData.pillars.map((pillar) => (
+                <li>
+                  <a
+                    class="mega-pillar-link"
+                    href={pillar.url}
+                    data-mega-pillar={pillar.slug}
+                  >
+                    {pillar.name}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+
+        <div class="mega-col mega-col-services">
+          <p class="mega-col-label">Infrastructure, networks and AV</p>
+          <ul class="mega-service-list">
+            {
+              servicesData.pillars.slice(0, 3).map((pillar, groupIdx) =>
+                pillar.childSlugs.map((slug, itemIdx) => {
                   const child = serviceBySlug.get(slug);
                   if (!child) return null;
+                  const isGroupStart = groupIdx > 0 && itemIdx === 0;
                   return (
-                    <li>
-                      <a href={child.url}>{child.name}</a>
+                    <li class={isGroupStart ? 'mega-group-start' : undefined}>
+                      <a
+                        class="mega-service-link"
+                        href={child.url}
+                        data-parent-pillar={pillar.slug}
+                      >
+                        {child.name}
+                      </a>
                     </li>
                   );
-                })}
-              </ul>
-            </div>
-          ))
-        }
+                })
+              )
+            }
+          </ul>
+        </div>
+
+        <div class="mega-col mega-col-services">
+          <p class="mega-col-label">Surveillance, power and AMC</p>
+          <ul class="mega-service-list">
+            {
+              servicesData.pillars.slice(3, 6).map((pillar, groupIdx) =>
+                pillar.childSlugs.map((slug, itemIdx) => {
+                  const child = serviceBySlug.get(slug);
+                  if (!child) return null;
+                  const isGroupStart = groupIdx > 0 && itemIdx === 0;
+                  return (
+                    <li class={isGroupStart ? 'mega-group-start' : undefined}>
+                      <a
+                        class="mega-service-link"
+                        href={child.url}
+                        data-parent-pillar={pillar.slug}
+                      >
+                        {child.name}
+                      </a>
+                    </li>
+                  );
+                })
+              )
+            }
+          </ul>
+        </div>
+
+        <div class="mega-col mega-col-explore">
+          <p class="mega-col-label">Explore</p>
+          <ul class="mega-service-list">
+            <li><a class="mega-service-link" href="/solutions/">All solutions overview</a></li>
+            <li><a class="mega-service-link" href="/sectors/">Sectors we serve</a></li>
+            <li><a class="mega-service-link" href="/clients/">Our clients</a></li>
+            <li><a class="mega-service-link" href="/request-a-quote/">Request a quote</a></li>
+            <li><a class="mega-service-link" href="/service-request/">Service request</a></li>
+            <li><a class="mega-service-link" href="/contact/">Contact</a></li>
+          </ul>
+        </div>
       </div>
     </div>
   </div>
 </header>
+<div class="mega-backdrop" data-mega-backdrop aria-hidden="true" hidden></div>
 
 <div
   id="mobile-nav-drawer"

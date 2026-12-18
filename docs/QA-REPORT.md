@@ -28,14 +28,14 @@ Status: PASS (0 failures)
   - Unique 50 to 60 character `<title>` and unique 120 to 160 character meta description on all 43 pages
   - Single `<h1>` per page, sequential heading levels, `lang="en-IN"`, canonical link, Open Graph tags, Twitter tags, valid JSON-LD, explicit `width`, `height` and `alt` on every image
   - Zero occurrences of `TODO_CONFIRM`, `Varun Systems`, `varunsystems`, `Cloud First`, or `AWS` in `dist/`
-- **JavaScript weight**: `3,879` bytes gzipped (`public/js/site.js`, budget limit `60 KB`)
+- **JavaScript weight**: `4,552` bytes gzipped (`public/js/site.js`, budget limit `60 KB`)
 - **Production gate check (`npm run build`)**: verified that production build stops with exit code 1 and prints all 9 unresolved `TODO_CONFIRM` fields in `src/data/site.json`.
 
 ---
 
 ## 2. Browser, Responsive, Accessibility and Interaction Suite (`npm run qa:browser`)
 
-Status: PASS (0 issues across 77 viewport checks, 13 axe audits, 4 interactive checks, no-JS check, reduced-motion check, and 14 Lighthouse audits)
+Status: PASS (0 issues across 77 viewport checks, 13 axe audits, 5 interactive checks, no-JS check, reduced-motion check, and 14 Lighthouse audits)
 
 ### Responsive Viewport Matrix (`77` checks)
 
@@ -53,6 +53,7 @@ Tested routes: `/`, `/solutions/it-infrastructure/`, `/solutions/cctv-surveillan
 
 ### Interactive, No-JavaScript and Reduced-Motion Checks
 
+- Desktop `Solutions` mega-menu opens on pointer hover over the menu trigger, traverses into the full-width multi-column sheet with pillar highlighting and dimmed backdrop, and closes on pointer leave: **PASS**
 - Mobile navigation drawer opens on Menu click and closes on Escape key with focus restoration: **PASS**
 - Home hero layered technology stack switches active layer on click/hover/focus: **PASS**
 - Client logo marquee Pause/Resume toggle sets `aria-pressed`: **PASS**
@@ -66,20 +67,20 @@ Tested routes: `/`, `/solutions/it-infrastructure/`, `/solutions/cctv-surveillan
 
 | Template | Path | Form Factor | Performance | Accessibility | Best Practices | Technical SEO Audits | Preview Noindex Active | LCP (ms) | CLS | Transfer (bytes) |
 |---|---|---|---:|---:|---:|---|---|---:|---:|---:|
-| Home | `/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 765 | 0.0000 | 379,538 |
-| Home | `/` | Desktop | 96 | 100 | 100 | 100% pass | Yes (score 69) | 863 | 0.0000 | 440,390 |
-| Pillar | `/solutions/it-infrastructure/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,439 | 0.0000 | 159,804 |
-| Pillar | `/solutions/it-infrastructure/` | Desktop | 96 | 100 | 100 | 100% pass | Yes (score 69) | 1,366 | 0.0000 | 151,652 |
-| Service | `/solutions/cctv-surveillance/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,285 | 0.0000 | 144,494 |
-| Service | `/solutions/cctv-surveillance/` | Desktop | 97 | 100 | 100 | 100% pass | Yes (score 69) | 1,134 | 0.0000 | 137,830 |
-| Sector | `/sectors/government/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,514 | 0.0000 | 229,250 |
-| Sector | `/sectors/government/` | Desktop | 95 | 100 | 100 | 100% pass | Yes (score 69) | 1,367 | 0.0000 | 324,678 |
-| Clients | `/clients/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,140 | 0.0000 | 389,550 |
-| Clients | `/clients/` | Desktop | 98 | 100 | 100 | 100% pass | Yes (score 69) | 1,071 | 0.0012 | 385,782 |
-| Contact | `/contact/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 762 | 0.0000 | 175,747 |
-| Contact | `/contact/` | Desktop | 92 | 100 | 100 | 100% pass | Yes (score 69) | 1,509 | 0.0000 | 158,353 |
-| Request a Quote | `/request-a-quote/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,438 | 0.0000 | 163,278 |
-| Request a Quote | `/request-a-quote/` | Desktop | 93 | 100 | 100 | 100% pass | Yes (score 69) | 1,445 | 0.0000 | 157,232 |
+| Home | `/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 767 | 0.0000 | 380,867 |
+| Home | `/` | Desktop | 93 | 100 | 100 | 100% pass | Yes (score 69) | 896 | 0.0000 | 441,719 |
+| Pillar | `/solutions/it-infrastructure/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,440 | 0.0000 | 161,125 |
+| Pillar | `/solutions/it-infrastructure/` | Desktop | 96 | 100 | 100 | 100% pass | Yes (score 69) | 1,359 | 0.0000 | 152,973 |
+| Service | `/solutions/cctv-surveillance/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,289 | 0.0000 | 145,813 |
+| Service | `/solutions/cctv-surveillance/` | Desktop | 97 | 100 | 100 | 100% pass | Yes (score 69) | 1,161 | 0.0000 | 139,149 |
+| Sector | `/sectors/government/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,513 | 0.0000 | 230,558 |
+| Sector | `/sectors/government/` | Desktop | 96 | 100 | 100 | 100% pass | Yes (score 69) | 1,368 | 0.0000 | 325,986 |
+| Clients | `/clients/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,144 | 0.0000 | 390,857 |
+| Clients | `/clients/` | Desktop | 98 | 100 | 100 | 100% pass | Yes (score 69) | 1,073 | 0.0012 | 387,089 |
+| Contact | `/contact/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 762 | 0.0000 | 177,055 |
+| Contact | `/contact/` | Desktop | 93 | 100 | 100 | 100% pass | Yes (score 69) | 1,507 | 0.0000 | 159,661 |
+| Request a Quote | `/request-a-quote/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,440 | 0.0000 | 164,581 |
+| Request a Quote | `/request-a-quote/` | Desktop | 93 | 100 | 100 | 100% pass | Yes (score 69) | 1,435 | 0.0000 | 158,535 |
 
 Note on SEO score: Preview builds intentionally output `<meta name="robots" content="noindex, nofollow">` and `Disallow: /` in `robots.txt` per project specification Section 6 so incomplete placeholder data is never indexed. Lighthouse deducts 31 points specifically for the `is-crawlable` audit in preview mode; all other weighted SEO audits (`document-title`, `meta-description`, `canonical`, `link-text`, `crawlable-anchors`, `font-size`, `http-status-code`, structured data) scored 100% across all 14 runs.
 
