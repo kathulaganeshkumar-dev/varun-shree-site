@@ -303,11 +303,10 @@ async function runPlaywrightQa(origin) {
       }
     }
 
-    const secondLayerBtn = deskPage.locator('[data-stack-btn]').nth(1);
-    await secondLayerBtn.click();
-    const secondExpanded = await secondLayerBtn.getAttribute('aria-expanded');
-    report.interactions.heroStackInteractive = secondExpanded === 'true';
-    if (!report.interactions.heroStackInteractive) issues.push('Hero stack interactive layer switch failed');
+    const heroNarrativeVisible = await deskPage.isVisible('.hero-narrative');
+    const heroActionsVisible = await deskPage.locator('.hero-actions a').count();
+    report.interactions.heroContentReady = heroNarrativeVisible && heroActionsVisible === 2;
+    if (!report.interactions.heroContentReady) issues.push('Hero narrative or action buttons missing on desktop');
 
     const marqueeBtn = deskPage.locator('[data-marquee-toggle]');
     await marqueeBtn.click();
@@ -331,13 +330,14 @@ async function runPlaywrightQa(origin) {
     const noJsCtx = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 1280, height: 900 } });
     const noJsPage = await noJsCtx.newPage();
     await noJsPage.goto(`${origin}/`, { waitUntil: 'networkidle' });
-    const noJsLayerVisibleCount = await noJsPage.locator('.stack-layer-body').evaluateAll(
+    const noJsEditorialRows = await noJsPage.locator('.editorial-row').evaluateAll(
       (els) => els.filter((el) => getComputedStyle(el).display !== 'none').length
     );
+    const noJsNarrativeVisible = await noJsPage.isVisible('.hero-narrative');
     const noJsTitle = await noJsPage.locator('h1').textContent();
-    report.noJsCheck = { allSixStackLayersReadable: noJsLayerVisibleCount === 6, h1: noJsTitle };
-    if (noJsLayerVisibleCount !== 6) {
-      issues.push(`No-JS check expected 6 visible hero stack layers, got ${noJsLayerVisibleCount}`);
+    report.noJsCheck = { allSixSolutionPillarsReadable: noJsEditorialRows === 6, heroNarrativeVisible: noJsNarrativeVisible, h1: noJsTitle };
+    if (noJsEditorialRows !== 6 || !noJsNarrativeVisible) {
+      issues.push(`No-JS check expected 6 visible solution pillars and readable hero narrative (pillars=${noJsEditorialRows}, narrative=${noJsNarrativeVisible})`);
     }
     await noJsCtx.close();
 

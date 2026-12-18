@@ -903,249 +903,81 @@ a:hover {
   text-decoration: underline;
 }
 
-/* Home Hero and Interactive Layered Technology Stack */
+/* Home Hero */
 .hero-home {
-  padding-block: clamp(2.25rem, 4.5vw, 4.25rem);
+  padding-block: clamp(2.5rem, 5vw, 4.75rem);
   background-color: var(--white);
 }
 
-.hero-home-grid {
-  display: grid;
-  gap: clamp(2rem, 4vw, 3.25rem);
-  align-items: start;
+.hero-home-inner {
+  display: block;
 }
 
-@media (min-width: 1024px) {
-  .hero-home-grid {
-    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
-    min-height: min(76svh, 660px);
-    align-items: center;
-  }
+.hero-copy-col {
+  max-width: 100%;
+}
+
+.hero-copy-col h1 {
+  max-width: 22ch;
 }
 
 .hero-subtitle {
-  margin-top: 0.9rem;
-  font-size: clamp(1.08rem, 1rem + 0.45vw, 1.32rem);
+  margin-top: 0.95rem;
+  font-size: clamp(1.08rem, 1rem + 0.5vw, 1.38rem);
   font-weight: 500;
   color: var(--purple-700);
-  max-width: 54ch;
-}
-
-.hero-narrative {
-  margin-top: 1.35rem;
   max-width: 58ch;
 }
 
+.hero-narrative {
+  margin-top: 1.5rem;
+  max-width: 72ch;
+}
+
 .hero-narrative p {
-  font-size: 1rem;
+  font-size: clamp(1rem, 0.98rem + 0.15vw, 1.07rem);
   line-height: 1.65;
   color: var(--ink-soft);
   margin: 0;
 }
 
 .hero-narrative p + p {
-  margin-top: 0.85rem;
+  margin-top: 0.9rem;
 }
 
 .hero-pillars-summary {
   display: grid;
-  gap: 1rem 1.75rem;
-  margin: 1.4rem 0 0;
-  padding-top: 1.15rem;
+  gap: 1.25rem 2.25rem;
+  margin: 2rem 0 0;
+  padding-top: 1.5rem;
   border-top: 1px solid var(--border-hairline);
 }
 
-@media (min-width: 600px) {
+@media (min-width: 768px) {
   .hero-pillars-summary {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
 .hero-pillars-summary dt {
   font-family: var(--font-display);
-  font-size: 0.98rem;
+  font-size: 1.02rem;
   font-weight: 700;
   color: var(--ink);
 }
 
 .hero-pillars-summary dd {
-  margin: 0.25rem 0 0;
-  font-size: 0.91rem;
-  line-height: 1.5;
+  margin: 0.3rem 0 0;
+  font-size: 0.93rem;
+  line-height: 1.55;
   color: var(--ink-soft);
 }
 
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-top: 1.5rem;
-}
-
-/* Layered Technology Stack */
-.stack-showcase {
-  border: 1.5px solid var(--border-strong);
-  background-color: var(--mist-50);
-  padding: clamp(1.1rem, 2.5vw, 1.6rem);
-  border-radius: var(--radius-sm);
-}
-
-.stack-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 1rem;
-  margin-bottom: 1rem;
-  padding-bottom: 0.75rem;
-  border-bottom: 1px solid var(--border-hairline);
-}
-
-.stack-header-title {
-  font-family: var(--font-display);
-  font-size: 1.05rem;
-  font-weight: 700;
-  color: var(--purple-700);
-}
-
-.stack-header-note {
-  font-size: 0.85rem;
-  color: var(--ink-soft);
-}
-
-.stack-planes {
-  display: grid;
-  gap: 0.55rem;
-}
-
-.stack-layer {
-  border: 1.5px solid var(--border-hairline);
-  border-left: 5px solid var(--lilac-200);
-  background-color: var(--white);
-  border-radius: var(--radius-sm);
-  transition-property: transform, border-color, background-color, opacity, box-shadow;
-  transition-duration: 200ms;
-  transition-timing-function: ease-out;
-}
-
-.stack-layer-btn {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-  width: 100%;
-  min-height: 48px;
-  padding: 0.7rem 0.95rem;
-  background: transparent;
-  border: 0;
-  font-family: var(--font-display);
-  font-size: 1rem;
-  font-weight: 650;
-  color: var(--ink);
-  text-align: left;
-  cursor: pointer;
-}
-
-.stack-layer-bar {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.65rem;
-}
-
-.stack-layer-swatch {
-  width: 18px;
-  height: 6px;
-  border-radius: 2px;
-  background-color: var(--lilac-200);
-  flex-shrink: 0;
-  transition-property: background-color, width;
-  transition-duration: 180ms;
-  transition-timing-function: ease-out;
-}
-
-.stack-layer.is-active {
-  border-color: var(--purple-700);
-  border-left-color: var(--orange-500);
-  box-shadow: 0 10px 22px rgba(62, 20, 69, 0.12);
-}
-
-.stack-layer.is-active .stack-layer-swatch {
-  width: 26px;
-  background-color: var(--orange-500);
-}
-
-.stack-layer.is-active .stack-layer-btn {
-  color: var(--purple-700);
-}
-
-.stack-layer-body {
-  padding: 0 0.95rem 0.9rem 2.65rem;
-  font-size: 0.92rem;
-}
-
-.stack-layer-services {
-  list-style: disc;
-  margin: 0 0 0.6rem;
-  padding-left: 1.15rem;
-  color: var(--ink-soft);
-}
-
-.stack-layer-services li {
-  margin-bottom: 0.15rem;
-}
-
-.stack-layer-services a {
-  display: inline-block;
-  min-height: 28px;
-  padding-block: 0.25rem;
-  line-height: 1.35;
-}
-
-/* On desktop with JS active, transform layers into an elevated isometric stack + focused detail dock */
-@media (min-width: 900px) {
-  .js .stack-planes {
-    perspective: 900px;
-    gap: 0.4rem;
-  }
-
-  .js .stack-layer {
-    transform: rotateX(4deg) translateZ(0);
-  }
-
-  .js .stack-planes.has-active .stack-layer:not(.is-active) {
-    opacity: 0.72;
-  }
-
-  .js .stack-layer.is-active {
-    transform: translateY(-4px) translateX(-4px) scale(1.015);
-    opacity: 1;
-  }
-
-  .js .stack-layer:not(.is-active) .stack-layer-body {
-    display: none;
-  }
-}
-
-/* On mobile with JS active, expand only the active accordion layer; without JS, all remain readable */
-@media (max-width: 899px) {
-  .js .stack-layer:not(.is-active) .stack-layer-body {
-    display: none;
-  }
-}
-
-/* Entrance settling for hero stack once on load */
-@keyframes stackSettle {
-  from {
-    opacity: 0.85;
-    transform: translateY(10px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.js .stack-showcase.is-animating .stack-layer {
-  animation: stackSettle 380ms ease-out both;
+  gap: 0.85rem;
+  margin-top: 1.85rem;
 }
 
 /* Client Marquee Band */

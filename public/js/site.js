@@ -258,53 +258,7 @@
     });
   });
 
-  /* 3. Home Hero Layered Technology Stack */
-  const stackRoot = document.querySelector('[data-tech-stack]');
-  if (stackRoot) {
-    const planesWrap = stackRoot.querySelector('.stack-planes');
-    const layers = Array.from(stackRoot.querySelectorAll('[data-stack-layer]'));
-
-    function activateLayer(targetLayer) {
-      if (planesWrap) planesWrap.classList.add('has-active');
-      layers.forEach(function (layer) {
-        const isMatch = layer === targetLayer;
-        layer.classList.toggle('is-active', isMatch);
-        const btn = layer.querySelector('[data-stack-btn]');
-        if (btn) btn.setAttribute('aria-expanded', String(isMatch));
-      });
-    }
-
-    layers.forEach(function (layer) {
-      const btn = layer.querySelector('[data-stack-btn]');
-      if (!btn) return;
-      btn.addEventListener('click', function () {
-        activateLayer(layer);
-      });
-      layer.addEventListener('mouseenter', function () {
-        if (window.matchMedia('(min-width: 900px)').matches) {
-          activateLayer(layer);
-        }
-      });
-      btn.addEventListener('focus', function () {
-        if (window.matchMedia('(min-width: 900px)').matches) {
-          activateLayer(layer);
-        }
-      });
-    });
-
-    if (layers.length > 0) {
-      activateLayer(layers[0]);
-    }
-
-    if (!prefersReduced) {
-      stackRoot.classList.add('is-animating');
-      window.setTimeout(function () {
-        stackRoot.classList.remove('is-animating');
-      }, 650);
-    }
-  }
-
-  /* 4. Client Logo Marquee Pause Toggle */
+  /* 3. Client Logo Marquee Pause Toggle */
   const marqueeToggle = document.querySelector('[data-marquee-toggle]');
   const marqueeViewport = document.querySelector('[data-marquee-viewport]');
   if (marqueeToggle && marqueeViewport) {

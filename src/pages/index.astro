@@ -61,9 +61,9 @@ const engagementSteps = [
   indexable={true}
   jsonLd={[getOrganizationJsonLd(), getLocalBusinessJsonLd()]}
 >
-  {/* 1. Hero with Two Visitor Paths and Layered Technology Stack */}
+  {/* 1. Hero with Executive Narrative and Action Paths */}
   <section class="hero-home" aria-labelledby="home-hero-title">
-    <div class="container hero-home-grid">
+    <div class="container hero-home-inner">
       <div class="hero-copy-col">
         <h1 id="home-hero-title">{site.pillarTagline}</h1>
         <p class="hero-subtitle">{site.tagline}</p>
@@ -81,83 +81,26 @@ const engagementSteps = [
             systems to managing existing desktops, copiers and LANs under contract, you work with
             one accountable technical team.
           </p>
-
-          <dl class="hero-pillars-summary">
-            <div>
-              <dt>Supply and Deployment</dt>
-              <dd>Branded compute hardware, CAT6 cabling, Wi-Fi access points, CCTV and campus audio-visual systems.</dd>
-            </div>
-            <div>
-              <dt>Maintenance and AMC</dt>
-              <dd>Chip-level equipment repair, proactive contract monitoring, facility oversight and IT staffing.</dd>
-            </div>
-          </dl>
-
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="/request-a-quote/">Request a quote</a>
-            <a class="btn btn-secondary" href="/service-request/">Service request and AMC</a>
-          </div>
         </div>
-      </div>
 
-      <div class="stack-showcase" data-tech-stack>
-        <div class="stack-header">
+        <dl class="hero-pillars-summary">
           <div>
-            <div class="stack-header-title">{site.pillarSubline}</div>
-            <div class="stack-header-note">Select a technology layer to inspect included services</div>
+            <dt>Supply and Deployment</dt>
+            <dd>Branded servers, desktops, laptops, workstations, printers, copiers and licensed operating software.</dd>
           </div>
-          <svg
-            width="44"
-            height="36"
-            viewBox="0 0 44 36"
-            aria-hidden="true"
-            focusable="false"
-          >
-            <polygon points="22,2 42,10 22,18 2,10" fill="#F27B30" />
-            <polygon points="22,12 42,20 22,28 2,20" fill="#864388" />
-            <polygon points="22,21 42,29 22,36 2,29" fill="#612268" />
-          </svg>
-        </div>
+          <div>
+            <dt>Networks, AV and Surveillance</dt>
+            <dd>Structured CAT5e and CAT6 cabling, Wi-Fi, firewalls, interactive panels, CCTV and access control.</dd>
+          </div>
+          <div>
+            <dt>Power Backup and AMC</dt>
+            <dd>Single-phase and three-phase UPS support, multi-site annual maintenance contracts and onsite staffing.</dd>
+          </div>
+        </dl>
 
-        <div class="stack-planes">
-          {
-            servicesData.pillars.map((pillar, idx) => {
-              const panelId = `stack-layer-body-${pillar.slug}`;
-              const topChildren = pillar.childSlugs
-                .slice(0, 3)
-                .map((slug) => serviceBySlug.get(slug))
-                .filter(Boolean);
-              return (
-                <div class:list={['stack-layer', idx === 0 ? 'is-active' : '']} data-stack-layer>
-                  <button
-                    type="button"
-                    class="stack-layer-btn"
-                    data-stack-btn
-                    aria-expanded={idx === 0 ? 'true' : 'false'}
-                    aria-controls={panelId}
-                  >
-                    <span class="stack-layer-bar">
-                      <span class="stack-layer-swatch" aria-hidden="true"></span>
-                      <span>{pillar.name}</span>
-                    </span>
-                    <span class="chevron" aria-hidden="true"></span>
-                  </button>
-                  <div id={panelId} class="stack-layer-body">
-                    <ul class="stack-layer-services">
-                      {topChildren.map((child: any) => (
-                        <li>
-                          <a href={child.url}>{child.name}</a>
-                        </li>
-                      ))}
-                    </ul>
-                    <a class="link-action" href={pillar.url}>
-                      Explore {pillar.name}
-                    </a>
-                  </div>
-                </div>
-              );
-            })
-          }
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="/request-a-quote/">Request a quote</a>
+          <a class="btn btn-secondary" href="/service-request/">Service request and AMC</a>
         </div>
       </div>
     </div>
