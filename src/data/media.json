@@ -461,6 +461,989 @@
       "files": {
         "385": "/images/photos/iso-devices-thumb-385.webp"
       }
+    },
+    "expertise-it-products": {
+      "id": "expertise-it-products",
+      "alt": "Enterprise desktops, laptops, servers and IT peripherals arranged for supply",
+      "nativeWidth": 860,
+      "nativeHeight": 529,
+      "widths": [
+        400,
+        600,
+        800,
+        860
+      ],
+      "defaultSrc": "/images/photos/expertise-it-products-860.webp",
+      "files": {
+        "400": "/images/photos/expertise-it-products-400.webp",
+        "600": "/images/photos/expertise-it-products-600.webp",
+        "800": "/images/photos/expertise-it-products-800.webp",
+        "860": "/images/photos/expertise-it-products-860.webp"
+      }
+    },
+    "expertise-data-center": {
+      "id": "expertise-data-center",
+      "alt": "Data center server racks and power protection infrastructure corridor",
+      "nativeWidth": 1280,
+      "nativeHeight": 720,
+      "widths": [
+        400,
+        600,
+        800,
+        1200,
+        1280
+      ],
+      "defaultSrc": "/images/photos/expertise-data-center-1280.webp",
+      "files": {
+        "400": "/images/photos/expertise-data-center-400.webp",
+        "600": "/images/photos/expertise-data-center-600.webp",
+        "800": "/images/photos/expertise-data-center-800.webp",
+        "1200": "/images/photos/expertise-data-center-1200.webp",
+        "1280": "/images/photos/expertise-data-center-1280.webp"
+      }
+    },
+    "networking-solutions-team": {
+      "id": "networking-solutions-team",
+      "alt": "Network engineers configuring switches and structured cabling racks",
+      "nativeWidth": 1280,
+      "nativeHeight": 720,
+      "widths": [
+        400,
+        600,
+        800,
+        1200,
+        1280
+      ],
+      "defaultSrc": "/images/photos/networking-solutions-team-1280.webp",
+      "files": {
+        "400": "/images/photos/networking-solutions-team-400.webp",
+        "600": "/images/photos/networking-solutions-team-600.webp",
+        "800": "/images/photos/networking-solutions-team-800.webp",
+        "1200": "/images/photos/networking-solutions-team-1200.webp",
+        "1280": "/images/photos/networking-solutions-team-1280.webp"
+      }
+    },
+    "network-switch": {
+      "id": "network-switch",
+      "alt": "Enterprise network switch with connected Ethernet patch cables",
+      "nativeWidth": 1200,
+      "nativeHeight": 800,
+      "widths": [
+        400,
+        600,
+        800,
+        1200
+      ],
+      "defaultSrc": "/images/photos/network-switch-1200.webp",
+      "files": {
+        "400": "/images/photos/network-switch-400.webp",
+        "600": "/images/photos/network-switch-600.webp",
+        "800": "/images/photos/network-switch-800.webp",
+        "1200": "/images/photos/network-switch-1200.webp"
+      }
+    },
+    "enterprise-av-collaboration-room": {
+      "id": "enterprise-av-collaboration-room",
+      "alt": "Corporate meeting room equipped with an interactive display and audio-visual conferencing",
+      "nativeWidth": 1280,
+      "nativeHeight": 720,
+      "widths": [
+        400,
+        600,
+        800,
+        1200,
+        1280
+      ],
+      "defaultSrc": "/images/photos/enterprise-av-collaboration-room-1280.webp",
+      "files": {
+        "400": "/images/photos/enterprise-av-collaboration-room-400.webp",
+        "600": "/images/photos/enterprise-av-collaboration-room-600.webp",
+        "800": "/images/photos/enterprise-av-collaboration-room-800.webp",
+        "1200": "/images/photos/enterprise-av-collaboration-room-1200.webp",
+        "1280": "/images/photos/enterprise-av-collaboration-room-1280.webp"
+      }
+    },
+    "meeting-display": {
+      "id": "meeting-display",
+      "alt": "Large interactive flat panel display in a modern presentation room",
+      "nativeWidth": 1600,
+      "nativeHeight": 900,
+      "widths": [
+        400,
+        600,
+        800,
+        1200,
+        1600
+      ],
+      "defaultSrc": "/images/photos/meeting-display-1600.webp",
+      "files": {
+        "400": "/images/photos/meeting-display-400.webp",
+        "600": "/images/photos/meeting-display-600.webp",
+        "800": "/images/photos/meeting-display-800.webp",
+        "1200": "/images/photos/meeting-display-1200.webp",
+        "1600": "/images/photos/meeting-display-1600.webp"
+      }
+    },
+    "cctv-installation-team": {
+      "id": "cctv-installation-team",
+      "alt": "Security technicians installing and testing CCTV surveillance cameras",
+      "nativeWidth": 1280,
+      "nativeHeight": 720,
+      "widths": [
+        400,
+        600,
+        800,
+        1200,
+        1280
+      ],
+      "defaultSrc": "/images/photos/cctv-installation-team-1280.webp",
+      "files": {
+        "400": "/images/photos/cctv-installation-team-400.webp",
+        "600": "/images/photos/cctv-installation-team-600.webp",
+        "800": "/images/photos/cctv-installation-team-800.webp",
+        "1200": "/images/photos/cctv-installation-team-1200.webp",
+        "1280": "/images/photos/cctv-installation-team-1280.webp"
+      }
+    },
+    "cctv-systems": {
+      "id": "cctv-systems",
+      "alt": "Dome and bullet CCTV surveillance cameras for indoor and perimeter monitoring",
+      "nativeWidth": 1130,
+      "nativeHeight": 730,
+      "widths": [
+        400,
+        600,
+        800,
+        1130
+      ],
+      "defaultSrc": "/images/photos/cctv-systems-1130.webp",
+      "files": {
+        "400": "/images/photos/cctv-systems-400.webp",
+        "600": "/images/photos/cctv-systems-600.webp",
+        "800": "/images/photos/cctv-systems-800.webp",
+        "1130": "/images/photos/cctv-systems-1130.webp"
+      }
+    },
+    "data-center-infrastructure-hall": {
+      "id": "data-center-infrastructure-hall",
+      "alt": "Rows of enclosed server cabinets inside an enterprise data center hall",
+      "nativeWidth": 1024,
+      "nativeHeight": 574,
+      "widths": [
+        400,
+        600,
+        800,
+        1024
+      ],
+      "defaultSrc": "/images/photos/data-center-infrastructure-hall-1024.webp",
+      "files": {
+        "400": "/images/photos/data-center-infrastructure-hall-400.webp",
+        "600": "/images/photos/data-center-infrastructure-hall-600.webp",
+        "800": "/images/photos/data-center-infrastructure-hall-800.webp",
+        "1024": "/images/photos/data-center-infrastructure-hall-1024.webp"
+      }
+    },
+    "ups-server-room": {
+      "id": "ups-server-room",
+      "alt": "Uninterruptible power supply units and server racks inside a technical equipment room",
+      "nativeWidth": 900,
+      "nativeHeight": 600,
+      "widths": [
+        400,
+        600,
+        800,
+        900
+      ],
+      "defaultSrc": "/images/photos/ups-server-room-900.webp",
+      "files": {
+        "400": "/images/photos/ups-server-room-400.webp",
+        "600": "/images/photos/ups-server-room-600.webp",
+        "800": "/images/photos/ups-server-room-800.webp",
+        "900": "/images/photos/ups-server-room-900.webp"
+      }
+    },
+    "annual-maintenance-workshop": {
+      "id": "annual-maintenance-workshop",
+      "alt": "Engineers testing and servicing workstations and hardware in a maintenance workshop",
+      "nativeWidth": 1280,
+      "nativeHeight": 720,
+      "widths": [
+        400,
+        600,
+        800,
+        1200,
+        1280
+      ],
+      "defaultSrc": "/images/photos/annual-maintenance-workshop-1280.webp",
+      "files": {
+        "400": "/images/photos/annual-maintenance-workshop-400.webp",
+        "600": "/images/photos/annual-maintenance-workshop-600.webp",
+        "800": "/images/photos/annual-maintenance-workshop-800.webp",
+        "1200": "/images/photos/annual-maintenance-workshop-1200.webp",
+        "1280": "/images/photos/annual-maintenance-workshop-1280.webp"
+      }
+    },
+    "it-operations-support": {
+      "id": "it-operations-support",
+      "alt": "IT support engineers monitoring systems and assisting workplace operations",
+      "nativeWidth": 1280,
+      "nativeHeight": 720,
+      "widths": [
+        400,
+        600,
+        800,
+        1200,
+        1280
+      ],
+      "defaultSrc": "/images/photos/it-operations-support-1280.webp",
+      "files": {
+        "400": "/images/photos/it-operations-support-400.webp",
+        "600": "/images/photos/it-operations-support-600.webp",
+        "800": "/images/photos/it-operations-support-800.webp",
+        "1200": "/images/photos/it-operations-support-1200.webp",
+        "1280": "/images/photos/it-operations-support-1280.webp"
+      }
+    },
+    "team-workspace": {
+      "id": "team-workspace",
+      "alt": "Technical and administrative staff collaborating across workstations in an office",
+      "nativeWidth": 1128,
+      "nativeHeight": 693,
+      "widths": [
+        400,
+        600,
+        800,
+        1128
+      ],
+      "defaultSrc": "/images/photos/team-workspace-1128.webp",
+      "files": {
+        "400": "/images/photos/team-workspace-400.webp",
+        "600": "/images/photos/team-workspace-600.webp",
+        "800": "/images/photos/team-workspace-800.webp",
+        "1128": "/images/photos/team-workspace-1128.webp"
+      }
+    },
+    "desktops-laptops-workstations": {
+      "id": "desktops-laptops-workstations",
+      "alt": "Desktop computers, laptops and professional workstations on an office desk",
+      "nativeWidth": 678,
+      "nativeHeight": 452,
+      "widths": [
+        400,
+        600,
+        678
+      ],
+      "defaultSrc": "/images/photos/desktops-laptops-workstations-678.webp",
+      "files": {
+        "400": "/images/photos/desktops-laptops-workstations-400.webp",
+        "600": "/images/photos/desktops-laptops-workstations-600.webp",
+        "678": "/images/photos/desktops-laptops-workstations-678.webp"
+      }
+    },
+    "workstations": {
+      "id": "workstations",
+      "alt": "High-performance engineering workstation with dual monitors",
+      "nativeWidth": 900,
+      "nativeHeight": 675,
+      "widths": [
+        400,
+        600,
+        800,
+        900
+      ],
+      "defaultSrc": "/images/photos/workstations-900.webp",
+      "files": {
+        "400": "/images/photos/workstations-400.webp",
+        "600": "/images/photos/workstations-600.webp",
+        "800": "/images/photos/workstations-800.webp",
+        "900": "/images/photos/workstations-900.webp"
+      }
+    },
+    "server-rack": {
+      "id": "server-rack",
+      "alt": "Structured server rack cabinet with enterprise storage and patch panels",
+      "nativeWidth": 1200,
+      "nativeHeight": 800,
+      "widths": [
+        400,
+        600,
+        800,
+        1200
+      ],
+      "defaultSrc": "/images/photos/server-rack-1200.webp",
+      "files": {
+        "400": "/images/photos/server-rack-400.webp",
+        "600": "/images/photos/server-rack-600.webp",
+        "800": "/images/photos/server-rack-800.webp",
+        "1200": "/images/photos/server-rack-1200.webp"
+      }
+    },
+    "related-server-storage": {
+      "id": "related-server-storage",
+      "alt": "Rack-mounted storage arrays and enterprise servers in a server room",
+      "nativeWidth": 1024,
+      "nativeHeight": 536,
+      "widths": [
+        400,
+        600,
+        800,
+        1024
+      ],
+      "defaultSrc": "/images/photos/related-server-storage-1024.webp",
+      "files": {
+        "400": "/images/photos/related-server-storage-400.webp",
+        "600": "/images/photos/related-server-storage-600.webp",
+        "800": "/images/photos/related-server-storage-800.webp",
+        "1024": "/images/photos/related-server-storage-1024.webp"
+      }
+    },
+    "printer-office": {
+      "id": "printer-office",
+      "alt": "Multifunction enterprise printer and copier unit in a corporate office",
+      "nativeWidth": 1600,
+      "nativeHeight": 1200,
+      "widths": [
+        400,
+        600,
+        800,
+        1200,
+        1600
+      ],
+      "defaultSrc": "/images/photos/printer-office-1600.webp",
+      "files": {
+        "400": "/images/photos/printer-office-400.webp",
+        "600": "/images/photos/printer-office-600.webp",
+        "800": "/images/photos/printer-office-800.webp",
+        "1200": "/images/photos/printer-office-1200.webp",
+        "1600": "/images/photos/printer-office-1600.webp"
+      }
+    },
+    "copier-support": {
+      "id": "copier-support",
+      "alt": "Technician operating and servicing an office multifunction copier",
+      "nativeWidth": 1241,
+      "nativeHeight": 735,
+      "widths": [
+        400,
+        600,
+        800,
+        1200,
+        1241
+      ],
+      "defaultSrc": "/images/photos/copier-support-1241.webp",
+      "files": {
+        "400": "/images/photos/copier-support-400.webp",
+        "600": "/images/photos/copier-support-600.webp",
+        "800": "/images/photos/copier-support-800.webp",
+        "1200": "/images/photos/copier-support-1200.webp",
+        "1241": "/images/photos/copier-support-1241.webp"
+      }
+    },
+    "network-installation-team": {
+      "id": "network-installation-team",
+      "alt": "Engineers terminating and testing structured LAN cabling in a rack",
+      "nativeWidth": 1280,
+      "nativeHeight": 720,
+      "widths": [
+        400,
+        600,
+        800,
+        1200,
+        1280
+      ],
+      "defaultSrc": "/images/photos/network-installation-team-1280.webp",
+      "files": {
+        "400": "/images/photos/network-installation-team-400.webp",
+        "600": "/images/photos/network-installation-team-600.webp",
+        "800": "/images/photos/network-installation-team-800.webp",
+        "1200": "/images/photos/network-installation-team-1200.webp",
+        "1280": "/images/photos/network-installation-team-1280.webp"
+      }
+    },
+    "wired-networks-cabling": {
+      "id": "wired-networks-cabling",
+      "alt": "Organised CAT6 Ethernet patch cables connected to network switches",
+      "nativeWidth": 900,
+      "nativeHeight": 506,
+      "widths": [
+        400,
+        600,
+        800,
+        900
+      ],
+      "defaultSrc": "/images/photos/wired-networks-cabling-900.webp",
+      "files": {
+        "400": "/images/photos/wired-networks-cabling-400.webp",
+        "600": "/images/photos/wired-networks-cabling-600.webp",
+        "800": "/images/photos/wired-networks-cabling-800.webp",
+        "900": "/images/photos/wired-networks-cabling-900.webp"
+      }
+    },
+    "wireless-wifi-access-points": {
+      "id": "wireless-wifi-access-points",
+      "alt": "Enterprise Wi-Fi access point mounted for indoor wireless coverage",
+      "nativeWidth": 900,
+      "nativeHeight": 506,
+      "widths": [
+        400,
+        600,
+        800,
+        900
+      ],
+      "defaultSrc": "/images/photos/wireless-wifi-access-points-900.webp",
+      "files": {
+        "400": "/images/photos/wireless-wifi-access-points-400.webp",
+        "600": "/images/photos/wireless-wifi-access-points-600.webp",
+        "800": "/images/photos/wireless-wifi-access-points-800.webp",
+        "900": "/images/photos/wireless-wifi-access-points-900.webp"
+      }
+    },
+    "wide-area-network-wan": {
+      "id": "wide-area-network-wan",
+      "alt": "Wide area network routing and multi-site branch connectivity hardware",
+      "nativeWidth": 900,
+      "nativeHeight": 506,
+      "widths": [
+        400,
+        600,
+        800,
+        900
+      ],
+      "defaultSrc": "/images/photos/wide-area-network-wan-900.webp",
+      "files": {
+        "400": "/images/photos/wide-area-network-wan-400.webp",
+        "600": "/images/photos/wide-area-network-wan-600.webp",
+        "800": "/images/photos/wide-area-network-wan-800.webp",
+        "900": "/images/photos/wide-area-network-wan-900.webp"
+      }
+    },
+    "firewall-proxy-configuration": {
+      "id": "firewall-proxy-configuration",
+      "alt": "Network security engineer reviewing firewall and proxy server configuration",
+      "nativeWidth": 900,
+      "nativeHeight": 506,
+      "widths": [
+        400,
+        600,
+        800,
+        900
+      ],
+      "defaultSrc": "/images/photos/firewall-proxy-configuration-900.webp",
+      "files": {
+        "400": "/images/photos/firewall-proxy-configuration-400.webp",
+        "600": "/images/photos/firewall-proxy-configuration-600.webp",
+        "800": "/images/photos/firewall-proxy-configuration-800.webp",
+        "900": "/images/photos/firewall-proxy-configuration-900.webp"
+      }
+    },
+    "cloud-networking-security": {
+      "id": "cloud-networking-security",
+      "alt": "Secure network switching and firewall appliance monitoring",
+      "nativeWidth": 800,
+      "nativeHeight": 450,
+      "widths": [
+        400,
+        600,
+        800
+      ],
+      "defaultSrc": "/images/photos/cloud-networking-security-800.webp",
+      "files": {
+        "400": "/images/photos/cloud-networking-security-400.webp",
+        "600": "/images/photos/cloud-networking-security-600.webp",
+        "800": "/images/photos/cloud-networking-security-800.webp"
+      }
+    },
+    "educational-classroom-panel": {
+      "id": "educational-classroom-panel",
+      "alt": "Interactive flat panel display being used during a classroom presentation",
+      "nativeWidth": 900,
+      "nativeHeight": 599,
+      "widths": [
+        400,
+        600,
+        800,
+        900
+      ],
+      "defaultSrc": "/images/photos/educational-classroom-panel-900.webp",
+      "files": {
+        "400": "/images/photos/educational-classroom-panel-400.webp",
+        "600": "/images/photos/educational-classroom-panel-600.webp",
+        "800": "/images/photos/educational-classroom-panel-800.webp",
+        "900": "/images/photos/educational-classroom-panel-900.webp"
+      }
+    },
+    "public-address-equipment": {
+      "id": "public-address-equipment",
+      "alt": "Commercial public address amplifiers, microphones and speaker hardware",
+      "nativeWidth": 946,
+      "nativeHeight": 479,
+      "widths": [
+        400,
+        600,
+        800,
+        946
+      ],
+      "defaultSrc": "/images/photos/public-address-equipment-946.webp",
+      "files": {
+        "400": "/images/photos/public-address-equipment-400.webp",
+        "600": "/images/photos/public-address-equipment-600.webp",
+        "800": "/images/photos/public-address-equipment-800.webp",
+        "946": "/images/photos/public-address-equipment-946.webp"
+      }
+    },
+    "professional-audio-systems-studio": {
+      "id": "professional-audio-systems-studio",
+      "alt": "Professional audio mixing console and speaker system setup",
+      "nativeWidth": 900,
+      "nativeHeight": 506,
+      "widths": [
+        400,
+        600,
+        800,
+        900
+      ],
+      "defaultSrc": "/images/photos/professional-audio-systems-studio-900.webp",
+      "files": {
+        "400": "/images/photos/professional-audio-systems-studio-400.webp",
+        "600": "/images/photos/professional-audio-systems-studio-600.webp",
+        "800": "/images/photos/professional-audio-systems-studio-800.webp",
+        "900": "/images/photos/professional-audio-systems-studio-900.webp"
+      }
+    },
+    "dvr-and-nvr-systems": {
+      "id": "dvr-and-nvr-systems",
+      "alt": "Digital and network video recording hardware for CCTV surveillance",
+      "nativeWidth": 900,
+      "nativeHeight": 617,
+      "widths": [
+        400,
+        600,
+        800,
+        900
+      ],
+      "defaultSrc": "/images/photos/dvr-and-nvr-systems-900.webp",
+      "files": {
+        "400": "/images/photos/dvr-and-nvr-systems-400.webp",
+        "600": "/images/photos/dvr-and-nvr-systems-600.webp",
+        "800": "/images/photos/dvr-and-nvr-systems-800.webp",
+        "900": "/images/photos/dvr-and-nvr-systems-900.webp"
+      }
+    },
+    "biometric-attendance-modern": {
+      "id": "biometric-attendance-modern",
+      "alt": "Wall-mounted biometric time and attendance terminal at an office entrance",
+      "nativeWidth": 960,
+      "nativeHeight": 549,
+      "widths": [
+        400,
+        600,
+        800,
+        960
+      ],
+      "defaultSrc": "/images/photos/biometric-attendance-modern-960.webp",
+      "files": {
+        "400": "/images/photos/biometric-attendance-modern-400.webp",
+        "600": "/images/photos/biometric-attendance-modern-600.webp",
+        "800": "/images/photos/biometric-attendance-modern-800.webp",
+        "960": "/images/photos/biometric-attendance-modern-960.webp"
+      }
+    },
+    "biometric-attendance": {
+      "id": "biometric-attendance",
+      "alt": "Employee using a fingerprint and card biometric attendance scanner",
+      "nativeWidth": 900,
+      "nativeHeight": 790,
+      "widths": [
+        400,
+        600,
+        800,
+        900
+      ],
+      "defaultSrc": "/images/photos/biometric-attendance-900.webp",
+      "files": {
+        "400": "/images/photos/biometric-attendance-400.webp",
+        "600": "/images/photos/biometric-attendance-600.webp",
+        "800": "/images/photos/biometric-attendance-800.webp",
+        "900": "/images/photos/biometric-attendance-900.webp"
+      }
+    },
+    "biometric-access-installation": {
+      "id": "biometric-access-installation",
+      "alt": "Electronic access control reader and door security installation",
+      "nativeWidth": 1280,
+      "nativeHeight": 720,
+      "widths": [
+        400,
+        600,
+        800,
+        1200,
+        1280
+      ],
+      "defaultSrc": "/images/photos/biometric-access-installation-1280.webp",
+      "files": {
+        "400": "/images/photos/biometric-access-installation-400.webp",
+        "600": "/images/photos/biometric-access-installation-600.webp",
+        "800": "/images/photos/biometric-access-installation-800.webp",
+        "1200": "/images/photos/biometric-access-installation-1200.webp",
+        "1280": "/images/photos/biometric-access-installation-1280.webp"
+      }
+    },
+    "access-control-equipment": {
+      "id": "access-control-equipment",
+      "alt": "Access control panels, smart card readers and electronic door locks",
+      "nativeWidth": 940,
+      "nativeHeight": 600,
+      "widths": [
+        400,
+        600,
+        800,
+        940
+      ],
+      "defaultSrc": "/images/photos/access-control-equipment-940.webp",
+      "files": {
+        "400": "/images/photos/access-control-equipment-400.webp",
+        "600": "/images/photos/access-control-equipment-600.webp",
+        "800": "/images/photos/access-control-equipment-800.webp",
+        "940": "/images/photos/access-control-equipment-940.webp"
+      }
+    },
+    "fire-installation-support": {
+      "id": "fire-installation-support",
+      "alt": "Fire alarm control panel and detection sensors installed on site",
+      "nativeWidth": 764,
+      "nativeHeight": 401,
+      "widths": [
+        400,
+        600,
+        764
+      ],
+      "defaultSrc": "/images/photos/fire-installation-support-764.webp",
+      "files": {
+        "400": "/images/photos/fire-installation-support-400.webp",
+        "600": "/images/photos/fire-installation-support-600.webp",
+        "764": "/images/photos/fire-installation-support-764.webp"
+      }
+    },
+    "fire-alarm-systems-lens": {
+      "id": "fire-alarm-systems-lens",
+      "alt": "Security and safety detection optical sensor assembly",
+      "nativeWidth": 858,
+      "nativeHeight": 878,
+      "widths": [
+        400,
+        600,
+        800,
+        858
+      ],
+      "defaultSrc": "/images/photos/fire-alarm-systems-lens-858.webp",
+      "files": {
+        "400": "/images/photos/fire-alarm-systems-lens-400.webp",
+        "600": "/images/photos/fire-alarm-systems-lens-600.webp",
+        "800": "/images/photos/fire-alarm-systems-lens-800.webp",
+        "858": "/images/photos/fire-alarm-systems-lens-858.webp"
+      }
+    },
+    "single-three-phase-ups": {
+      "id": "single-three-phase-ups",
+      "alt": "Single-phase and three-phase uninterruptible power supply cabinets",
+      "nativeWidth": 900,
+      "nativeHeight": 502,
+      "widths": [
+        400,
+        600,
+        800,
+        900
+      ],
+      "defaultSrc": "/images/photos/single-three-phase-ups-900.webp",
+      "files": {
+        "400": "/images/photos/single-three-phase-ups-400.webp",
+        "600": "/images/photos/single-three-phase-ups-600.webp",
+        "800": "/images/photos/single-three-phase-ups-800.webp",
+        "900": "/images/photos/single-three-phase-ups-900.webp"
+      }
+    },
+    "expertise-server-technician": {
+      "id": "expertise-server-technician",
+      "alt": "Data center technician inspecting server racks with a diagnostic laptop",
+      "nativeWidth": 1280,
+      "nativeHeight": 720,
+      "widths": [
+        400,
+        600,
+        800,
+        1200,
+        1280
+      ],
+      "defaultSrc": "/images/photos/expertise-server-technician-1280.webp",
+      "files": {
+        "400": "/images/photos/expertise-server-technician-400.webp",
+        "600": "/images/photos/expertise-server-technician-600.webp",
+        "800": "/images/photos/expertise-server-technician-800.webp",
+        "1200": "/images/photos/expertise-server-technician-1200.webp",
+        "1280": "/images/photos/expertise-server-technician-1280.webp"
+      }
+    },
+    "power-distribution-units": {
+      "id": "power-distribution-units",
+      "alt": "Rack-mounted power distribution units for server cabinets",
+      "nativeWidth": 900,
+      "nativeHeight": 540,
+      "widths": [
+        400,
+        600,
+        800,
+        900
+      ],
+      "defaultSrc": "/images/photos/power-distribution-units-900.webp",
+      "files": {
+        "400": "/images/photos/power-distribution-units-400.webp",
+        "600": "/images/photos/power-distribution-units-600.webp",
+        "800": "/images/photos/power-distribution-units-800.webp",
+        "900": "/images/photos/power-distribution-units-900.webp"
+      }
+    },
+    "cloud-infrastructure-management": {
+      "id": "cloud-infrastructure-management",
+      "alt": "Cloud infrastructure management and server monitoring dashboard",
+      "nativeWidth": 900,
+      "nativeHeight": 562,
+      "widths": [
+        400,
+        600,
+        800,
+        900
+      ],
+      "defaultSrc": "/images/photos/cloud-infrastructure-management-900.webp",
+      "files": {
+        "400": "/images/photos/cloud-infrastructure-management-400.webp",
+        "600": "/images/photos/cloud-infrastructure-management-600.webp",
+        "800": "/images/photos/cloud-infrastructure-management-800.webp",
+        "900": "/images/photos/cloud-infrastructure-management-900.webp"
+      }
+    },
+    "hybrid-virtual-planning": {
+      "id": "hybrid-virtual-planning",
+      "alt": "Engineers planning hybrid and virtualised server infrastructure",
+      "nativeWidth": 1000,
+      "nativeHeight": 709,
+      "widths": [
+        400,
+        600,
+        800,
+        1000
+      ],
+      "defaultSrc": "/images/photos/hybrid-virtual-planning-1000.webp",
+      "files": {
+        "400": "/images/photos/hybrid-virtual-planning-400.webp",
+        "600": "/images/photos/hybrid-virtual-planning-600.webp",
+        "800": "/images/photos/hybrid-virtual-planning-800.webp",
+        "1000": "/images/photos/hybrid-virtual-planning-1000.webp"
+      }
+    },
+    "server-lan-maintenance": {
+      "id": "server-lan-maintenance",
+      "alt": "Engineer performing preventative maintenance on server and LAN equipment",
+      "nativeWidth": 900,
+      "nativeHeight": 506,
+      "widths": [
+        400,
+        600,
+        800,
+        900
+      ],
+      "defaultSrc": "/images/photos/server-lan-maintenance-900.webp",
+      "files": {
+        "400": "/images/photos/server-lan-maintenance-400.webp",
+        "600": "/images/photos/server-lan-maintenance-600.webp",
+        "800": "/images/photos/server-lan-maintenance-800.webp",
+        "900": "/images/photos/server-lan-maintenance-900.webp"
+      }
+    },
+    "computer-repair": {
+      "id": "computer-repair",
+      "alt": "Technician diagnosing and repairing desktop and laptop hardware components",
+      "nativeWidth": 1200,
+      "nativeHeight": 800,
+      "widths": [
+        400,
+        600,
+        800,
+        1200
+      ],
+      "defaultSrc": "/images/photos/computer-repair-1200.webp",
+      "files": {
+        "400": "/images/photos/computer-repair-400.webp",
+        "600": "/images/photos/computer-repair-600.webp",
+        "800": "/images/photos/computer-repair-800.webp",
+        "1200": "/images/photos/computer-repair-1200.webp"
+      }
+    },
+    "computer-desktop-laptop-maintenance": {
+      "id": "computer-desktop-laptop-maintenance",
+      "alt": "Hardware diagnostics and component servicing on desktop and laptop computers",
+      "nativeWidth": 900,
+      "nativeHeight": 506,
+      "widths": [
+        400,
+        600,
+        800,
+        900
+      ],
+      "defaultSrc": "/images/photos/computer-desktop-laptop-maintenance-900.webp",
+      "files": {
+        "400": "/images/photos/computer-desktop-laptop-maintenance-400.webp",
+        "600": "/images/photos/computer-desktop-laptop-maintenance-600.webp",
+        "800": "/images/photos/computer-desktop-laptop-maintenance-800.webp",
+        "900": "/images/photos/computer-desktop-laptop-maintenance-900.webp"
+      }
+    },
+    "infrastructure-optimization": {
+      "id": "infrastructure-optimization",
+      "alt": "Facility and IT operations team coordinating building infrastructure maintenance",
+      "nativeWidth": 900,
+      "nativeHeight": 555,
+      "widths": [
+        400,
+        600,
+        800,
+        900
+      ],
+      "defaultSrc": "/images/photos/infrastructure-optimization-900.webp",
+      "files": {
+        "400": "/images/photos/infrastructure-optimization-400.webp",
+        "600": "/images/photos/infrastructure-optimization-600.webp",
+        "800": "/images/photos/infrastructure-optimization-800.webp",
+        "900": "/images/photos/infrastructure-optimization-900.webp"
+      }
+    },
+    "manpower-workers": {
+      "id": "manpower-workers",
+      "alt": "On-site technical and facility staff in safety vests and helmets",
+      "nativeWidth": 1200,
+      "nativeHeight": 800,
+      "widths": [
+        400,
+        600,
+        800,
+        1200
+      ],
+      "defaultSrc": "/images/photos/manpower-workers-1200.webp",
+      "files": {
+        "400": "/images/photos/manpower-workers-400.webp",
+        "600": "/images/photos/manpower-workers-600.webp",
+        "800": "/images/photos/manpower-workers-800.webp",
+        "1200": "/images/photos/manpower-workers-1200.webp"
+      }
+    },
+    "manpower-supply-enquiries": {
+      "id": "manpower-supply-enquiries",
+      "alt": "Operations managers reviewing staffing and technical deployment plans",
+      "nativeWidth": 900,
+      "nativeHeight": 502,
+      "widths": [
+        400,
+        600,
+        800,
+        900
+      ],
+      "defaultSrc": "/images/photos/manpower-supply-enquiries-900.webp",
+      "files": {
+        "400": "/images/photos/manpower-supply-enquiries-400.webp",
+        "600": "/images/photos/manpower-supply-enquiries-600.webp",
+        "800": "/images/photos/manpower-supply-enquiries-800.webp",
+        "900": "/images/photos/manpower-supply-enquiries-900.webp"
+      }
+    },
+    "corporate-private-sectors": {
+      "id": "corporate-private-sectors",
+      "alt": "Modern corporate and commercial business complex",
+      "nativeWidth": 900,
+      "nativeHeight": 599,
+      "widths": [
+        400,
+        600,
+        800,
+        900
+      ],
+      "defaultSrc": "/images/photos/corporate-private-sectors-900.webp",
+      "files": {
+        "400": "/images/photos/corporate-private-sectors-400.webp",
+        "600": "/images/photos/corporate-private-sectors-600.webp",
+        "800": "/images/photos/corporate-private-sectors-800.webp",
+        "900": "/images/photos/corporate-private-sectors-900.webp"
+      }
+    },
+    "government-public-sector": {
+      "id": "government-public-sector",
+      "alt": "Public sector institutional building and administrative campus",
+      "nativeWidth": 740,
+      "nativeHeight": 493,
+      "widths": [
+        400,
+        600,
+        740
+      ],
+      "defaultSrc": "/images/photos/government-public-sector-740.webp",
+      "files": {
+        "400": "/images/photos/government-public-sector-400.webp",
+        "600": "/images/photos/government-public-sector-600.webp",
+        "740": "/images/photos/government-public-sector-740.webp"
+      }
+    },
+    "industries-private-sector": {
+      "id": "industries-private-sector",
+      "alt": "Corporate office and healthcare facility workspace",
+      "nativeWidth": 1140,
+      "nativeHeight": 694,
+      "widths": [
+        400,
+        600,
+        800,
+        1140
+      ],
+      "defaultSrc": "/images/photos/industries-private-sector-1140.webp",
+      "files": {
+        "400": "/images/photos/industries-private-sector-400.webp",
+        "600": "/images/photos/industries-private-sector-600.webp",
+        "800": "/images/photos/industries-private-sector-800.webp",
+        "1140": "/images/photos/industries-private-sector-1140.webp"
+      }
+    },
+    "industries-manufacturing": {
+      "id": "industries-manufacturing",
+      "alt": "Manufacturing plant floor with automated industrial equipment",
+      "nativeWidth": 960,
+      "nativeHeight": 720,
+      "widths": [
+        400,
+        600,
+        800,
+        960
+      ],
+      "defaultSrc": "/images/photos/industries-manufacturing-960.webp",
+      "files": {
+        "400": "/images/photos/industries-manufacturing-400.webp",
+        "600": "/images/photos/industries-manufacturing-600.webp",
+        "800": "/images/photos/industries-manufacturing-800.webp",
+        "960": "/images/photos/industries-manufacturing-960.webp"
+      }
+    },
+    "industries-infrastructure": {
+      "id": "industries-infrastructure",
+      "alt": "Infrastructure, logistics and hospitality commercial development",
+      "nativeWidth": 675,
+      "nativeHeight": 454,
+      "widths": [
+        400,
+        600,
+        675
+      ],
+      "defaultSrc": "/images/photos/industries-infrastructure-675.webp",
+      "files": {
+        "400": "/images/photos/industries-infrastructure-400.webp",
+        "600": "/images/photos/industries-infrastructure-600.webp",
+        "675": "/images/photos/industries-infrastructure-675.webp"
+      }
     }
   }
 }

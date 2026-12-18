@@ -293,6 +293,261 @@ const PHOTOS = [
     src: 'assets-source/pdf1/pdf1-p02-x69.png',
     alt: 'Isometric diagram of servers, cloud storage and connected office endpoints',
   },
+  {
+    id: 'expertise-it-products',
+    src: 'assets-source/vs-images/expertise/it-products-and-supply.jpg',
+    alt: 'Enterprise desktops, laptops, servers and IT peripherals arranged for supply',
+  },
+  {
+    id: 'expertise-data-center',
+    src: 'assets-source/vs-images/expertise/data-center-and-power-solutions.jpg',
+    alt: 'Data center server racks and power protection infrastructure corridor',
+  },
+  {
+    id: 'networking-solutions-team',
+    src: 'assets-source/vs-images/networking-solutions-team.webp',
+    alt: 'Network engineers configuring switches and structured cabling racks',
+  },
+  {
+    id: 'network-switch',
+    src: 'assets-source/vs-images/network-switch.webp',
+    alt: 'Enterprise network switch with connected Ethernet patch cables',
+  },
+  {
+    id: 'enterprise-av-collaboration-room',
+    src: 'assets-source/vs-images/enterprise-av-collaboration-room.webp',
+    alt: 'Corporate meeting room equipped with an interactive display and audio-visual conferencing',
+  },
+  {
+    id: 'meeting-display',
+    src: 'assets-source/vs-images/meeting-display.webp',
+    alt: 'Large interactive flat panel display in a modern presentation room',
+  },
+  {
+    id: 'cctv-installation-team',
+    src: 'assets-source/vs-images/cctv-installation-team.webp',
+    alt: 'Security technicians installing and testing CCTV surveillance cameras',
+  },
+  {
+    id: 'cctv-systems',
+    src: 'assets-source/vs-images/cctv-systems.webp',
+    alt: 'Dome and bullet CCTV surveillance cameras for indoor and perimeter monitoring',
+  },
+  {
+    id: 'data-center-infrastructure-hall',
+    src: 'assets-source/vs-images/data-center-infrastructure-hall.jpg',
+    alt: 'Rows of enclosed server cabinets inside an enterprise data center hall',
+  },
+  {
+    id: 'ups-server-room',
+    src: 'assets-source/vs-images/ups-server-room.jpg',
+    alt: 'Uninterruptible power supply units and server racks inside a technical equipment room',
+  },
+  {
+    id: 'annual-maintenance-workshop',
+    src: 'assets-source/vs-images/annual-maintenance-workshop.webp',
+    alt: 'Engineers testing and servicing workstations and hardware in a maintenance workshop',
+  },
+  {
+    id: 'it-operations-support',
+    src: 'assets-source/vs-images/it-operations-support.webp',
+    alt: 'IT support engineers monitoring systems and assisting workplace operations',
+  },
+  {
+    id: 'team-workspace',
+    src: 'assets-source/vs-images/team-workspace.webp',
+    alt: 'Technical and administrative staff collaborating across workstations in an office',
+  },
+  {
+    id: 'desktops-laptops-workstations',
+    src: 'assets-source/vs-images/desktops-laptops-workstations.jpg',
+    alt: 'Desktop computers, laptops and professional workstations on an office desk',
+  },
+  {
+    id: 'workstations',
+    src: 'assets-source/vs-images/workstations.jpg',
+    alt: 'High-performance engineering workstation with dual monitors',
+  },
+  {
+    id: 'server-rack',
+    src: 'assets-source/vs-images/server-rack.webp',
+    alt: 'Structured server rack cabinet with enterprise storage and patch panels',
+  },
+  {
+    id: 'related-server-storage',
+    src: 'assets-source/vs-images/related-server-storage.jpg',
+    alt: 'Rack-mounted storage arrays and enterprise servers in a server room',
+  },
+  {
+    id: 'printer-office',
+    src: 'assets-source/vs-images/printer-office.webp',
+    alt: 'Multifunction enterprise printer and copier unit in a corporate office',
+  },
+  {
+    id: 'copier-support',
+    src: 'assets-source/vs-images/copier-support.webp',
+    alt: 'Technician operating and servicing an office multifunction copier',
+  },
+  {
+    id: 'network-installation-team',
+    src: 'assets-source/vs-images/network-installation-team.webp',
+    alt: 'Engineers terminating and testing structured LAN cabling in a rack',
+  },
+  {
+    id: 'wired-networks-cabling',
+    src: 'assets-source/vs-images/wired-networks-cabling.jpg',
+    alt: 'Organised CAT6 Ethernet patch cables connected to network switches',
+  },
+  {
+    id: 'wireless-wifi-access-points',
+    src: 'assets-source/vs-images/wireless-wifi-access-points.jpg',
+    alt: 'Enterprise Wi-Fi access point mounted for indoor wireless coverage',
+  },
+  {
+    id: 'wide-area-network-wan',
+    src: 'assets-source/vs-images/wide-area-network-wan.jpg',
+    alt: 'Wide area network routing and multi-site branch connectivity hardware',
+  },
+  {
+    id: 'firewall-proxy-configuration',
+    src: 'assets-source/vs-images/firewall-proxy-configuration.jpg',
+    alt: 'Network security engineer reviewing firewall and proxy server configuration',
+  },
+  {
+    id: 'cloud-networking-security',
+    src: 'assets-source/vs-images/cloud-networking-security.jpg',
+    alt: 'Secure network switching and firewall appliance monitoring',
+  },
+  {
+    id: 'educational-classroom-panel',
+    src: 'assets-source/vs-images/educational-classroom-panel.jpg',
+    alt: 'Interactive flat panel display being used during a classroom presentation',
+  },
+  {
+    id: 'public-address-equipment',
+    src: 'assets-source/vs-images/public-address-equipment.jpg',
+    alt: 'Commercial public address amplifiers, microphones and speaker hardware',
+  },
+  {
+    id: 'professional-audio-systems-studio',
+    src: 'assets-source/vs-images/professional-audio-systems-studio.jpg',
+    alt: 'Professional audio mixing console and speaker system setup',
+  },
+  {
+    id: 'dvr-and-nvr-systems',
+    src: 'assets-source/vs-images/dvr-and-nvr-systems.jpg',
+    alt: 'Digital and network video recording hardware for CCTV surveillance',
+  },
+  {
+    id: 'biometric-attendance-modern',
+    src: 'assets-source/vs-images/biometric-attendance-modern.jpg',
+    alt: 'Wall-mounted biometric time and attendance terminal at an office entrance',
+  },
+  {
+    id: 'biometric-attendance',
+    src: 'assets-source/vs-images/biometric-attendance.jpg',
+    alt: 'Employee using a fingerprint and card biometric attendance scanner',
+  },
+  {
+    id: 'biometric-access-installation',
+    src: 'assets-source/vs-images/biometric-access-installation.webp',
+    alt: 'Electronic access control reader and door security installation',
+  },
+  {
+    id: 'access-control-equipment',
+    src: 'assets-source/vs-images/access-control-equipment.jpg',
+    alt: 'Access control panels, smart card readers and electronic door locks',
+  },
+  {
+    id: 'fire-installation-support',
+    src: 'assets-source/vs-images/fire-installation-support.jpg',
+    alt: 'Fire alarm control panel and detection sensors installed on site',
+  },
+  {
+    id: 'fire-alarm-systems-lens',
+    src: 'assets-source/vs-images/fire-alarm-systems.webp',
+    alt: 'Security and safety detection optical sensor assembly',
+  },
+  {
+    id: 'single-three-phase-ups',
+    src: 'assets-source/vs-images/single-three-phase-ups.jpg',
+    alt: 'Single-phase and three-phase uninterruptible power supply cabinets',
+  },
+  {
+    id: 'expertise-server-technician',
+    src: 'assets-source/vs-images/expertise-server-technician.webp',
+    alt: 'Data center technician inspecting server racks with a diagnostic laptop',
+  },
+  {
+    id: 'power-distribution-units',
+    src: 'assets-source/vs-images/power-distribution-units.jpg',
+    alt: 'Rack-mounted power distribution units for server cabinets',
+  },
+  {
+    id: 'cloud-infrastructure-management',
+    src: 'assets-source/vs-images/cloud-infrastructure-management.jpg',
+    alt: 'Cloud infrastructure management and server monitoring dashboard',
+  },
+  {
+    id: 'hybrid-virtual-planning',
+    src: 'assets-source/vs-images/hybrid-virtual-planning.jpg',
+    alt: 'Engineers planning hybrid and virtualised server infrastructure',
+  },
+  {
+    id: 'server-lan-maintenance',
+    src: 'assets-source/vs-images/server-lan-maintenance.jpg',
+    alt: 'Engineer performing preventative maintenance on server and LAN equipment',
+  },
+  {
+    id: 'computer-repair',
+    src: 'assets-source/vs-images/computer-repair.webp',
+    alt: 'Technician diagnosing and repairing desktop and laptop hardware components',
+  },
+  {
+    id: 'computer-desktop-laptop-maintenance',
+    src: 'assets-source/vs-images/computer-desktop-laptop-maintenance.jpg',
+    alt: 'Hardware diagnostics and component servicing on desktop and laptop computers',
+  },
+  {
+    id: 'infrastructure-optimization',
+    src: 'assets-source/vs-images/infrastructure-optimization.jpg',
+    alt: 'Facility and IT operations team coordinating building infrastructure maintenance',
+  },
+  {
+    id: 'manpower-workers',
+    src: 'assets-source/vs-images/manpower-workers.webp',
+    alt: 'On-site technical and facility staff in safety vests and helmets',
+  },
+  {
+    id: 'manpower-supply-enquiries',
+    src: 'assets-source/vs-images/manpower-supply-enquiries.jpg',
+    alt: 'Operations managers reviewing staffing and technical deployment plans',
+  },
+  {
+    id: 'corporate-private-sectors',
+    src: 'assets-source/vs-images/corporate-private-sectors.jpg',
+    alt: 'Modern corporate and commercial business complex',
+  },
+  {
+    id: 'government-public-sector',
+    src: 'assets-source/vs-images/government-public-sector.jpg',
+    alt: 'Public sector institutional building and administrative campus',
+  },
+  {
+    id: 'industries-private-sector',
+    src: 'assets-source/vs-images/industries/private-sector.jpg',
+    alt: 'Corporate office and healthcare facility workspace',
+  },
+  {
+    id: 'industries-manufacturing',
+    src: 'assets-source/vs-images/industries/manufacturing-industrial-sector.png',
+    alt: 'Manufacturing plant floor with automated industrial equipment',
+  },
+  {
+    id: 'industries-infrastructure',
+    src: 'assets-source/vs-images/industries/infrastructure-service-sector.jpg',
+    alt: 'Infrastructure, logistics and hospitality commercial development',
+  },
 ];
 
 async function processPhotos() {

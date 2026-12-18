@@ -32,6 +32,7 @@ export function getStaticPaths() {
 const { kind, item } = Astro.props;
 const meta = getPageMeta(item.url);
 const heroPhoto = getPhotoById(item.photoId);
+const sidePhoto = kind === 'service' && item.sidePhotoId ? getPhotoById(item.sidePhotoId) : null;
 const isPortraitHero = heroPhoto.nativeHeight > heroPhoto.nativeWidth;
 const heroRatio = isPortraitHero ? '3x4' : '4x3';
 const heroFocal = isPortraitHero ? 'top' : 'center';
@@ -128,7 +129,12 @@ const parentPillar = kind === 'service' ? pillarBySlug.get(item.pillarSlug) : nu
                 if (!child) return null;
                 return (
                   <article class="info-block">
-                    <h3>
+                    <ResponsivePhoto
+                      photoId={child.photoId}
+                      ratio="16x9"
+                      sizes="(max-width: 899px) 92vw, 380px"
+                    />
+                    <h3 class="mt-sm">
                       <a href={child.url}>{child.name}</a>
                     </h3>
                     <p class="mt-sm text-soft">{child.shortSummary}</p>
@@ -319,13 +325,13 @@ const parentPillar = kind === 'service' ? pillarBySlug.get(item.pillarSlug) : nu
               </div>
             </div>
 
-            {item.sidePhotoId ? (
+            {sidePhoto ? (
               <div>
                 <ResponsivePhoto
-                  photoId={item.sidePhotoId}
-                  ratio="3x4"
-                  sizes="380px"
-                  maxClass="xs"
+                  photoId={sidePhoto.id}
+                  ratio={sidePhoto.nativeHeight > sidePhoto.nativeWidth ? '3x4' : '16x9'}
+                  sizes="(max-width: 899px) 92vw, 540px"
+                  maxClass={sidePhoto.nativeHeight > sidePhoto.nativeWidth ? 'xs' : 'none'}
                 />
               </div>
             ) : (

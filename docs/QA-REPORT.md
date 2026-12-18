@@ -67,20 +67,20 @@ Tested routes: `/`, `/solutions/it-infrastructure/`, `/solutions/cctv-surveillan
 
 | Template | Path | Form Factor | Performance | Accessibility | Best Practices | Technical SEO Audits | Preview Noindex Active | LCP (ms) | CLS | Transfer (bytes) |
 |---|---|---|---:|---:|---:|---|---|---:|---:|---:|
-| Home | `/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 767 | 0.0000 | 420,469 |
-| Home | `/` | Desktop | 96 | 100 | 100 | 100% pass | Yes (score 69) | 1,061 | 0.0000 | 507,434 |
-| Pillar | `/solutions/it-infrastructure/` | Mobile | 99 | 100 | 100 | 100% pass | Yes (score 69) | 1,363 | 0.0000 | 160,137 |
-| Pillar | `/solutions/it-infrastructure/` | Desktop | 96 | 100 | 100 | 100% pass | Yes (score 69) | 1,287 | 0.0000 | 151,985 |
-| Service | `/solutions/cctv-surveillance/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,213 | 0.0000 | 144,815 |
-| Service | `/solutions/cctv-surveillance/` | Desktop | 95 | 100 | 100 | 100% pass | Yes (score 69) | 1,224 | 0.0000 | 138,151 |
-| Sector | `/sectors/government/` | Mobile | 97 | 100 | 100 | 100% pass | Yes (score 69) | 1,536 | 0.0000 | 267,626 |
-| Sector | `/sectors/government/` | Desktop | 96 | 100 | 100 | 100% pass | Yes (score 69) | 1,369 | 0.0000 | 325,012 |
-| Clients | `/clients/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,144 | 0.0000 | 389,692 |
-| Clients | `/clients/` | Desktop | 98 | 100 | 100 | 100% pass | Yes (score 69) | 1,065 | 0.0040 | 385,924 |
-| Contact | `/contact/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 771 | 0.0000 | 176,063 |
-| Contact | `/contact/` | Desktop | 93 | 100 | 100 | 100% pass | Yes (score 69) | 1,432 | 0.0000 | 158,669 |
-| Request a Quote | `/request-a-quote/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,434 | 0.0000 | 163,637 |
-| Request a Quote | `/request-a-quote/` | Desktop | 93 | 100 | 100 | 100% pass | Yes (score 69) | 1,435 | 0.0000 | 157,591 |
+| Home | `/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 766 | 0.0000 | 410,418 |
+| Home | `/` | Desktop | 99 | 100 | 100 | 100% pass | Yes (score 69) | 765 | 0.0000 | 501,003 |
+| Pillar | `/solutions/it-infrastructure/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,356 | 0.0000 | 204,491 |
+| Pillar | `/solutions/it-infrastructure/` | Desktop | 97 | 100 | 100 | 100% pass | Yes (score 69) | 1,209 | 0.0000 | 169,535 |
+| Service | `/solutions/cctv-surveillance/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,289 | 0.0000 | 173,139 |
+| Service | `/solutions/cctv-surveillance/` | Desktop | 97 | 100 | 100 | 100% pass | Yes (score 69) | 1,132 | 0.0000 | 159,057 |
+| Sector | `/sectors/government/` | Mobile | 99 | 100 | 100 | 100% pass | Yes (score 69) | 2,036 | 0.0000 | 301,488 |
+| Sector | `/sectors/government/` | Desktop | 93 | 100 | 100 | 100% pass | Yes (score 69) | 1,659 | 0.0000 | 343,108 |
+| Clients | `/clients/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,136 | 0.0000 | 389,692 |
+| Clients | `/clients/` | Desktop | 98 | 100 | 100 | 100% pass | Yes (score 69) | 1,062 | 0.0040 | 385,924 |
+| Contact | `/contact/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 759 | 0.0000 | 176,063 |
+| Contact | `/contact/` | Desktop | 94 | 100 | 100 | 100% pass | Yes (score 69) | 1,432 | 0.0000 | 158,669 |
+| Request a Quote | `/request-a-quote/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,443 | 0.0000 | 163,637 |
+| Request a Quote | `/request-a-quote/` | Desktop | 92 | 100 | 100 | 100% pass | Yes (score 69) | 1,441 | 0.0000 | 157,591 |
 
 Note on SEO score: Preview builds intentionally output `<meta name="robots" content="noindex, nofollow">` and `Disallow: /` in `robots.txt` per project specification Section 6 so incomplete placeholder data is never indexed. Lighthouse deducts 31 points specifically for the `is-crawlable` audit in preview mode; all other weighted SEO audits (`document-title`, `meta-description`, `canonical`, `link-text`, `crawlable-anchors`, `font-size`, `http-status-code`, structured data) scored 100% across all 14 runs.
 

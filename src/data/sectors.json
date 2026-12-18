@@ -3,9 +3,9 @@
     "slug": "government",
     "name": "Government and Public Sector",
     "shortName": "Government and Public Sector",
-    "photoId": "about-team",
-    "thumbPhotoId": "students-thumb",
-    "homePhotoId": "about-team",
+    "photoId": "government-public-sector",
+    "thumbPhotoId": "government-public-sector",
+    "homePhotoId": "government-public-sector",
     "summary": "Technology supply, campus networking, audio-visual classrooms and annual maintenance contracts for public bodies, universities and schools.",
     "subSectors": [
       "State Government Departments",
@@ -62,9 +62,9 @@
     "slug": "corporate-and-healthcare",
     "name": "Corporate, IT and Healthcare",
     "shortName": "Corporate, IT and Healthcare",
-    "photoId": "corporate-office",
-    "thumbPhotoId": "desk-laptop-thumb",
-    "homePhotoId": "corporate-office",
+    "photoId": "industries-private-sector",
+    "thumbPhotoId": "industries-private-sector",
+    "homePhotoId": "industries-private-sector",
     "summary": "High-availability workstations, structured networks, servers, access control and maintenance support for offices, managed workspaces, IT teams and hospitals.",
     "subSectors": [
       "Corporate Offices",
@@ -116,9 +116,9 @@
     "slug": "manufacturing-and-industrial",
     "name": "Manufacturing and Industrial",
     "shortName": "Manufacturing and Industrial",
-    "photoId": "factory-managers",
-    "thumbPhotoId": "factory-robot-thumb",
-    "homePhotoId": "factory-managers",
+    "photoId": "industries-manufacturing",
+    "thumbPhotoId": "industries-manufacturing",
+    "homePhotoId": "industries-manufacturing",
     "summary": "Industrial power continuity, surveillance, shift attendance systems, structured networking and facility management for plants, pharma units and warehouses.",
     "subSectors": [
       "Manufacturing Industries",
@@ -154,7 +154,9 @@
         "reason": "Engineering and non-engineering site maintenance, minor repairs and vendor coordination."
       }
     ],
-    "clientSlugs": ["kyb"],
+    "clientSlugs": [
+      "kyb"
+    ],
     "ctaLabel": "Request a quote for industrial sites",
     "ctaUrl": "/request-a-quote/?topic=manufacturing-and-industrial"
   },
@@ -162,9 +164,9 @@
     "slug": "infrastructure-and-hospitality",
     "name": "Infrastructure, Logistics and Hospitality",
     "shortName": "Infrastructure, Logistics and Hospitality",
-    "photoId": "site-engineers",
-    "thumbPhotoId": "iso-devices-thumb",
-    "homePhotoId": "site-engineers",
+    "photoId": "industries-infrastructure",
+    "thumbPhotoId": "industries-infrastructure",
+    "homePhotoId": "industries-infrastructure",
     "summary": "Distributed WAN networking, security, public address audio, multi-site support and manpower placement for engineering firms, logistics hubs and hospitality venues.",
     "subSectors": [
       "Transport and Logistics Companies",
