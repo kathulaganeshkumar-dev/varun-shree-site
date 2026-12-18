@@ -1,7 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ResponsivePhoto from '../components/ResponsivePhoto.astro';
-import TwoPathCta from '../components/TwoPathCta.astro';
 import { getOrganizationJsonLd, getPageMeta, getYearsInOperation, sectors, site } from '../lib/siteData';
 
 const meta = getPageMeta('/about/');
@@ -77,7 +76,7 @@ const whyChooseUs = [
       <div class="info-block">
         <h2 id="about-offerings">Hardware lines we supply and service</h2>
         <p class="mt-sm">
-          We supply branded servers, desktops, laptops, tablet PCs, workstations, printers, copiers, scanners, UPS systems, hard disks, LCD monitors, toner cartridges and workplace peripherals.
+          We supply branded servers, desktops, laptops, tablet PCs, workstations, printers, copiers, scanners, UPS systems, hard disks, LCD monitors, toner cartridges, DVD writers, mice, web cameras with speakers, and replacement parts for laptops and desktops.
         </p>
         <p>
           Brands we supply and service include {site.brandsSupplied.join(', ')}, among additional OEM product families matched to project requirements.
@@ -119,17 +118,14 @@ const whyChooseUs = [
             Telephone: <a href={`tel:${site.phones[0].href}`}>{site.phones[0].display}</a>,{' '}
             <a href={`tel:${site.phones[1].href}`}>{site.phones[1].display}</a>
           </p>
-          <div class="btn-row mt-md">
-            <a class="btn btn-secondary" href="/clients/">View our client directory</a>
-            <a class="link-action" href="/contact/">Office contact details</a>
+          <p>
+            Our engineering and service teams support hardware procurement, network infrastructure planning and multi-site maintenance across {site.serviceArea}.
+          </p>
+          <div class="mt-md">
+            <a class="link-action" href="/clients/">View our client directory</a>
           </div>
         </div>
       </div>
     </div>
   </section>
-
-  <TwoPathCta
-    heading="Partner with Varun Shree Infotech Pvt. Ltd."
-    lead="Request an equipment or network deployment proposal, or enquire about an annual maintenance contract for your organisation."
-  />
 </BaseLayout>

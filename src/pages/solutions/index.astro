@@ -1,7 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ResponsivePhoto from '../../components/ResponsivePhoto.astro';
-import TwoPathCta from '../../components/TwoPathCta.astro';
 import { getPageMeta, servicesData, site } from '../../lib/siteData';
 
 const meta = getPageMeta('/solutions/');
@@ -25,10 +24,6 @@ const serviceBySlug = new Map(servicesData.services.map((s) => [s.slug, s]));
         <p>
           Select any pillar below to view detailed product lines, engineering checklists, relevant industry sectors and linked specialist service pages across {site.serviceArea}.
         </p>
-        <div class="btn-row mt-md">
-          <a class="btn btn-primary" href="/request-a-quote/">Request a quote</a>
-          <a class="btn btn-secondary" href="/service-request/">Raise a service request</a>
-        </div>
       </div>
 
       <div>
@@ -133,6 +128,4 @@ const serviceBySlug = new Map(servicesData.services.map((s) => [s.slug, s]));
       </div>
     </div>
   </section>
-
-  <TwoPathCta />
 </BaseLayout>

@@ -2,7 +2,6 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ResponsivePhoto from '../components/ResponsivePhoto.astro';
 import ClientLogoWall from '../components/ClientLogoWall.astro';
-import TwoPathCta from '../components/TwoPathCta.astro';
 import { clients, getPageMeta, sectors, site } from '../lib/siteData';
 
 const meta = getPageMeta('/clients/');
@@ -25,10 +24,6 @@ const meta = getPageMeta('/clients/');
         <p class="text-soft">
           Individual project details are shared only when formally authorised by the respective client organisation.
         </p>
-        <div class="btn-row mt-md">
-          <a class="btn btn-primary" href="/request-a-quote/">Request a quote</a>
-          <a class="btn btn-secondary" href="/sectors/">Explore sectors we serve</a>
-        </div>
       </div>
 
       <div>
@@ -75,6 +70,4 @@ const meta = getPageMeta('/clients/');
       </div>
     </div>
   </section>
-
-  <TwoPathCta />
 </BaseLayout>

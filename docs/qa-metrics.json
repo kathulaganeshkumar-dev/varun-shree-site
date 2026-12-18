@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T09:01:16.097Z",
+  "timestamp": "2026-12-18T09:23:23.720Z",
   "playwright": {
     "responsiveChecks": 77,
     "axeAudits": [
@@ -151,13 +151,13 @@
       "template": "home",
       "path": "/",
       "formFactor": "desktop",
-      "performance": 98,
+      "performance": 99,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 779,
+      "lcpMs": 798,
       "cls": 0,
       "transferBytes": 470784
     },
@@ -171,9 +171,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1378,
+      "lcpMs": 1368,
       "cls": 0,
-      "transferBytes": 159712
+      "transferBytes": 159660
     },
     {
       "template": "pillar",
@@ -187,7 +187,7 @@
       "previewNoindexActive": true,
       "lcpMs": 1287,
       "cls": 0,
-      "transferBytes": 151560
+      "transferBytes": 151508
     },
     {
       "template": "service",
@@ -199,23 +199,23 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1225,
+      "lcpMs": 1217,
       "cls": 0,
-      "transferBytes": 144400
+      "transferBytes": 144346
     },
     {
       "template": "service",
       "path": "/solutions/cctv-surveillance/",
       "formFactor": "desktop",
-      "performance": 97,
+      "performance": 95,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1141,
+      "lcpMs": 1212,
       "cls": 0,
-      "transferBytes": 137736
+      "transferBytes": 137682
     },
     {
       "template": "sector",
@@ -227,9 +227,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1520,
+      "lcpMs": 1515,
       "cls": 0,
-      "transferBytes": 229145
+      "transferBytes": 267154
     },
     {
       "template": "sector",
@@ -241,9 +241,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1363,
+      "lcpMs": 1369,
       "cls": 0,
-      "transferBytes": 324573
+      "transferBytes": 324540
     },
     {
       "template": "clients",
@@ -255,9 +255,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1148,
+      "lcpMs": 1144,
       "cls": 0,
-      "transferBytes": 389404
+      "transferBytes": 389232
     },
     {
       "template": "clients",
@@ -269,9 +269,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1074,
-      "cls": 0.0022,
-      "transferBytes": 385636
+      "lcpMs": 1070,
+      "cls": 0.0042,
+      "transferBytes": 385464
     },
     {
       "template": "contact",
@@ -283,7 +283,7 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 772,
+      "lcpMs": 764,
       "cls": 0,
       "transferBytes": 175642
     },
@@ -291,7 +291,7 @@
       "template": "contact",
       "path": "/contact/",
       "formFactor": "desktop",
-      "performance": 93,
+      "performance": 92,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
@@ -305,13 +305,13 @@
       "template": "quote",
       "path": "/request-a-quote/",
       "formFactor": "mobile",
-      "performance": 100,
+      "performance": 99,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1443,
+      "lcpMs": 1438,
       "cls": 0,
       "transferBytes": 163168
     },
@@ -325,7 +325,7 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1437,
+      "lcpMs": 1451,
       "cls": 0,
       "transferBytes": 157122
     }

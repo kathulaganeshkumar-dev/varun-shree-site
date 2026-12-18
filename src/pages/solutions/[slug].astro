@@ -1,7 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ResponsivePhoto from '../../components/ResponsivePhoto.astro';
-import TwoPathCta from '../../components/TwoPathCta.astro';
 import {
   faqs,
   getPageMeta,
@@ -49,13 +48,6 @@ const matchedFaqs =
         .slice(0, 3);
 
 const parentPillar = kind === 'service' ? pillarBySlug.get(item.pillarSlug) : null;
-const isMaintenanceService = kind === 'service' && item.ctaType === 'maintenance_repair';
-const primaryCtaHref = isMaintenanceService
-  ? `/service-request/?topic=${encodeURIComponent(item.slug)}`
-  : `/request-a-quote/?topic=${encodeURIComponent(item.slug)}`;
-const primaryCtaLabel = isMaintenanceService
-  ? 'Raise a service request'
-  : 'Request a quote';
 ---
 <BaseLayout
   title={meta.title}
@@ -74,14 +66,6 @@ const primaryCtaLabel = isMaintenanceService
             <h1 id="pillar-h1">{meta.h1}</h1>
             <p class="mt-md">{item.shortSummary}</p>
             <p>{item.heroLead}</p>
-            <div class="btn-row mt-md">
-              <a class="btn btn-primary" href={`/request-a-quote/?topic=${encodeURIComponent(item.slug)}`}>
-                Request a quote
-              </a>
-              <a class="btn btn-secondary" href={`/service-request/?topic=${encodeURIComponent(item.slug)}`}>
-                Raise a service request
-              </a>
-            </div>
           </div>
 
           <div>
@@ -223,7 +207,29 @@ const primaryCtaLabel = isMaintenanceService
         </section>
       )}
 
-      <TwoPathCta topicSlug={item.slug} />
+      <section class={matchedFaqs.length > 0 ? 'band band-white' : 'band band-mist'} aria-labelledby="pillar-coordination-title">
+        <div class="container split-grid">
+          <div>
+            <h2 id="pillar-coordination-title">Technical coordination across {site.serviceArea}</h2>
+            <p class="mt-sm">
+              Planning hardware specifications, campus installations or ongoing service coverage starts with direct scoping with the {site.shortName} engineering office in Moosapet, Hyderabad.
+            </p>
+          </div>
+          <div class="info-block">
+            <h3>Direct office contact</h3>
+            <p>{site.address.full}</p>
+            <p>
+              Telephone:{' '}
+              {site.phones.map((phone, idx) => (
+                <Fragment>
+                  {idx > 0 ? ', ' : ''}
+                  <a href={`tel:${phone.href}`}>{phone.display}</a>
+                </Fragment>
+              ))}
+            </p>
+          </div>
+        </div>
+      </section>
     </>
   ) : (
     <>
@@ -235,21 +241,6 @@ const primaryCtaLabel = isMaintenanceService
             <p>
               Supported across {site.serviceArea} by the {site.shortName} technical engineering team.
             </p>
-            <div class="btn-row mt-md">
-              <a class="btn btn-primary" href={primaryCtaHref}>
-                {primaryCtaLabel}
-              </a>
-              <a
-                class="btn btn-secondary"
-                href={
-                  isMaintenanceService
-                    ? `/request-a-quote/?topic=${encodeURIComponent(item.slug)}`
-                    : `/service-request/?topic=${encodeURIComponent(item.slug)}`
-                }
-              >
-                {isMaintenanceService ? 'Request new hardware quote' : 'Service existing equipment'}
-              </a>
-            </div>
           </div>
 
           <div>
@@ -338,15 +329,12 @@ const primaryCtaLabel = isMaintenanceService
               </div>
             ) : (
               <div class="info-block">
-                <h3>Ready to proceed</h3>
+                <h3>Direct engineering coordination</h3>
                 <p>
-                  Share unit counts, building layout or current equipment details using the pre-selected {item.name} enquiry link.
+                  For {item.name.toLowerCase()} requirements, share site asset counts, room dimensions or equipment details with our Moosapet, Hyderabad office on{' '}
+                  <a href={`tel:${site.phones[0].href}`}>{site.phones[0].display}</a> or{' '}
+                  <a href={`tel:${site.phones[1].href}`}>{site.phones[1].display}</a>.
                 </p>
-                <div class="btn-row mt-md">
-                  <a class="btn btn-primary" href={primaryCtaHref}>
-                    {primaryCtaLabel}
-                  </a>
-                </div>
               </div>
             )}
           </div>
@@ -376,7 +364,29 @@ const primaryCtaLabel = isMaintenanceService
         </section>
       )}
 
-      <TwoPathCta topicSlug={item.slug} />
+      <section class={matchedFaqs.length > 0 ? 'band band-white' : 'band band-mist'} aria-labelledby="service-coordination-title">
+        <div class="container split-grid">
+          <div>
+            <h2 id="service-coordination-title">Regional delivery and maintenance office</h2>
+            <p class="mt-sm">
+              Equipment sourcing, on-site setup and maintenance scheduling for {item.name.toLowerCase()} across {site.serviceArea} are coordinated directly through the {site.shortName} engineering desk.
+            </p>
+          </div>
+          <div class="info-block">
+            <h3>Moosapet, Hyderabad office</h3>
+            <p>{site.address.full}</p>
+            <p>
+              Telephone:{' '}
+              {site.phones.map((phone, idx) => (
+                <Fragment>
+                  {idx > 0 ? ', ' : ''}
+                  <a href={`tel:${phone.href}`}>{phone.display}</a>
+                </Fragment>
+              ))}
+            </p>
+          </div>
+        </div>
+      </section>
     </>
   )}
 </BaseLayout>
