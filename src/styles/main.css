@@ -924,51 +924,62 @@ a:hover {
 }
 
 .hero-subtitle {
-  margin-top: 1rem;
+  margin-top: 0.9rem;
   font-size: clamp(1.08rem, 1rem + 0.45vw, 1.32rem);
-  color: var(--ink-soft);
+  font-weight: 500;
+  color: var(--purple-700);
   max-width: 54ch;
 }
 
-.visitor-paths {
-  display: grid;
-  gap: 1rem;
-  margin-top: 1.85rem;
+.hero-narrative {
+  margin-top: 1.35rem;
+  max-width: 58ch;
 }
 
-@media (min-width: 640px) {
-  .visitor-paths {
+.hero-narrative p {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.hero-narrative p + p {
+  margin-top: 0.85rem;
+}
+
+.hero-pillars-summary {
+  display: grid;
+  gap: 1rem 1.75rem;
+  margin: 1.4rem 0 0;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--border-hairline);
+}
+
+@media (min-width: 600px) {
+  .hero-pillars-summary {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-.path-panel {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 1.25rem;
-  background-color: var(--mist-50);
-  border: 1.5px solid var(--border-strong);
-  border-top: 4px solid var(--purple-700);
-  border-radius: var(--radius-sm);
-}
-
-.path-panel-primary {
-  background-color: var(--white);
-  border-top-color: var(--orange-500);
-}
-
-.path-panel h2 {
-  font-size: 1.12rem;
-  line-height: 1.25;
+.hero-pillars-summary dt {
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  font-weight: 700;
   color: var(--ink);
 }
 
-.path-panel p {
-  font-size: 0.94rem;
+.hero-pillars-summary dd {
+  margin: 0.25rem 0 0;
+  font-size: 0.91rem;
+  line-height: 1.5;
   color: var(--ink-soft);
-  margin: 0.4rem 0 0;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
 }
 
 /* Layered Technology Stack */
