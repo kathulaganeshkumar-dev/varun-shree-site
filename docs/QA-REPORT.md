@@ -9,7 +9,7 @@ Build evaluated: `dist/` generated via `npm run build:preview` on `2026-12-18` (
 Status: PASS (0 failures)
 
 - **Pages verified**: 43 (`41` indexable + `/404.html` + `/thank-you/`)
-- **Total main-content words**: 18,629 words across site (Home: 951; About: 525; Pillars: 626 to 747; Services: 351 to 552; Sectors: 380 to 460)
+- **Total main-content words**: 18,573 words across site (Home: 895; About: 525; Pillars: 626 to 747; Services: 351 to 552; Sectors: 380 to 460)
 - **Symbol, emoji and typography scan**: 0 banned Unicode characters, 0 emojis, 0 ampersands in visible copy or alt text, 0 decorative arrow or bar sequences, 0 inline `style` attributes or inline executable scripts (strict CSP compatible)
 - **Sitemap checks**:
   - `dist/sitemap.xml`: valid sitemaps.org 0.9 XML containing all `41` indexable URLs, no query parameters, no duplicates, no `noindex` URLs
@@ -67,20 +67,20 @@ Tested routes: `/`, `/solutions/it-infrastructure/`, `/solutions/cctv-surveillan
 
 | Template | Path | Form Factor | Performance | Accessibility | Best Practices | Technical SEO Audits | Preview Noindex Active | LCP (ms) | CLS | Transfer (bytes) |
 |---|---|---|---:|---:|---:|---|---|---:|---:|---:|
-| Home | `/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 770 | 0.0000 | 404,528 |
-| Home | `/` | Desktop | 99 | 100 | 100 | 100% pass | Yes (score 69) | 783 | 0.0000 | 470,928 |
-| Pillar | `/solutions/it-infrastructure/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,365 | 0.0000 | 159,712 |
-| Pillar | `/solutions/it-infrastructure/` | Desktop | 95 | 100 | 100 | 100% pass | Yes (score 69) | 1,293 | 0.0000 | 151,560 |
-| Service | `/solutions/cctv-surveillance/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,215 | 0.0000 | 144,400 |
-| Service | `/solutions/cctv-surveillance/` | Desktop | 95 | 100 | 100 | 100% pass | Yes (score 69) | 1,206 | 0.0000 | 137,736 |
-| Sector | `/sectors/government/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,519 | 0.0000 | 229,145 |
-| Sector | `/sectors/government/` | Desktop | 94 | 100 | 100 | 100% pass | Yes (score 69) | 1,368 | 0.0000 | 324,573 |
-| Clients | `/clients/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,144 | 0.0000 | 389,404 |
-| Clients | `/clients/` | Desktop | 98 | 100 | 100 | 100% pass | Yes (score 69) | 1,082 | 0.0030 | 385,636 |
-| Contact | `/contact/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 765 | 0.0000 | 175,642 |
-| Contact | `/contact/` | Desktop | 93 | 100 | 100 | 100% pass | Yes (score 69) | 1,433 | 0.0000 | 158,248 |
-| Request a Quote | `/request-a-quote/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,440 | 0.0000 | 163,168 |
-| Request a Quote | `/request-a-quote/` | Desktop | 93 | 100 | 100 | 100% pass | Yes (score 69) | 1,434 | 0.0000 | 157,122 |
+| Home | `/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 770 | 0.0000 | 404,384 |
+| Home | `/` | Desktop | 98 | 100 | 100 | 100% pass | Yes (score 69) | 779 | 0.0000 | 470,784 |
+| Pillar | `/solutions/it-infrastructure/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,378 | 0.0000 | 159,712 |
+| Pillar | `/solutions/it-infrastructure/` | Desktop | 96 | 100 | 100 | 100% pass | Yes (score 69) | 1,287 | 0.0000 | 151,560 |
+| Service | `/solutions/cctv-surveillance/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,225 | 0.0000 | 144,400 |
+| Service | `/solutions/cctv-surveillance/` | Desktop | 97 | 100 | 100 | 100% pass | Yes (score 69) | 1,141 | 0.0000 | 137,736 |
+| Sector | `/sectors/government/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,520 | 0.0000 | 229,145 |
+| Sector | `/sectors/government/` | Desktop | 96 | 100 | 100 | 100% pass | Yes (score 69) | 1,363 | 0.0000 | 324,573 |
+| Clients | `/clients/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,148 | 0.0000 | 389,404 |
+| Clients | `/clients/` | Desktop | 98 | 100 | 100 | 100% pass | Yes (score 69) | 1,074 | 0.0022 | 385,636 |
+| Contact | `/contact/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 772 | 0.0000 | 175,642 |
+| Contact | `/contact/` | Desktop | 93 | 100 | 100 | 100% pass | Yes (score 69) | 1,437 | 0.0000 | 158,248 |
+| Request a Quote | `/request-a-quote/` | Mobile | 100 | 100 | 100 | 100% pass | Yes (score 69) | 1,443 | 0.0000 | 163,168 |
+| Request a Quote | `/request-a-quote/` | Desktop | 92 | 100 | 100 | 100% pass | Yes (score 69) | 1,437 | 0.0000 | 157,122 |
 
 Note on SEO score: Preview builds intentionally output `<meta name="robots" content="noindex, nofollow">` and `Disallow: /` in `robots.txt` per project specification Section 6 so incomplete placeholder data is never indexed. Lighthouse deducts 31 points specifically for the `is-crawlable` audit in preview mode; all other weighted SEO audits (`document-title`, `meta-description`, `canonical`, `link-text`, `crawlable-anchors`, `font-size`, `http-status-code`, structured data) scored 100% across all 14 runs.
 

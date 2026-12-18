@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T08:55:58.697Z",
+  "timestamp": "2026-12-18T09:01:16.097Z",
   "playwright": {
     "responsiveChecks": 77,
     "axeAudits": [
@@ -145,21 +145,21 @@
       "previewNoindexActive": true,
       "lcpMs": 770,
       "cls": 0,
-      "transferBytes": 404528
+      "transferBytes": 404384
     },
     {
       "template": "home",
       "path": "/",
       "formFactor": "desktop",
-      "performance": 99,
+      "performance": 98,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 783,
+      "lcpMs": 779,
       "cls": 0,
-      "transferBytes": 470928
+      "transferBytes": 470784
     },
     {
       "template": "pillar",
@@ -171,7 +171,7 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1365,
+      "lcpMs": 1378,
       "cls": 0,
       "transferBytes": 159712
     },
@@ -179,13 +179,13 @@
       "template": "pillar",
       "path": "/solutions/it-infrastructure/",
       "formFactor": "desktop",
-      "performance": 95,
+      "performance": 96,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1293,
+      "lcpMs": 1287,
       "cls": 0,
       "transferBytes": 151560
     },
@@ -199,7 +199,7 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1215,
+      "lcpMs": 1225,
       "cls": 0,
       "transferBytes": 144400
     },
@@ -207,13 +207,13 @@
       "template": "service",
       "path": "/solutions/cctv-surveillance/",
       "formFactor": "desktop",
-      "performance": 95,
+      "performance": 97,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1206,
+      "lcpMs": 1141,
       "cls": 0,
       "transferBytes": 137736
     },
@@ -227,7 +227,7 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1519,
+      "lcpMs": 1520,
       "cls": 0,
       "transferBytes": 229145
     },
@@ -235,13 +235,13 @@
       "template": "sector",
       "path": "/sectors/government/",
       "formFactor": "desktop",
-      "performance": 94,
+      "performance": 96,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1368,
+      "lcpMs": 1363,
       "cls": 0,
       "transferBytes": 324573
     },
@@ -255,7 +255,7 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1144,
+      "lcpMs": 1148,
       "cls": 0,
       "transferBytes": 389404
     },
@@ -269,8 +269,8 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1082,
-      "cls": 0.003,
+      "lcpMs": 1074,
+      "cls": 0.0022,
       "transferBytes": 385636
     },
     {
@@ -283,7 +283,7 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 765,
+      "lcpMs": 772,
       "cls": 0,
       "transferBytes": 175642
     },
@@ -297,7 +297,7 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1433,
+      "lcpMs": 1437,
       "cls": 0,
       "transferBytes": 158248
     },
@@ -311,7 +311,7 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1440,
+      "lcpMs": 1443,
       "cls": 0,
       "transferBytes": 163168
     },
@@ -319,13 +319,13 @@
       "template": "quote",
       "path": "/request-a-quote/",
       "formFactor": "desktop",
-      "performance": 93,
+      "performance": 92,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1434,
+      "lcpMs": 1437,
       "cls": 0,
       "transferBytes": 157122
     }
