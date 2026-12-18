@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T08:25:15.196Z",
+  "timestamp": "2026-12-18T08:31:36.539Z",
   "playwright": {
     "responsiveChecks": 77,
     "axeAudits": [
@@ -86,7 +86,7 @@
       "mobileDrawerOpenAndEsc": true,
       "desktopMegaMenuHover": true,
       "heroContentReady": true,
-      "marqueePauseToggle": true,
+      "marqueeHoverAndOriginalColor": true,
       "topicPrefillAndFormValidation": true
     },
     "noJsCheck": {
@@ -143,9 +143,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 772,
+      "lcpMs": 768,
       "cls": 0,
-      "transferBytes": 379766
+      "transferBytes": 379506
     },
     {
       "template": "home",
@@ -157,23 +157,23 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 832,
+      "lcpMs": 843,
       "cls": 0,
-      "transferBytes": 440618
+      "transferBytes": 440358
     },
     {
       "template": "pillar",
       "path": "/solutions/it-infrastructure/",
       "formFactor": "mobile",
-      "performance": 100,
+      "performance": 99,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1450,
+      "lcpMs": 1449,
       "cls": 0,
-      "transferBytes": 160398
+      "transferBytes": 160178
     },
     {
       "template": "pillar",
@@ -185,9 +185,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1375,
+      "lcpMs": 1372,
       "cls": 0,
-      "transferBytes": 152246
+      "transferBytes": 152026
     },
     {
       "template": "service",
@@ -199,9 +199,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1286,
+      "lcpMs": 1296,
       "cls": 0,
-      "transferBytes": 145088
+      "transferBytes": 144867
     },
     {
       "template": "service",
@@ -213,9 +213,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1136,
+      "lcpMs": 1138,
       "cls": 0,
-      "transferBytes": 138424
+      "transferBytes": 138203
     },
     {
       "template": "sector",
@@ -227,9 +227,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1520,
+      "lcpMs": 1516,
       "cls": 0,
-      "transferBytes": 229833
+      "transferBytes": 229612
     },
     {
       "template": "sector",
@@ -241,9 +241,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1363,
+      "lcpMs": 1364,
       "cls": 0,
-      "transferBytes": 325261
+      "transferBytes": 325040
     },
     {
       "template": "clients",
@@ -255,23 +255,23 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1138,
+      "lcpMs": 1141,
       "cls": 0,
-      "transferBytes": 390132
+      "transferBytes": 389870
     },
     {
       "template": "clients",
       "path": "/clients/",
       "formFactor": "desktop",
-      "performance": 98,
+      "performance": 95,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1073,
-      "cls": 0.0016,
-      "transferBytes": 386364
+      "lcpMs": 1157,
+      "cls": 0.0029,
+      "transferBytes": 386102
     },
     {
       "template": "contact",
@@ -283,23 +283,23 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 765,
+      "lcpMs": 764,
       "cls": 0,
-      "transferBytes": 176329
+      "transferBytes": 176109
     },
     {
       "template": "contact",
       "path": "/contact/",
       "formFactor": "desktop",
-      "performance": 92,
+      "performance": 90,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1511,
+      "lcpMs": 1510,
       "cls": 0,
-      "transferBytes": 158935
+      "transferBytes": 158715
     },
     {
       "template": "quote",
@@ -311,9 +311,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1442,
+      "lcpMs": 1438,
       "cls": 0,
-      "transferBytes": 163854
+      "transferBytes": 163634
     },
     {
       "template": "quote",
@@ -325,9 +325,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1434,
+      "lcpMs": 1435,
       "cls": 0,
-      "transferBytes": 157808
+      "transferBytes": 157588
     }
   ],
   "issues": []

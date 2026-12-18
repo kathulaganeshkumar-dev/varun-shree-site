@@ -258,18 +258,7 @@
     });
   });
 
-  /* 3. Client Logo Marquee Pause Toggle */
-  const marqueeToggle = document.querySelector('[data-marquee-toggle]');
-  const marqueeViewport = document.querySelector('[data-marquee-viewport]');
-  if (marqueeToggle && marqueeViewport) {
-    marqueeToggle.addEventListener('click', function () {
-      const paused = marqueeViewport.classList.toggle('is-paused');
-      marqueeToggle.setAttribute('aria-pressed', String(paused));
-      marqueeToggle.textContent = paused ? 'Resume' : 'Pause';
-    });
-  }
-
-  /* 5. Count-up Verified Figures (runs once when visible unless reduced motion) */
+  /* 3. Count-up Verified Figures (runs once when visible unless reduced motion) */
   const countEls = Array.from(document.querySelectorAll('[data-count-target]'));
   if (countEls.length > 0 && !prefersReduced && 'IntersectionObserver' in window) {
     const observer = new IntersectionObserver(

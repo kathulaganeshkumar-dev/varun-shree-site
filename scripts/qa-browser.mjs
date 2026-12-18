@@ -308,11 +308,13 @@ async function runPlaywrightQa(origin) {
     report.interactions.heroContentReady = heroNarrativeVisible && heroActionsVisible === 2;
     if (!report.interactions.heroContentReady) issues.push('Hero narrative or action buttons missing on desktop');
 
-    const marqueeBtn = deskPage.locator('[data-marquee-toggle]');
-    await marqueeBtn.click();
-    const pausedState = await marqueeBtn.getAttribute('aria-pressed');
-    report.interactions.marqueePauseToggle = pausedState === 'true';
-    if (!report.interactions.marqueePauseToggle) issues.push('Marquee pause toggle failed');
+    await deskPage.locator('[data-marquee-viewport]').hover();
+    const marqueePlayState = await deskPage.locator('.marquee-track').evaluate((el) => getComputedStyle(el).animationPlayState);
+    const clientLogoFilter = await deskPage.locator('.client-tile img').first().evaluate((el) => getComputedStyle(el).filter);
+    report.interactions.marqueeHoverAndOriginalColor = marqueePlayState === 'paused' && clientLogoFilter === 'none';
+    if (!report.interactions.marqueeHoverAndOriginalColor) {
+      issues.push(`Marquee hover pause or full-color check failed (playState=${marqueePlayState}, filter=${clientLogoFilter})`);
+    }
 
     // Topic prefill + validation on quote form
     await deskPage.goto(`${origin}/request-a-quote/?topic=cctv-surveillance`, { waitUntil: 'networkidle' });

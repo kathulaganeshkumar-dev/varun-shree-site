@@ -997,20 +997,6 @@ a:hover {
   gap: 0.85rem;
 }
 
-.marquee-toggle {
-  min-height: 44px;
-  min-width: 88px;
-  padding: 0.45rem 0.9rem;
-  background-color: var(--white);
-  color: var(--purple-700);
-  border: 1.5px solid var(--purple-700);
-  border-radius: var(--radius-sm);
-  font-family: var(--font-body);
-  font-size: 0.9rem;
-  font-weight: 650;
-  cursor: pointer;
-}
-
 .marquee-viewport {
   overflow: hidden;
   position: relative;
@@ -1023,7 +1009,6 @@ a:hover {
   animation: marqueeScroll 54s linear infinite;
 }
 
-.marquee-viewport.is-paused .marquee-track,
 .marquee-viewport:hover .marquee-track,
 .marquee-viewport:focus-within .marquee-track {
   animation-play-state: paused;
@@ -1049,6 +1034,12 @@ a:hover {
   border: 1px solid var(--border-hairline);
   border-radius: var(--radius-sm);
   flex-shrink: 0;
+  transition: border-color 160ms ease-out;
+}
+
+.client-tile:hover,
+.client-tile:focus-within {
+  border-color: var(--purple-700);
 }
 
 .client-tile img {
@@ -1057,15 +1048,6 @@ a:hover {
   width: auto;
   height: auto;
   object-fit: contain;
-  filter: grayscale(85%) contrast(92%);
-  transition-property: filter, transform;
-  transition-duration: 180ms;
-  transition-timing-function: ease-out;
-}
-
-.client-tile:hover img,
-.client-tile:focus-within img {
-  filter: grayscale(0%) contrast(100%);
 }
 
 /* Client logo wall grid on /clients/ and sector pages */
@@ -1103,15 +1085,6 @@ a:hover {
   width: auto;
   height: auto;
   object-fit: contain;
-  filter: grayscale(85%) contrast(94%);
-  transition-property: filter;
-  transition-duration: 180ms;
-  transition-timing-function: ease-out;
-}
-
-.client-wall-tile:hover img,
-.client-wall-tile:focus-within img {
-  filter: grayscale(0%) contrast(100%);
 }
 
 /* Verified Figures Band */
