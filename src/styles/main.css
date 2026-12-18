@@ -145,7 +145,7 @@ ol {
 
 a {
   color: var(--purple-700);
-  text-underline-offset: 0.2em;
+  text-decoration: none;
   transition-property: color, background-color, border-color;
   transition-duration: 160ms;
   transition-timing-function: ease-out;
@@ -153,6 +153,13 @@ a {
 
 a:hover {
   color: var(--purple-900);
+}
+
+p a:not(.btn):not(.link-action),
+label a:not(.btn) {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
 }
 
 :focus-visible {
@@ -325,9 +332,12 @@ a:hover {
   min-height: 44px;
   font-weight: 650;
   color: var(--purple-700);
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 0.25em;
+  text-decoration: none;
+}
+
+.link-action:hover,
+.link-action:focus-visible {
+  color: var(--purple-900);
 }
 
 .band-white .link-action-warm {
@@ -501,13 +511,19 @@ a:hover {
     min-height: 44px;
     display: inline-flex;
     align-items: center;
-    padding-inline: 0.35rem;
+    padding-inline: 0.6rem;
+    border-radius: 8px;
     font-size: 0.9rem;
     font-weight: 600;
     color: var(--purple-700);
-    text-decoration: underline;
-    text-underline-offset: 0.22em;
+    text-decoration: none;
     white-space: nowrap;
+  }
+
+  .header-quiet-link:hover,
+  .header-quiet-link:focus-visible {
+    background-color: var(--mist-50);
+    color: var(--purple-900);
   }
 
   .header-cta {
@@ -1127,7 +1143,7 @@ a:hover {
 }
 
 .editorial-row-title:hover {
-  text-decoration: underline;
+  color: var(--purple-900);
 }
 
 .editorial-row-desc {
