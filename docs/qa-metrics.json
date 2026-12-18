@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T08:37:59.891Z",
+  "timestamp": "2026-12-18T08:43:15.680Z",
   "playwright": {
     "responsiveChecks": 77,
     "axeAudits": [
@@ -137,29 +137,29 @@
       "template": "home",
       "path": "/",
       "formFactor": "mobile",
-      "performance": 95,
+      "performance": 97,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 766,
+      "lcpMs": 769,
       "cls": 0,
-      "transferBytes": 404802
+      "transferBytes": 404491
     },
     {
       "template": "home",
       "path": "/",
       "formFactor": "desktop",
-      "performance": 98,
+      "performance": 92,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 859,
+      "lcpMs": 856,
       "cls": 0,
-      "transferBytes": 471202
+      "transferBytes": 470891
     },
     {
       "template": "pillar",
@@ -171,7 +171,7 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1365,
+      "lcpMs": 1363,
       "cls": 0,
       "transferBytes": 159672
     },
@@ -179,13 +179,13 @@
       "template": "pillar",
       "path": "/solutions/it-infrastructure/",
       "formFactor": "desktop",
-      "performance": 96,
+      "performance": 95,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1284,
+      "lcpMs": 1293,
       "cls": 0,
       "transferBytes": 151520
     },
@@ -199,7 +199,7 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1226,
+      "lcpMs": 1222,
       "cls": 0,
       "transferBytes": 144361
     },
@@ -207,13 +207,13 @@
       "template": "service",
       "path": "/solutions/cctv-surveillance/",
       "formFactor": "desktop",
-      "performance": 97,
+      "performance": 95,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1136,
+      "lcpMs": 1220,
       "cls": 0,
       "transferBytes": 137697
     },
@@ -227,7 +227,7 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1514,
+      "lcpMs": 1517,
       "cls": 0,
       "transferBytes": 229105
     },
@@ -235,13 +235,13 @@
       "template": "sector",
       "path": "/sectors/government/",
       "formFactor": "desktop",
-      "performance": 95,
+      "performance": 96,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1365,
+      "lcpMs": 1366,
       "cls": 0,
       "transferBytes": 324533
     },
@@ -255,7 +255,7 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1143,
+      "lcpMs": 1142,
       "cls": 0,
       "transferBytes": 389363
     },
@@ -269,8 +269,8 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1068,
-      "cls": 0.0022,
+      "lcpMs": 1076,
+      "cls": 0.0029,
       "transferBytes": 385595
     },
     {
@@ -283,7 +283,7 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 760,
+      "lcpMs": 761,
       "cls": 0,
       "transferBytes": 175602
     },
@@ -291,13 +291,13 @@
       "template": "contact",
       "path": "/contact/",
       "formFactor": "desktop",
-      "performance": 93,
+      "performance": 92,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1432,
+      "lcpMs": 1435,
       "cls": 0,
       "transferBytes": 158208
     },
@@ -305,13 +305,13 @@
       "template": "quote",
       "path": "/request-a-quote/",
       "formFactor": "mobile",
-      "performance": 100,
+      "performance": 99,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1444,
+      "lcpMs": 1443,
       "cls": 0,
       "transferBytes": 163128
     },
@@ -325,7 +325,7 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1433,
+      "lcpMs": 1435,
       "cls": 0,
       "transferBytes": 157082
     }
