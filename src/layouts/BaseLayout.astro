@@ -2,7 +2,6 @@
 import '../styles/main.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import MobileBar from '../components/MobileBar.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import {
   absoluteUrl,
@@ -108,7 +107,6 @@ const bingVerification = isConfirmed(site.bingSiteVerification) ? site.bingSiteV
       <slot />
     </main>
     <Footer />
-    <MobileBar />
     <script src="/js/site.js" defer></script>
   </body>
 </html>

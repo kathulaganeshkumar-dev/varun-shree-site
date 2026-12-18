@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T18:27:16.532Z",
+  "timestamp": "2026-12-18T18:33:31.431Z",
   "playwright": {
     "responsiveChecks": 77,
     "axeAudits": [
@@ -148,7 +148,7 @@
       "previewNoindexActive": true,
       "lcpMs": 766,
       "cls": 0,
-      "transferBytes": 410418
+      "transferBytes": 410274
     },
     {
       "template": "home",
@@ -160,9 +160,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 765,
+      "lcpMs": 800,
       "cls": 0,
-      "transferBytes": 501003
+      "transferBytes": 500859
     },
     {
       "template": "pillar",
@@ -174,9 +174,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1356,
+      "lcpMs": 1368,
       "cls": 0,
-      "transferBytes": 204491
+      "transferBytes": 204353
     },
     {
       "template": "pillar",
@@ -188,9 +188,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1209,
+      "lcpMs": 1211,
       "cls": 0,
-      "transferBytes": 169535
+      "transferBytes": 169397
     },
     {
       "template": "service",
@@ -202,9 +202,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1289,
+      "lcpMs": 1290,
       "cls": 0,
-      "transferBytes": 173139
+      "transferBytes": 172994
     },
     {
       "template": "service",
@@ -216,9 +216,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1132,
+      "lcpMs": 1136,
       "cls": 0,
-      "transferBytes": 159057
+      "transferBytes": 158912
     },
     {
       "template": "sector",
@@ -230,9 +230,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 2036,
+      "lcpMs": 2041,
       "cls": 0,
-      "transferBytes": 301488
+      "transferBytes": 301367
     },
     {
       "template": "sector",
@@ -244,9 +244,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1659,
+      "lcpMs": 1665,
       "cls": 0,
-      "transferBytes": 343108
+      "transferBytes": 342987
     },
     {
       "template": "clients",
@@ -258,9 +258,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1136,
+      "lcpMs": 1139,
       "cls": 0,
-      "transferBytes": 389692
+      "transferBytes": 389549
     },
     {
       "template": "clients",
@@ -272,9 +272,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1062,
-      "cls": 0.004,
-      "transferBytes": 385924
+      "lcpMs": 1067,
+      "cls": 0.0061,
+      "transferBytes": 385781
     },
     {
       "template": "contact",
@@ -286,37 +286,37 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 759,
+      "lcpMs": 799,
       "cls": 0,
-      "transferBytes": 176063
+      "transferBytes": 175938
     },
     {
       "template": "contact",
       "path": "/contact/",
       "formFactor": "desktop",
-      "performance": 94,
+      "performance": 93,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1432,
+      "lcpMs": 1436,
       "cls": 0,
-      "transferBytes": 158669
+      "transferBytes": 158544
     },
     {
       "template": "quote",
       "path": "/request-a-quote/",
       "formFactor": "mobile",
-      "performance": 100,
+      "performance": 98,
       "accessibility": 100,
       "bestPractices": 100,
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1443,
+      "lcpMs": 1436,
       "cls": 0,
-      "transferBytes": 163637
+      "transferBytes": 163500
     },
     {
       "template": "quote",
@@ -328,9 +328,9 @@
       "seoPreviewScore": 69,
       "seoTechnical100": true,
       "previewNoindexActive": true,
-      "lcpMs": 1441,
+      "lcpMs": 1436,
       "cls": 0,
-      "transferBytes": 157591
+      "transferBytes": 157454
     }
   ],
   "issues": []
