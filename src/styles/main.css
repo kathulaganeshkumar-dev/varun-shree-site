@@ -73,6 +73,26 @@ body {
   color: var(--ink);
   background-color: var(--white);
   overflow-x: clip;
+  cursor: default;
+}
+
+a,
+a *,
+button,
+button *,
+summary,
+summary *,
+[role="button"],
+select,
+input[type="checkbox"],
+input[type="radio"],
+input[type="file"] {
+  cursor: pointer;
+}
+
+input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]):not([type="file"]),
+textarea {
+  cursor: text;
 }
 
 body.nav-open {
