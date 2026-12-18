@@ -304,9 +304,9 @@ async function runPlaywrightQa(origin) {
     }
 
     const heroNarrativeVisible = await deskPage.isVisible('.hero-narrative');
-    const heroActionsVisible = await deskPage.locator('.hero-actions a').count();
-    report.interactions.heroContentReady = heroNarrativeVisible && heroActionsVisible === 2;
-    if (!report.interactions.heroContentReady) issues.push('Hero narrative or action buttons missing on desktop');
+    const heroHeadingVisible = await deskPage.isVisible('#home-hero-title');
+    report.interactions.heroContentReady = heroNarrativeVisible && heroHeadingVisible;
+    if (!report.interactions.heroContentReady) issues.push('Hero heading or narrative missing on desktop');
 
     await deskPage.locator('[data-marquee-viewport]').hover();
     const marqueePlayState = await deskPage.locator('.marquee-track').evaluate((el) => getComputedStyle(el).animationPlayState);
