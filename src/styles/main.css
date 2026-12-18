@@ -1033,12 +1033,6 @@ label a:not(.btn) {
   border: 1px solid var(--border-hairline);
   border-radius: var(--radius-sm);
   flex-shrink: 0;
-  transition: border-color 160ms ease-out;
-}
-
-.client-tile:hover,
-.client-tile:focus-within {
-  border-color: var(--purple-700);
 }
 
 .client-tile img {
@@ -1068,14 +1062,6 @@ label a:not(.btn) {
   border: 1px solid var(--border-hairline);
   border-radius: var(--radius-sm);
   text-align: center;
-  transition-property: border-color;
-  transition-duration: 160ms;
-  transition-timing-function: ease-out;
-}
-
-.client-wall-tile:hover,
-.client-wall-tile:focus-within {
-  border-color: var(--purple-700);
 }
 
 .client-wall-tile img {
