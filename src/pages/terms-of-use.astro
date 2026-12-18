@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import AddressLink from '../components/AddressLink.astro';
 import { getPageMeta, site } from '../lib/siteData';
 
 const meta = getPageMeta('/terms-of-use/');
@@ -14,7 +15,7 @@ const meta = getPageMeta('/terms-of-use/');
     <div class="container">
       <h1 id="terms-h1">{meta.h1}</h1>
       <p class="text-soft mt-sm">
-        Published by {site.legalName}, {site.address.full}.
+        Published by {site.legalName}, <AddressLink inline={true} />.
       </p>
 
       <h2 class="mt-lg">1. General information</h2>

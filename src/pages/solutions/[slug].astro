@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ResponsivePhoto from '../../components/ResponsivePhoto.astro';
+import AddressLink from '../../components/AddressLink.astro';
 import {
   faqs,
   getPageMeta,
@@ -217,7 +218,7 @@ const parentPillar = kind === 'service' ? pillarBySlug.get(item.pillarSlug) : nu
           </div>
           <div class="info-block">
             <h3>Direct office contact</h3>
-            <p>{site.address.full}</p>
+            <p><AddressLink /></p>
             <p>
               Telephone:{' '}
               {site.phones.map((phone, idx) => (
@@ -374,7 +375,7 @@ const parentPillar = kind === 'service' ? pillarBySlug.get(item.pillarSlug) : nu
           </div>
           <div class="info-block">
             <h3>Moosapet, Hyderabad office</h3>
-            <p>{site.address.full}</p>
+            <p><AddressLink /></p>
             <p>
               Telephone:{' '}
               {site.phones.map((phone, idx) => (

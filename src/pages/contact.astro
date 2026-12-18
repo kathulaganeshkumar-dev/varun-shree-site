@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import ResponsivePhoto from '../components/ResponsivePhoto.astro';
 import QuoteForm from '../components/QuoteForm.astro';
 import EmailSlot from '../components/EmailSlot.astro';
+import AddressLink from '../components/AddressLink.astro';
 import { getLocalBusinessJsonLd, getPageMeta, isConfirmed, site } from '../lib/siteData';
 
 const meta = getPageMeta('/contact/');
@@ -27,7 +28,7 @@ const hasHours = isConfirmed(site.businessHours);
 
         <div class="info-block mt-md">
           <h2>Office address and telephone</h2>
-          <p class="mt-sm">{site.address.full}</p>
+          <p class="mt-sm"><AddressLink /></p>
           <p>
             Telephone: {site.phones.map((phone, idx) => (
               <Fragment>{idx > 0 ? ', ' : ''}<a href={`tel:${phone.href}`}>{phone.display}</a></Fragment>

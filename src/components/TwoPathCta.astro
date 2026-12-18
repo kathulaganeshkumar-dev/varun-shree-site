@@ -1,5 +1,6 @@
 ---
 import { site } from '../lib/siteData';
+import AddressLink from './AddressLink.astro';
 
 interface Props {
   topicSlug?: string;
@@ -29,7 +30,7 @@ const serviceHref = topicSlug ? `/service-request/?topic=${encodeURIComponent(to
       </div>
       <div>
         <h3>Direct office contact</h3>
-        <p>{site.address.full}</p>
+        <p><AddressLink /></p>
         <p>
           Telephone: {site.phones.map((phone, idx) => (
             <Fragment>{idx > 0 ? ', ' : ''}<a href={`tel:${phone.href}`}>{phone.display}</a></Fragment>

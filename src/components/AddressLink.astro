@@ -1,0 +1,16 @@
+---
+import { site } from '../lib/siteData';
+
+interface Props {
+  inline?: boolean;
+}
+
+const { inline = false } = Astro.props;
+---
+<a
+  class={inline ? 'address-link-inline' : 'address-link'}
+  href={site.address.mapUrl}
+  target="_blank"
+  rel="noopener noreferrer"
+  title="Open Moosapet, Hyderabad office location in Google Maps"
+>{site.address.full}</a>

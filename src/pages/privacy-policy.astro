@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import EmailSlot from '../components/EmailSlot.astro';
+import AddressLink from '../components/AddressLink.astro';
 import { getPageMeta, site } from '../lib/siteData';
 
 const meta = getPageMeta('/privacy-policy/');
@@ -15,7 +16,7 @@ const meta = getPageMeta('/privacy-policy/');
     <div class="container">
       <h1 id="privacy-h1">{meta.h1}</h1>
       <p class="text-soft mt-sm">
-        Applies to {site.legalName}, {site.address.full}.
+        Applies to {site.legalName}, <AddressLink inline={true} />.
       </p>
 
       <h2 class="mt-lg">1. Information you provide through forms</h2>
@@ -45,7 +46,7 @@ const meta = getPageMeta('/privacy-policy/');
 
       <h2 class="mt-md">6. Contact for privacy enquiries</h2>
       <p class="mt-sm">
-        Write to {site.legalName} at {site.address.full}, or call{' '}
+        Write to {site.legalName} at <AddressLink inline={true} />, or call{' '}
         <a href={`tel:${site.phones[0].href}`}>{site.phones[0].display}</a> or{' '}
         <a href={`tel:${site.phones[1].href}`}>{site.phones[1].display}</a>.{' '}
         <EmailSlot />

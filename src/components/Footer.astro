@@ -1,6 +1,7 @@
 ---
 import { buildMode, getConfirmedSocialLinks, media, sectors, servicesData, site } from '../lib/siteData';
 import EmailSlot from './EmailSlot.astro';
+import AddressLink from './AddressLink.astro';
 
 const logoDims = media.logo.dimensions['600'];
 const socialLinks = getConfirmedSocialLinks();
@@ -23,7 +24,7 @@ const currentYear = buildMode.buildYear || new Date().getFullYear();
         </a>
         <p>{site.tagline}</p>
         <div class="footer-contact-block">
-          <p>{site.address.full}</p>
+          <p><AddressLink /></p>
           <p>
             {site.phones.map((phone, idx) => (
               <Fragment>{idx > 0 ? ', ' : ''}<a href={`tel:${phone.href}`}>{phone.display}</a></Fragment>
