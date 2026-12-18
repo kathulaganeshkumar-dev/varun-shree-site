@@ -179,7 +179,6 @@ label a:not(.btn) {
 }
 
 .band-purple :focus-visible,
-.site-footer :focus-visible,
 .mobile-sticky-bar :focus-visible {
   outline: var(--focus-ring-dark);
   outline-offset: 3px;
@@ -383,7 +382,7 @@ label a:not(.btn) {
   display: inline-flex;
   align-items: center;
   padding: 4px 6px;
-  background-color: var(--white);
+  background-color: transparent;
   border-radius: var(--radius-sm);
   flex-shrink: 0;
 }
@@ -1652,8 +1651,9 @@ table.data-table th {
 
 /* Footer */
 .site-footer {
-  background-color: var(--purple-900);
-  color: var(--mist-50);
+  background-color: var(--mist-50);
+  color: var(--ink);
+  border-top: 3px solid var(--purple-700);
   padding-block: clamp(2.75rem, 5vw, 4.25rem) 2rem;
 }
 
@@ -1677,21 +1677,20 @@ table.data-table th {
 
 .footer-logo-tile {
   display: inline-block;
-  padding: 0.65rem 0.9rem;
-  background-color: var(--white);
-  border-radius: var(--radius-sm);
+  padding: 0;
+  background-color: transparent;
   margin-bottom: 1rem;
 }
 
 .footer-logo-tile img {
-  height: 36px;
+  height: 38px;
   width: auto;
 }
 
 .site-footer h2 {
   font-size: 1rem;
   font-weight: 700;
-  color: var(--white);
+  color: var(--purple-700);
   margin-bottom: 0.8rem;
 }
 
@@ -1710,42 +1709,43 @@ table.data-table th {
   min-height: 28px;
   padding-block: 0.25rem;
   font-size: 0.93rem;
-  color: var(--mist-50);
+  color: var(--ink-soft);
   text-decoration: none;
 }
 
-.footer-links a:hover {
-  color: var(--orange-500);
+.footer-links a:hover,
+.footer-links a:focus-visible {
+  color: var(--purple-700);
   text-decoration: underline;
 }
 
 .footer-contact-block {
   font-size: 0.92rem;
-  color: var(--mist-50);
+  color: var(--ink-soft);
   margin-top: 0.85rem;
 }
 
 .footer-contact-block a {
-  color: var(--white);
+  color: var(--ink);
   text-decoration: none;
 }
 
 .footer-contact-block a:hover,
 .footer-contact-block a:focus-visible {
-  color: var(--orange-500);
+  color: var(--purple-700);
   text-decoration: underline;
 }
 
 .footer-bottom {
   margin-top: 2.5rem;
   padding-top: 1.25rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.22);
+  border-top: 1px solid var(--border-hairline);
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 0.75rem 1.5rem;
   font-size: 0.88rem;
-  color: var(--mist-50);
+  color: var(--ink-soft);
 }
 
 /* Sitemap Page Hierarchy */
