@@ -1,7 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ResponsivePhoto from '../../components/ResponsivePhoto.astro';
-import AddressLink from '../../components/AddressLink.astro';
 import {
   faqs,
   getPageMeta,
@@ -213,30 +212,6 @@ const parentPillar = kind === 'service' ? pillarBySlug.get(item.pillarSlug) : nu
           </div>
         </section>
       )}
-
-      <section class={matchedFaqs.length > 0 ? 'band band-white' : 'band band-mist'} aria-labelledby="pillar-coordination-title">
-        <div class="container split-grid">
-          <div>
-            <h2 id="pillar-coordination-title">Technical coordination across {site.serviceArea}</h2>
-            <p class="mt-sm">
-              Planning hardware specifications, campus installations or ongoing service coverage starts with direct scoping with the {site.shortName} engineering office in Moosapet, Hyderabad.
-            </p>
-          </div>
-          <div class="info-block">
-            <h3>Direct office contact</h3>
-            <p><AddressLink /></p>
-            <p>
-              Telephone:{' '}
-              {site.phones.map((phone, idx) => (
-                <Fragment>
-                  {idx > 0 ? ', ' : ''}
-                  <a href={`tel:${phone.href}`}>{phone.display}</a>
-                </Fragment>
-              ))}
-            </p>
-          </div>
-        </div>
-      </section>
     </>
   ) : (
     <>
@@ -370,30 +345,6 @@ const parentPillar = kind === 'service' ? pillarBySlug.get(item.pillarSlug) : nu
           </div>
         </section>
       )}
-
-      <section class={matchedFaqs.length > 0 ? 'band band-white' : 'band band-mist'} aria-labelledby="service-coordination-title">
-        <div class="container split-grid">
-          <div>
-            <h2 id="service-coordination-title">Regional delivery and maintenance office</h2>
-            <p class="mt-sm">
-              Equipment sourcing, on-site setup and maintenance scheduling for {item.name.toLowerCase()} across {site.serviceArea} are coordinated directly through the {site.shortName} engineering desk.
-            </p>
-          </div>
-          <div class="info-block">
-            <h3>Moosapet, Hyderabad office</h3>
-            <p><AddressLink /></p>
-            <p>
-              Telephone:{' '}
-              {site.phones.map((phone, idx) => (
-                <Fragment>
-                  {idx > 0 ? ', ' : ''}
-                  <a href={`tel:${phone.href}`}>{phone.display}</a>
-                </Fragment>
-              ))}
-            </p>
-          </div>
-        </div>
-      </section>
     </>
   )}
 </BaseLayout>
