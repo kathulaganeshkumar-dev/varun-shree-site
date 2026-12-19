@@ -469,4 +469,118 @@
       }, 4500);
     }
   }
+
+  /* 5. Stepped 3-Card Auto-Advancing Carousels */
+  document.querySelectorAll('[data-carousel]').forEach(function (carousel) {
+    const track = carousel.querySelector('[data-carousel-track]');
+    const slides = Array.from(carousel.querySelectorAll('[data-carousel-slide]'));
+    const prevBtn = carousel.querySelector('[data-carousel-prev]');
+    const nextBtn = carousel.querySelector('[data-carousel-next]');
+    if (!track || slides.length === 0) return;
+
+    const intervalMs = parseInt(carousel.getAttribute('data-carousel-interval') || '3000', 10);
+    let currentIndex = 0;
+    let timerId = null;
+    let isPaused = false;
+
+    function getCols() {
+      const val = parseInt(window.getComputedStyle(carousel).getPropertyValue('--carousel-cols'), 10);
+      if (val > 0) return val;
+      if (window.innerWidth >= 1024) return 3;
+      if (window.innerWidth >= 640) return 2;
+      return 1;
+    }
+
+    function getStepWidth() {
+      const cardWidth = slides[0].getBoundingClientRect().width;
+      const gap = parseFloat(window.getComputedStyle(track).gap) || 0;
+      return cardWidth + gap;
+    }
+
+    function render() {
+      const cols = getCols();
+      const maxIndex = Math.max(0, slides.length - cols);
+      if (currentIndex > maxIndex) currentIndex = maxIndex;
+      if (currentIndex < 0) currentIndex = 0;
+
+      const offset = currentIndex * getStepWidth();
+      track.style.transform = 'translateX(-' + offset + 'px)';
+
+      if (prevBtn) prevBtn.hidden = maxIndex === 0;
+      if (nextBtn) nextBtn.hidden = maxIndex === 0;
+    }
+
+    function step(delta) {
+      const cols = getCols();
+      const maxIndex = Math.max(0, slides.length - cols);
+      if (maxIndex === 0) return;
+      currentIndex = currentIndex + delta;
+      if (currentIndex > maxIndex) currentIndex = 0;
+      if (currentIndex < 0) currentIndex = maxIndex;
+      render();
+    }
+
+    function stopAuto() {
+      if (timerId) {
+        window.clearInterval(timerId);
+        timerId = null;
+      }
+    }
+
+    function startAuto() {
+      stopAuto();
+      if (isPaused) return;
+      const cols = getCols();
+      if (slides.length <= cols) return;
+      timerId = window.setInterval(function () {
+        step(1);
+      }, intervalMs);
+    }
+
+    if (prevBtn) {
+      prevBtn.addEventListener('click', function () {
+        step(-1);
+        startAuto();
+      });
+    }
+
+    if (nextBtn) {
+      nextBtn.addEventListener('click', function () {
+        step(1);
+        startAuto();
+      });
+    }
+
+    carousel.addEventListener('mouseenter', function () {
+      isPaused = true;
+      stopAuto();
+    });
+
+    carousel.addEventListener('mouseleave', function () {
+      isPaused = false;
+      startAuto();
+    });
+
+    carousel.addEventListener('focusin', function () {
+      isPaused = true;
+      stopAuto();
+    });
+
+    carousel.addEventListener('focusout', function () {
+      window.setTimeout(function () {
+        if (!carousel.contains(document.activeElement)) {
+          isPaused = false;
+          startAuto();
+        }
+      }, 0);
+    });
+
+    window.addEventListener('resize', function () {
+      render();
+      startAuto();
+    });
+
+    render();
+    startAuto();
+  });
 })();
