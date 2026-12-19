@@ -1,6 +1,5 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import TwoPathCta from '../components/TwoPathCta.astro';
 import { faqs, getPageMeta } from '../lib/siteData';
 
 const meta = getPageMeta('/faq/');
@@ -51,9 +50,4 @@ const faqJsonLd = {
       </div>
     </div>
   </section>
-
-  <TwoPathCta
-    heading="Need advice specific to your site?"
-    lead="Send us your equipment inventory or infrastructure specifications, or speak directly with our Hyderabad engineering desk."
-  />
 </BaseLayout>

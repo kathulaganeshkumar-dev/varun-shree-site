@@ -2,7 +2,6 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ResponsivePhoto from '../../components/ResponsivePhoto.astro';
 import ClientLogoWall from '../../components/ClientLogoWall.astro';
-import TwoPathCta from '../../components/TwoPathCta.astro';
 import { getPageMeta, getPhotoById, sectors, site } from '../../lib/siteData';
 
 export function getStaticPaths() {
@@ -117,6 +116,4 @@ const heroMaxClass = isPortraitHero || heroPhoto.nativeWidth <= 720 ? 'sm' : her
       </section>
     )
   }
-
-  <TwoPathCta topicSlug={sector.slug} />
 </BaseLayout>

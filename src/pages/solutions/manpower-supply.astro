@@ -2,7 +2,6 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ResponsivePhoto from '../../components/ResponsivePhoto.astro';
 import ManpowerForms from '../../components/ManpowerForms.astro';
-import TwoPathCta from '../../components/TwoPathCta.astro';
 import { faqs, getPageMeta, getServiceJsonLd, sectors, servicesData, site } from '../../lib/siteData';
 
 const item = servicesData.services.find((s) => s.slug === 'manpower-supply')!;
@@ -33,10 +32,10 @@ const matchedFaqs = faqs.filter((f) => f.serviceSlugs.includes('manpower-supply'
       <div>
         <ResponsivePhoto
           photoId={item.photoId}
-          ratio="4x3"
+          ratio="auto"
           focal="top"
           sizes="(max-width: 899px) 92vw, 540px"
-          maxClass="md"
+          maxClass="none"
           isHero={true}
         />
       </div>
@@ -124,6 +123,4 @@ const matchedFaqs = faqs.filter((f) => f.serviceSlugs.includes('manpower-supply'
       </div>
     </div>
   </section>
-
-  <TwoPathCta topicSlug="manpower-supply" />
 </BaseLayout>

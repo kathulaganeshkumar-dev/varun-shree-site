@@ -32,10 +32,7 @@ const { kind, item } = Astro.props;
 const meta = getPageMeta(item.url);
 const heroPhoto = getPhotoById(item.photoId);
 const sidePhoto = kind === 'service' && item.sidePhotoId ? getPhotoById(item.sidePhotoId) : null;
-const isPortraitHero = heroPhoto.nativeHeight > heroPhoto.nativeWidth;
-const heroRatio = isPortraitHero ? '3x4' : '4x3';
-const heroFocal = isPortraitHero ? 'top' : 'center';
-const heroMaxClass = isPortraitHero || heroPhoto.nativeWidth <= 720 ? 'sm' : heroPhoto.nativeWidth <= 860 ? 'md' : 'none';
+const heroFocal = heroPhoto.nativeHeight > heroPhoto.nativeWidth ? 'top' : 'center';
 
 const sectorBySlug = new Map(sectors.map((s) => [s.slug, s]));
 const serviceBySlug = new Map(servicesData.services.map((s) => [s.slug, s]));
@@ -72,10 +69,10 @@ const parentPillar = kind === 'service' ? pillarBySlug.get(item.pillarSlug) : nu
           <div>
             <ResponsivePhoto
               photoId={item.photoId}
-              ratio={heroRatio}
+              ratio="auto"
               focal={heroFocal}
               sizes="(max-width: 899px) 92vw, 540px"
-              maxClass={heroMaxClass}
+              maxClass="none"
               isHero={true}
             />
           </div>
@@ -228,10 +225,10 @@ const parentPillar = kind === 'service' ? pillarBySlug.get(item.pillarSlug) : nu
           <div>
             <ResponsivePhoto
               photoId={item.photoId}
-              ratio={heroRatio}
+              ratio="auto"
               focal={heroFocal}
               sizes="(max-width: 899px) 92vw, 540px"
-              maxClass={heroMaxClass}
+              maxClass="none"
               isHero={true}
             />
           </div>
@@ -304,9 +301,9 @@ const parentPillar = kind === 'service' ? pillarBySlug.get(item.pillarSlug) : nu
               <div>
                 <ResponsivePhoto
                   photoId={sidePhoto.id}
-                  ratio={sidePhoto.nativeHeight > sidePhoto.nativeWidth ? '3x4' : '16x9'}
+                  ratio="auto"
                   sizes="(max-width: 899px) 92vw, 540px"
-                  maxClass={sidePhoto.nativeHeight > sidePhoto.nativeWidth ? 'xs' : 'none'}
+                  maxClass="none"
                 />
               </div>
             ) : (

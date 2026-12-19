@@ -525,9 +525,9 @@
     },
     "network-switch": {
       "id": "network-switch",
-      "alt": "Enterprise network switch with connected Ethernet patch cables",
+      "alt": "Structured network cabling racks and diagnostic testing equipment in server room",
       "nativeWidth": 1200,
-      "nativeHeight": 800,
+      "nativeHeight": 646,
       "widths": [
         400,
         600,

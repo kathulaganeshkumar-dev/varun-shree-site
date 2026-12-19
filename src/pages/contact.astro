@@ -2,12 +2,9 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ResponsivePhoto from '../components/ResponsivePhoto.astro';
 import QuoteForm from '../components/QuoteForm.astro';
-import EmailSlot from '../components/EmailSlot.astro';
-import AddressLink from '../components/AddressLink.astro';
-import { getLocalBusinessJsonLd, getPageMeta, isConfirmed, site } from '../lib/siteData';
+import { getLocalBusinessJsonLd, getPageMeta, site } from '../lib/siteData';
 
 const meta = getPageMeta('/contact/');
-const hasHours = isConfirmed(site.businessHours);
 ---
 <BaseLayout
   title={meta.title}
@@ -23,33 +20,8 @@ const hasHours = isConfirmed(site.businessHours);
       <div>
         <h1 id="contact-h1">{meta.h1}</h1>
         <p class="mt-md">
-          Speak directly with {site.legalName} at our Moosapet, Hyderabad office regarding IT equipment quotations, network deployments, interactive classrooms, UPS systems or annual maintenance contracts.
+          Speak directly with {site.legalName} at our Moosapet, Hyderabad office regarding IT equipment quotations, network deployments, interactive classrooms, UPS systems or annual maintenance contracts. From single-office hardware procurement to multi-campus deployments, our engineers handle branded desktops, laptops, servers and storage, structured CAT5e/CAT6 LAN and WAN networking, Wi-Fi and firewall security, interactive flat panels and PA systems, CCTV surveillance, biometric access control, fire alarm detection, 1 kVA to 1000 kVA UPS power systems, chip-level printer, copier, computer and UPS repairs, and multi-year Annual Maintenance Contracts (AMCs) and facility management support across {site.serviceArea}.
         </p>
-
-        <div class="info-block mt-md">
-          <h2>Office address and telephone</h2>
-          <p class="mt-sm"><AddressLink /></p>
-          <p>
-            Telephone: {site.phones.map((phone, idx) => (
-              <Fragment>{idx > 0 ? ', ' : ''}<a href={`tel:${phone.href}`}>{phone.display}</a></Fragment>
-            ))}
-          </p>
-          <p>
-            <EmailSlot />
-          </p>
-          {hasHours && <p>Office hours: {site.businessHours}</p>}
-          <div class="btn-row mt-md">
-            <a
-              class="btn btn-secondary"
-              href={site.address.mapUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Open address in map application
-            </a>
-            <a class="link-action" href="/service-request/">Need repair or AMC support?</a>
-          </div>
-        </div>
       </div>
 
       <div>

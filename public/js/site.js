@@ -456,4 +456,17 @@
       }
     });
   });
+  /* 4. Hero Background Slideshow */
+  const heroSlideshow = document.querySelector('[data-hero-slideshow]');
+  if (heroSlideshow) {
+    const slides = heroSlideshow.querySelectorAll('.hero-bg-slide');
+    if (slides.length > 1) {
+      let slideIdx = 0;
+      window.setInterval(function () {
+        slides[slideIdx].classList.remove('is-active');
+        slideIdx = (slideIdx + 1) % slides.length;
+        slides[slideIdx].classList.add('is-active');
+      }, 4500);
+    }
+  }
 })();

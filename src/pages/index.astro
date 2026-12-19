@@ -58,8 +58,57 @@ const engagementSteps = [
   indexable={true}
   jsonLd={[getOrganizationJsonLd(), getLocalBusinessJsonLd()]}
 >
-  {/* 1. Hero with Executive Narrative and Action Paths */}
+  {/* 1. Hero with Full-Bleed Background Image-Video Slideshow */}
   <section class="hero-home" aria-labelledby="home-hero-title">
+    <div class="hero-bg-video" aria-hidden="true" data-hero-slideshow>
+      <img
+        class="hero-bg-slide is-active"
+        src="/images/photos/networking-solutions-team-1280.webp"
+        alt=""
+        width="1280"
+        height="720"
+        loading="eager"
+        decoding="sync"
+        fetchpriority="high"
+      />
+      <img
+        class="hero-bg-slide"
+        src="/images/photos/network-switch-1200.webp"
+        alt=""
+        width="1200"
+        height="646"
+        loading="eager"
+        decoding="async"
+      />
+      <img
+        class="hero-bg-slide"
+        src="/images/photos/data-center-infrastructure-hall-1024.webp"
+        alt=""
+        width="1024"
+        height="574"
+        loading="eager"
+        decoding="async"
+      />
+      <img
+        class="hero-bg-slide"
+        src="/images/photos/enterprise-av-collaboration-room-1280.webp"
+        alt=""
+        width="1280"
+        height="720"
+        loading="eager"
+        decoding="async"
+      />
+      <img
+        class="hero-bg-slide"
+        src="/images/photos/annual-maintenance-workshop-1280.webp"
+        alt=""
+        width="1280"
+        height="720"
+        loading="eager"
+        decoding="async"
+      />
+    </div>
+    <div class="hero-bg-scrim" aria-hidden="true"></div>
     <div class="container hero-home-inner">
       <div class="hero-copy-col">
         <h1 id="home-hero-title">{site.pillarTagline}</h1>
@@ -90,9 +139,6 @@ const engagementSteps = [
         <div class="container">
           <div class="marquee-head">
             <h2 id="home-clients-title">Organisations we serve</h2>
-            <div class="marquee-controls">
-              <a class="link-action" href="/clients/">View all clients</a>
-            </div>
           </div>
           <div class="marquee-viewport" data-marquee-viewport>
             <div class="marquee-track">
