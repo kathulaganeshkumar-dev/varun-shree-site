@@ -446,7 +446,7 @@ const PHOTOS = [
   {
     id: 'biometric-attendance',
     src: 'assets-source/vs-images/biometric-attendance.jpg',
-    alt: 'Employee using a fingerprint and card biometric attendance scanner',
+    alt: 'Technicians installing biometric attendance and access control terminals at an office entrance',
   },
   {
     id: 'biometric-access-installation',
@@ -490,8 +490,8 @@ const PHOTOS = [
   },
   {
     id: 'hybrid-virtual-planning',
-    src: 'assets-source/vs-images/hybrid-virtual-planning.jpg',
-    alt: 'Engineers planning hybrid and virtualised server infrastructure',
+    src: 'assets-source/vs-images/hybrid-virtual-planning.png',
+    alt: 'Cloud Managed Services diagram covering low cost, flexibility, collaboration, software update, mobility, data loss prevention, security, and productivity',
   },
   {
     id: 'server-lan-maintenance',
@@ -500,8 +500,8 @@ const PHOTOS = [
   },
   {
     id: 'computer-repair',
-    src: 'assets-source/vs-images/computer-repair.webp',
-    alt: 'Technician diagnosing and repairing desktop and laptop hardware components',
+    src: 'assets-source/vs-images/computer-repair.jpg',
+    alt: 'Computer and laptop diagnostic workbench with dual monitors, open desktop tower, and testing tools',
   },
   {
     id: 'computer-desktop-laptop-maintenance',
@@ -515,8 +515,8 @@ const PHOTOS = [
   },
   {
     id: 'manpower-workers',
-    src: 'assets-source/vs-images/manpower-workers.webp',
-    alt: 'On-site technical and facility staff in safety vests and helmets',
+    src: 'assets-source/vs-images/manpower-workers.jpg',
+    alt: 'Candidate interview and uniformed technical and operational staff briefing for manpower supply',
   },
   {
     id: 'manpower-supply-enquiries',

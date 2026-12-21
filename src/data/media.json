@@ -525,9 +525,9 @@
     },
     "network-switch": {
       "id": "network-switch",
-      "alt": "Structured network cabling racks and diagnostic testing equipment in server room",
+      "alt": "Enterprise network switch with connected Ethernet patch cables",
       "nativeWidth": 1200,
-      "nativeHeight": 646,
+      "nativeHeight": 800,
       "widths": [
         400,
         600,
@@ -1050,21 +1050,17 @@
     },
     "biometric-attendance": {
       "id": "biometric-attendance",
-      "alt": "Employee using a fingerprint and card biometric attendance scanner",
-      "nativeWidth": 900,
-      "nativeHeight": 790,
+      "alt": "Technicians installing biometric attendance and access control terminals at an office entrance",
+      "nativeWidth": 580,
+      "nativeHeight": 597,
       "widths": [
         400,
-        600,
-        800,
-        900
+        580
       ],
-      "defaultSrc": "/images/photos/biometric-attendance-900.webp",
+      "defaultSrc": "/images/photos/biometric-attendance-580.webp",
       "files": {
         "400": "/images/photos/biometric-attendance-400.webp",
-        "600": "/images/photos/biometric-attendance-600.webp",
-        "800": "/images/photos/biometric-attendance-800.webp",
-        "900": "/images/photos/biometric-attendance-900.webp"
+        "580": "/images/photos/biometric-attendance-580.webp"
       }
     },
     "biometric-access-installation": {
@@ -1223,21 +1219,17 @@
     },
     "hybrid-virtual-planning": {
       "id": "hybrid-virtual-planning",
-      "alt": "Engineers planning hybrid and virtualised server infrastructure",
-      "nativeWidth": 1000,
-      "nativeHeight": 709,
+      "alt": "Cloud Managed Services diagram covering low cost, flexibility, collaboration, software update, mobility, data loss prevention, security, and productivity",
+      "nativeWidth": 585,
+      "nativeHeight": 607,
       "widths": [
         400,
-        600,
-        800,
-        1000
+        585
       ],
-      "defaultSrc": "/images/photos/hybrid-virtual-planning-1000.webp",
+      "defaultSrc": "/images/photos/hybrid-virtual-planning-585.webp",
       "files": {
         "400": "/images/photos/hybrid-virtual-planning-400.webp",
-        "600": "/images/photos/hybrid-virtual-planning-600.webp",
-        "800": "/images/photos/hybrid-virtual-planning-800.webp",
-        "1000": "/images/photos/hybrid-virtual-planning-1000.webp"
+        "585": "/images/photos/hybrid-virtual-planning-585.webp"
       }
     },
     "server-lan-maintenance": {
@@ -1261,21 +1253,17 @@
     },
     "computer-repair": {
       "id": "computer-repair",
-      "alt": "Technician diagnosing and repairing desktop and laptop hardware components",
-      "nativeWidth": 1200,
-      "nativeHeight": 800,
+      "alt": "Computer and laptop diagnostic workbench with dual monitors, open desktop tower, and testing tools",
+      "nativeWidth": 541,
+      "nativeHeight": 315,
       "widths": [
         400,
-        600,
-        800,
-        1200
+        541
       ],
-      "defaultSrc": "/images/photos/computer-repair-1200.webp",
+      "defaultSrc": "/images/photos/computer-repair-541.webp",
       "files": {
         "400": "/images/photos/computer-repair-400.webp",
-        "600": "/images/photos/computer-repair-600.webp",
-        "800": "/images/photos/computer-repair-800.webp",
-        "1200": "/images/photos/computer-repair-1200.webp"
+        "541": "/images/photos/computer-repair-541.webp"
       }
     },
     "computer-desktop-laptop-maintenance": {
@@ -1318,21 +1306,17 @@
     },
     "manpower-workers": {
       "id": "manpower-workers",
-      "alt": "On-site technical and facility staff in safety vests and helmets",
-      "nativeWidth": 1200,
-      "nativeHeight": 800,
+      "alt": "Candidate interview and uniformed technical and operational staff briefing for manpower supply",
+      "nativeWidth": 532,
+      "nativeHeight": 317,
       "widths": [
         400,
-        600,
-        800,
-        1200
+        532
       ],
-      "defaultSrc": "/images/photos/manpower-workers-1200.webp",
+      "defaultSrc": "/images/photos/manpower-workers-532.webp",
       "files": {
         "400": "/images/photos/manpower-workers-400.webp",
-        "600": "/images/photos/manpower-workers-600.webp",
-        "800": "/images/photos/manpower-workers-800.webp",
-        "1200": "/images/photos/manpower-workers-1200.webp"
+        "532": "/images/photos/manpower-workers-532.webp"
       }
     },
     "manpower-supply-enquiries": {

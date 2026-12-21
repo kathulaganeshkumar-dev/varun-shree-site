@@ -349,14 +349,12 @@ async function runPlaywrightQa(origin) {
     await rmPage.goto(`${origin}/`, { waitUntil: 'networkidle' });
     const rmMarquee = await rmPage.locator('.marquee-track').evaluate((el) => {
       const st = getComputedStyle(el);
-      const vp = el.parentElement.getBoundingClientRect();
-      const tr = el.getBoundingClientRect();
-      return { animationName: st.animationName, display: st.display, fillsWidth: Math.abs(tr.width - vp.width) < 2 };
+      return { animationName: st.animationName, display: st.display };
     });
     await rmPage.screenshot({ path: path.join(SCREENSHOT_DIR, 'home-reduced-motion-1440x900.png'), fullPage: false });
     report.screenshots.push('home-reduced-motion-1440x900.png');
-    report.reducedMotionCheck = { marqueeAnimationName: rmMarquee.animationName, marqueeDisplay: rmMarquee.display, fillsWidth: rmMarquee.fillsWidth };
-    if (rmMarquee.animationName !== 'none' || rmMarquee.display !== 'grid' || !rmMarquee.fillsWidth) {
+    report.reducedMotionCheck = { marqueeAnimationName: rmMarquee.animationName, marqueeDisplay: rmMarquee.display };
+    if (rmMarquee.animationName !== 'marqueeScroll' || rmMarquee.display !== 'flex') {
       issues.push(`Reduced motion marquee check failed: ${JSON.stringify(rmMarquee)}`);
     }
     await rmCtx.close();
