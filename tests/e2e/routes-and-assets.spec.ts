@@ -52,4 +52,26 @@ test.describe('All Routes, Assets & Deep Linking', () => {
       expect(r.status(), `Asset ${asset}`).toBe(200);
     }
   });
+
+  test('updated phone numbers render consistently across pages, JSON-LD, and client JS', async ({ page, request }) => {
+    for (const url of ['/', '/contact/', '/request-a-quote/', '/service-request/', '/faq/', '/privacy-policy/', '/thank-you/']) {
+      await page.goto(url, { waitUntil: 'domcontentloaded' });
+      const html = await page.content();
+      expect(html).not.toMatch(/98489\s*52992|92469\s*61768/);
+      await expect(page.locator('footer a[href="tel:+919292100145"]')).toContainText('+91 92921 00145');
+      await expect(page.locator('footer a[href="tel:+919494557373"]')).toContainText('+91 94945 57373');
+    }
+
+    await page.goto('/faq/', { waitUntil: 'domcontentloaded' });
+    await page.locator('details summary', { hasText: 'request a quotation' }).click();
+    await page.locator('details summary', { hasText: 'service request' }).click();
+    const faqText = await page.locator('main').innerText();
+    expect(faqText).toContain('+91 92921 00145');
+    expect(faqText).toContain('+91 94945 57373');
+
+    const js = await (await request.get('/js/site.js')).text();
+    expect(js).toContain('+91 92921 00145');
+    expect(js).toContain('+91 94945 57373');
+    expect(js).not.toMatch(/98489\s*52992|92469\s*61768/);
+  });
 });

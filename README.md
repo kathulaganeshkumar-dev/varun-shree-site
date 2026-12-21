@@ -47,7 +47,7 @@ Every company contact detail is stored in one file: `src/data/site.json`. You do
 1. Open `src/data/site.json` in Notepad, VS Code or any plain text editor.
 2. Edit only the quoted text values on the right side of the colons:
    - `"address"` fields: update `"line1"`, `"line2"`, `"city"`, `"state"`, `"postalCode"` and `"full"`.
-   - `"phones"`: update `"display"` (for example `"+91 98489 52992"`) and `"href"` (digits with country code and no spaces, for example `"+919848952992"`).
+   - `"phones"`: update `"display"` (for example `"+91 92921 00145"`) and `"href"` (digits with country code and no spaces, for example `"+919292100145"`).
    - `"email"`: replace `"TODO_CONFIRM"` with your official email address (for example `"info@yourdomain.in"`).
    - `"siteUrl"`: replace `"TODO_CONFIRM"` with your full HTTPS website address without a trailing slash (for example `"https://varunshreeinfotech.in"`).
    - `"canonicalHostRule"`: replace `"TODO_CONFIRM"` with either `"bare-domain"` or `"www"`.
@@ -206,7 +206,7 @@ Required blocking placeholders (`src/data/site.json`):
 7. `socialLinks.linkedin` and `socialLinks.x` (official corporate social URLs, or delete unused keys)
 
 Items copied from legacy profiles requiring owner sign-off (`docs/CONTENT_TO_CONFIRM.md`):
-- Confirm Moosapet Hyderabad address (`F-403, 4th floor, Dasaiah Plaza...`) and phone numbers (`+91 98489 52992`, `+91 92469 61768`).
+- Confirm Moosapet Hyderabad address (`F-403, 4th floor, Dasaiah Plaza...`) and phone numbers (`+91 92921 00145`, `+91 94945 57373`).
 - Confirm founding year (`2014`), leadership summary (`Mr. Veerendra`), and geographic service area (`Hyderabad, Telangana and Andhra Pradesh`).
 - Confirm hardware brand list, proactive AMC monitoring wording, and the 4-stage engagement sequence.
 - Confirm display permissions for all 27 client logos (especially government and university bodies), confirm the name of the unreadable `Estd. 1987` institution seal, and confirm `Vaibhavi` sector placement.

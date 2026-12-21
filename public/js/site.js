@@ -424,7 +424,7 @@
       if (!endpoint) {
         if (statusBox) {
           statusBox.textContent =
-            'Online form submission is awaiting endpoint configuration by the site administrator. Please call +91 98489 52992 or +91 92469 61768 to submit your request directly.';
+            'Online form submission is awaiting endpoint configuration by the site administrator. Please call +91 92921 00145 or +91 94945 57373 to submit your request directly.';
           statusBox.classList.add('is-error');
           statusBox.hidden = false;
         }
@@ -452,14 +452,14 @@
         }
         if (statusBox) {
           statusBox.textContent =
-            'The form service could not record your submission right now. Please call +91 98489 52992 or +91 92469 61768.';
+            'The form service could not record your submission right now. Please call +91 92921 00145 or +91 94945 57373.';
           statusBox.classList.add('is-error');
           statusBox.hidden = false;
         }
       } catch (_err) {
         if (statusBox) {
           statusBox.textContent =
-            'A network error interrupted submission. Please call +91 98489 52992 or +91 92469 61768.';
+            'A network error interrupted submission. Please call +91 92921 00145 or +91 94945 57373.';
           statusBox.classList.add('is-error');
           statusBox.hidden = false;
         }

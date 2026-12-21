@@ -4,7 +4,7 @@
 
 - **Legal Name:** Varun Shree Infotech Pvt. Ltd.
 - **Address:** F-403, 4th floor, Dasaiah Plaza, 12-5-37, Patel Nagar, Moosapet, Hyderabad, Telangana 500018
-- **Telephones:** `+91 98489 52992`, `+91 92469 61768`
+- **Telephones:** `+91 92921 00145`, `+91 94945 57373`
 - **Email:** `info@varunshreeinfotech.com`
 - **Service Area:** Hyderabad, Telangana and Andhra Pradesh
 

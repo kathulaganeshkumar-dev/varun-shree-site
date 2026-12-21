@@ -35,7 +35,7 @@ This register tracks two categories of items across the Varun Shree Infotech Pvt
 | ID | Item | Default Shipped | Affected Pages | Confirmation Required |
 |---|---|---|---|---|
 | C-01 | Office address | `F-403, 4th floor, Dasaiah Plaza, 12-5-37, Patel Nagar, Moosapet, Hyderabad, Telangana 500018` (PDF2) | `/`, `/about/`, `/contact/`, `/privacy-policy/`, `/terms-of-use/`, Footer, JSON-LD | Confirm the Moosapet address from PDF2 applies to Varun Shree Infotech Pvt. Ltd. (PDF1 listed `HIG-40, Bharath Nagar Colony, Hyderabad 500081`). |
-| C-02 | Telephone numbers | `+91 98489 52992` and `+91 92469 61768` (PDF1) | `/`, `/contact/`, `/request-a-quote/`, `/service-request/`, Mobile action bar, Footer, JSON-LD | Confirm both phone numbers remain active for Varun Shree Infotech Pvt. Ltd. |
+| C-02 | Telephone numbers | `+91 92921 00145` and `+91 94945 57373` | `/`, `/contact/`, `/request-a-quote/`, `/service-request/`, Mobile action bar, Footer, JSON-LD | Confirm both phone numbers remain active for Varun Shree Infotech Pvt. Ltd. |
 | C-03 | Founding year | `2014` | `/`, `/about/`, JSON-LD `foundingDate` | Confirm whether 2014 is retained as the operational founding year under Varun Shree Infotech Pvt. Ltd., or update `foundedYear` in `site.json`. |
 | C-04 | Leadership profile | `Mr. Veerendra`, "more than 7 years of background in IT marketing and services" | `/about/` | Confirm name spelling, current role/title and experience phrasing. |
 | C-05 | Service geography | `Hyderabad, Telangana and Andhra Pradesh` | `/`, `/about/`, `/solutions/*`, `/sectors/*`, `/contact/`, `/faq/` | Confirm exact current coverage (PDF1 originally wrote Andhra Pradesh). |
