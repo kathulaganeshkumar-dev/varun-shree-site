@@ -630,11 +630,11 @@ const CLIENTS = [
   },
   {
     slug: 'educational-institution-seal',
-    name: 'Educational institution (name to confirm)',
-    alt: 'Educational institution seal logo, name to confirm',
+    name: 'Extension Education Institute (NE Region)',
+    alt: 'Extension Education Institute (NE Region) logo',
     sector: 'government',
     src: 'assets-source/pdf2/pdf2-p05-x91-m92.png',
-    confirmName: true,
+    confirmName: false,
   },
   {
     slug: 'apsche',

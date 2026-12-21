@@ -267,8 +267,7 @@
     const link = document.createElement('a');
     link.href = 'mailto:' + addr;
     link.textContent = addr;
-    slot.innerHTML = '';
-    slot.appendChild(link);
+    slot.replaceChildren(link);
   });
 
   /* 7. Pre-fill topic from URL query parameter on Quote and Service Request forms */

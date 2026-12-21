@@ -8,12 +8,17 @@
     "dev": "astro dev",
     "build": "node scripts/prebuild.mjs --prod && astro build && node scripts/postbuild.mjs --prod",
     "build:preview": "node scripts/prebuild.mjs --preview && astro build && node scripts/postbuild.mjs --preview",
+    "build:cpanel": "node scripts/build-cpanel.mjs",
     "preview": "astro preview",
     "images": "node scripts/build-images.mjs",
     "favicons": "node scripts/make-favicons.mjs",
     "verify": "node scripts/verify-site.mjs",
     "verify:preview": "node scripts/verify-site.mjs --preview",
     "qa:browser": "node scripts/qa-browser.mjs",
+    "test:e2e": "node scripts/e2e-suite.mjs",
+    "test:pw": "playwright test",
+    "test:security": "playwright test tests/e2e/security.spec.ts",
+    "test:regression": "npm run verify:preview && playwright test",
     "indexnow:dry": "node scripts/indexnow-submit.mjs --dry-run",
     "indexnow:submit": "node scripts/indexnow-submit.mjs"
   },
@@ -23,6 +28,7 @@
     "astro": "^7.5.2"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.1",
     "axe-core": "^4.14.1",
     "lighthouse": "^13.9.0",
     "playwright": "^1.66.1",

@@ -41,13 +41,13 @@
   },
   {
     "slug": "educational-institution-seal",
-    "name": "Educational institution (name to confirm)",
-    "alt": "Educational institution seal logo, name to confirm",
+    "name": "Extension Education Institute (NE Region)",
+    "alt": "Extension Education Institute (NE Region) logo",
     "sector": "government",
     "src": "/images/clients/educational-institution-seal.webp",
     "width": 160,
     "height": 160,
-    "confirmName": true
+    "confirmName": false
   },
   {
     "slug": "apsche",

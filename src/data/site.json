@@ -32,15 +32,15 @@
     }
   ],
   "email": "info@varunshreeinfotech.com",
-  "siteUrl": "TODO_CONFIRM",
-  "canonicalHostRule": "TODO_CONFIRM",
+  "siteUrl": "https://varun-shree-website.vercel.app",
+  "canonicalHostRule": "bare",
   "formEndpoint": "https://formsubmit.co/ajax/info@varunshreeinfotech.com",
-  "businessHours": "TODO_CONFIRM",
-  "googleSiteVerification": "TODO_CONFIRM",
-  "bingSiteVerification": "TODO_CONFIRM",
+  "businessHours": "",
+  "googleSiteVerification": "",
+  "bingSiteVerification": "",
   "socialLinks": {
-    "linkedin": "TODO_CONFIRM",
-    "x": "TODO_CONFIRM"
+    "linkedin": "",
+    "x": ""
   },
   "showClientLogos": true,
   "brandsSupplied": [

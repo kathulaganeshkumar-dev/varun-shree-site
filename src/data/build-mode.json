@@ -1,14 +1,6 @@
 {
-  "preview": true,
-  "mode": "preview",
+  "preview": false,
+  "mode": "production",
   "buildYear": 2026,
-  "placeholdersFound": [
-    "siteUrl",
-    "canonicalHostRule",
-    "businessHours",
-    "googleSiteVerification",
-    "bingSiteVerification",
-    "socialLinks.linkedin",
-    "socialLinks.x"
-  ]
+  "placeholdersFound": []
 }
