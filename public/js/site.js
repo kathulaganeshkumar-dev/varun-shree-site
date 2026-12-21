@@ -295,6 +295,8 @@
   document.querySelectorAll('form[data-validate-form]').forEach(function (form) {
     const loadedAt = Date.now();
     const statusBox = form.querySelector('[data-form-status]');
+    const submitBtn = form.querySelector('button[type="submit"], input[type="submit"]');
+    let isSubmitting = false;
 
     function showFieldError(field, message) {
       const id = field.id;
@@ -327,6 +329,7 @@
 
     form.addEventListener('submit', async function (event) {
       event.preventDefault();
+      if (isSubmitting) return;
 
       if (statusBox) {
         statusBox.hidden = true;
@@ -429,6 +432,14 @@
         return;
       }
 
+      isSubmitting = true;
+      const origBtnText = submitBtn ? submitBtn.textContent : '';
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.setAttribute('aria-busy', 'true');
+        if (submitBtn.tagName === 'BUTTON') submitBtn.textContent = 'Submitting...';
+      }
+
       try {
         const formData = new FormData(form);
         const response = await fetch(endpoint, {
@@ -438,13 +449,13 @@
         });
         if (response.ok) {
           window.location.assign('/thank-you/');
-        } else {
-          if (statusBox) {
-            statusBox.textContent =
-              'The form service could not record your submission right now. Please call +91 98489 52992 or +91 92469 61768.';
-            statusBox.classList.add('is-error');
-            statusBox.hidden = false;
-          }
+          return;
+        }
+        if (statusBox) {
+          statusBox.textContent =
+            'The form service could not record your submission right now. Please call +91 98489 52992 or +91 92469 61768.';
+          statusBox.classList.add('is-error');
+          statusBox.hidden = false;
         }
       } catch (_err) {
         if (statusBox) {
@@ -452,6 +463,13 @@
             'A network error interrupted submission. Please call +91 98489 52992 or +91 92469 61768.';
           statusBox.classList.add('is-error');
           statusBox.hidden = false;
+        }
+      } finally {
+        isSubmitting = false;
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.removeAttribute('aria-busy');
+          if (submitBtn.tagName === 'BUTTON' && origBtnText) submitBtn.textContent = origBtnText;
         }
       }
     });
