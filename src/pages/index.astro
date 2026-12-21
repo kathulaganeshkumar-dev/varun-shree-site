@@ -8,6 +8,7 @@ import {
   getLocalBusinessJsonLd,
   getOrganizationJsonLd,
   getPageMeta,
+  getWebSiteJsonLd,
   sectors,
   servicesData,
   site,
@@ -56,7 +57,7 @@ const engagementSteps = [
   description={meta.description}
   currentUrl="/"
   indexable={true}
-  jsonLd={[getOrganizationJsonLd(), getLocalBusinessJsonLd()]}
+  jsonLd={[getOrganizationJsonLd(), getWebSiteJsonLd(), getLocalBusinessJsonLd()]}
 >
   {/* 1. Hero with Full-Bleed Background Image-Video Slideshow */}
   <section class="hero-home" aria-labelledby="home-hero-title">

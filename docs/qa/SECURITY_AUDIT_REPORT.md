@@ -21,6 +21,6 @@
 
 ## 3. Dependency Audit (`npm audit`)
 
-- **Findings:** 4 moderate severity advisories in `css-what` (`2.0.0 - 8.0.0`) via `astro -> svgo -> css-select -> css-what`.
+- **Findings:** 4 moderate severity advisories in `css-what` (`2.0.0 - 8.0.0`) via `astro to svgo to css-select to css-what`.
 - **Impact:** Build-time SVG/CSS selector parsing only; `css-what` is not shipped in the static `dist/` browser bundle.
 - **Action:** `npm audit fix --force` would downgrade `astro@7.5.2` to `astro@5.15.9` (breaking change), so no forced downgrade was applied. Monitor for an upstream `astro` 7.x patch.

@@ -13,7 +13,9 @@
     "favicons": "node scripts/make-favicons.mjs",
     "verify": "node scripts/verify-site.mjs",
     "verify:preview": "node scripts/verify-site.mjs --preview",
-    "qa:browser": "node scripts/qa-browser.mjs"
+    "qa:browser": "node scripts/qa-browser.mjs",
+    "indexnow:dry": "node scripts/indexnow-submit.mjs --dry-run",
+    "indexnow:submit": "node scripts/indexnow-submit.mjs"
   },
   "dependencies": {
     "@fontsource-variable/bricolage-grotesque": "^5.3.2",

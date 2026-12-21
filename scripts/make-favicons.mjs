@@ -101,6 +101,7 @@ async function main() {
 
   fs.writeFileSync(path.join(OUT_PUBLIC, 'favicon-16x16.png'), png16);
   fs.writeFileSync(path.join(OUT_PUBLIC, 'favicon-32x32.png'), png32);
+  fs.writeFileSync(path.join(OUT_PUBLIC, 'favicon-48x48.png'), png48);
 
   // Build multi-size ICO (16, 32, 48).
   const icoBuf = await pngToIco([png16, png32, png48]);

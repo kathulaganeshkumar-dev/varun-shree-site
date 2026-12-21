@@ -17,7 +17,7 @@
   - `<meta name="robots" content="noindex, nofollow">` is emitted on all pages because `buildMode.preview === true`.
   - `sitemap.xml` uses `https://preview.invalid/...` because `site.siteUrl` in `src/data/site.json` is `"TODO_CONFIRM"`.
   - Lighthouse SEO score is **69** solely because of the preview `noindex` + `robots.txt` `Disallow: /`.
-- **404 Handling:** `/nonexistent-test-page/` returns HTTP **404** with branded `Page not found` H1 — **PASS**.
+- **404 Handling:** `/nonexistent-test-page/` returns HTTP **404** with branded `Page not found` H1 - **PASS**.
 
 ## 3. Required Owner Actions Before Production Indexing
 

@@ -99,7 +99,9 @@ export function getOrganizationJsonLd() {
   const org: Record<string, unknown> = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
+    '@id': `${absoluteUrl('/')}#organization`,
     name: site.legalName,
+    alternateName: site.shortName,
     url: absoluteUrl('/'),
     logo: absoluteUrl('/images/brand/logo-600.png'),
     foundingDate: String(site.foundedYear),
@@ -123,10 +125,26 @@ export function getOrganizationJsonLd() {
   return org;
 }
 
+export function getWebSiteJsonLd() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': `${absoluteUrl('/')}#website`,
+    name: site.legalName,
+    alternateName: site.shortName,
+    url: absoluteUrl('/'),
+    inLanguage: 'en-IN',
+    publisher: {
+      '@id': `${absoluteUrl('/')}#organization`,
+    },
+  };
+}
+
 export function getLocalBusinessJsonLd() {
   const lb: Record<string, unknown> = {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
+    '@id': `${absoluteUrl('/')}#localbusiness`,
     name: site.legalName,
     url: absoluteUrl('/'),
     image: absoluteUrl('/og-default.png'),
@@ -155,6 +173,7 @@ export function getServiceJsonLd(name: string, description: string, url: string)
     description,
     url: absoluteUrl(url),
     provider: {
+      '@id': `${absoluteUrl('/')}#organization`,
       '@type': 'Organization',
       name: site.legalName,
       url: absoluteUrl('/'),
